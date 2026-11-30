@@ -1,23 +1,23 @@
-; Réglages du compte réel (10 % de risque par trade) - PlanExecutor v1.57
+; Réglages du compte réel (20 % de risque, 1 seule position, seulement les 3 premières zones du plan) - PlanExecutor v1.57
 ; Mêmes options que le démo (feu vert de Claude, ordres de Claude, réveils, cassures, alerte mouvement brutal, coup du mois).
-; Seuls les montants changent : risque, gain minimum, verrouillage, et 2 positions maximum pour que la marge de 100 € suffise.
+; Seuls les montants changent : 20 % de risque, 1 seule position (toute la marge sur le meilleur trade), 3 premières zones du plan, gain minimum 40 € (refuse les trades trop petits à cause de la marge).
 ; Les jetons (GitHubToken, RoutineToken) et l'adresse RoutineURL se saisissent dans MT5, jamais dans ce fichier.
 DataBranch=reel
-RiskPercent=10
-MaxPositions=2
-PriorityZones=0
+RiskPercent=20
+MaxPositions=1
+PriorityZones=3
 MaxLossesPerDay=2
 MinRR=1.5
 DayFilter=false
 BreakoutZones=true
 MinStopATR=0.7
 ConfirmMaxATR=0.25
-MinGainMoney=5
+MinGainMoney=40
 ; v1.55 : verrou à 1 fois le risque du trade (0,7 fois garanti) ; les montants fixes ne servent que si le risque du trade est inconnu.
 LockTriggerR=1.0
 LockKeepR=0.7
-LockTriggerMoney=10
-LockKeepMoney=7
+LockTriggerMoney=50
+LockKeepMoney=35
 Paused=false
 AllowRealAccount=true
 EntryStartHour=3
