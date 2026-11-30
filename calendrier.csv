@@ -1,40 +1,36 @@
-#maj;2026-11-23
+#maj;2026-11-30
 #format;date;heure_cayenne;heure_utc;pays;evenement;impact(3=fort,2=moyen,1=faible,0=repere);marches;prevu;precedent;note
-2026-11-23;00:00;2026-11-23T03:00Z;JP;Japon férié (fête du Travail);1;USDJPY#;;;Tokyo fermé, yen plus calme en Asie
-2026-11-23;06:00;2026-11-23T09:00Z;EU;PMI flash zone euro (nov.);2;EURUSD#;;;Heure à confirmer, un recul de l'activité pèse sur l'euro
-2026-11-23;06:30;2026-11-23T09:30Z;UK;PMI flash britanniques (nov.);2;GBPUSD#;;;Heure à confirmer
-2026-11-23;11:45;2026-11-23T14:45Z;US;PMI flash S&P Global (nov.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;industrie 54,5 · services 55,6;54,9 · 56,1;Premier signal sur l'activité de novembre
-2026-11-23;18:00;2026-11-23T21:00Z;US;Discours de John Williams (Fed New York);1;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;;Il plaide contre une action « spectaculaire » de la Fed
-2026-11-24;05:00;2026-11-24T08:00Z;EU;Indice Ifo allemand (nov.);1;EURUSD#;;;Heure à confirmer
-2026-11-24;12:00;2026-11-24T15:00Z;US;Confiance des consommateurs Conference Board (nov.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;92,1;91,7;
-2026-11-24;18:30;2026-11-24T21:30Z;US;Stocks de pétrole API;1;OILCash#,BRENTCash#;;;
-2026-11-25;10:30;2026-11-25T13:30Z;US;PIB du 3e trimestre (2e estimation) et inflation PCE (oct.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;PCE sous-jacent +0,3 % m/m (≈3,2 % a/a) · PIB 3,5 %;+0,3 % m/m (3,1 % a/a) · PIB 3,4 %;L'inflation préférée de la Fed avant le 9 décembre : un PCE fort conforte la hausse attendue (marché ~95 %), dollar en hausse, or sous pression
-2026-11-25;10:30;2026-11-25T13:30Z;US;Inscriptions au chômage (avancées);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;201 k;203 k;Avancées à mercredi à cause de Thanksgiving
-2026-11-25;10:30;2026-11-25T13:30Z;US;Commandes de biens durables (oct.);2;US500Cash#,US100Cash#,EURUSD#,USDJPY#;+0,5 %;+1,9 %;Publiées en même temps que le PCE
-2026-11-25;12:00;2026-11-25T15:00Z;US;Ventes de logements neufs (oct.);1;US500Cash#,US100Cash#;649 k;676 k;
-2026-11-25;12:30;2026-11-25T15:30Z;US;Stocks de pétrole EIA;2;OILCash#,BRENTCash#;;;Heure à confirmer, veille de jour férié : liquidité en baisse
-2026-11-25;14:00;2026-11-25T17:00Z;US;Stocks de gaz EIA (avancés);2;NGASCash#;;;Avancés à mercredi à cause de Thanksgiving, à confirmer
-2026-11-25;16:00;2026-11-25T19:00Z;US;Livre beige de la Fed;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;;État de l'économie région par région, avant la réunion du 9 décembre
-2026-11-26;00:00;2026-11-26T03:00Z;US;Thanksgiving : marchés américains fermés;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;Pas de cotation normale sur les indices américains, liquidité très faible partout
-2026-11-26;09:30;2026-11-26T12:30Z;EU;Compte rendu de la BCE (réunion d'octobre);1;EURUSD#;;;Heure à confirmer, la BCE serait sur la voie d'une hausse en décembre
-2026-11-26;20:30;2026-11-26T23:30Z;JP;Inflation de Tokyo (nov.);1;USDJPY#;;;Avant-goût de l'inflation japonaise avant la BoJ des 17–18 déc., heure à confirmer
-2026-11-27;15:00;2026-11-27T18:00Z;US;Black Friday : clôture anticipée de Wall Street (13h00 New York);1;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;Séance courte et peu liquide, éviter d'ouvrir de nouvelles positions
-2026-11-27;16:00;2026-11-27T19:00Z;EA;Fermeture du vendredi : l'EA ferme tout;0;;;;
-2026-11-29;00:00;2026-11-29T03:00Z;OPEP;OPEP+ : réunion des 7 pays sur la production;3;OILCash#,BRENTCash#;;pause des hausses jusqu'en mars;Date à confirmer, une surprise sur les quotas fait bouger le brut à l'ouverture
-2026-11-30;11:45;2026-11-30T14:45Z;US;PMI de Chicago (nov.);1;US500Cash#,US100Cash#;;;
-2026-12-01;12:00;2026-12-01T15:00Z;US;ISM manufacturier (nov.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;Date à confirmer (1er ou 2 déc.), surveiller les prix payés
-2026-12-01;12:00;2026-12-01T15:00Z;US;Offres d'emploi JOLTS (oct.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;;
+2026-11-29;00:00;2026-11-29T03:00Z;OPEP;OPEP+ : réunion ministérielle;3;OILCash#,BRENTCash#;;pause des hausses jusqu'en mars;Objectifs du 1er trimestre 2027 maintenus, pas d'accord sur les quotas 2027 (capacités contestées par l'Irak et le Kazakhstan)
+2026-11-29;22:05;2026-11-30T01:05Z;JP;Discours de Kazuo Ueda (BoJ) à Nagoya;2;USDJPY#;;;À surveiller : un signal sur une hausse des taux le 18 décembre
+2026-11-30;10:00;2026-11-30T13:00Z;EU;Inflation allemande provisoire (nov.);2;EURUSD#;2,8 %;2,8 %;Avant-goût de l'inflation de la zone euro de mardi
+2026-11-30;11:30;2026-11-30T14:30Z;EU;Discours de Christine Lagarde (BCE);2;EURUSD#;;;Deux interventions (11h30 et 13h30), heure à confirmer
+2026-11-30;11:45;2026-11-30T14:45Z;US;PMI de Chicago (nov.);1;US500Cash#,US100Cash#;54,2;55,3;
+2026-12-01;07:00;2026-12-01T10:00Z;EU;Inflation zone euro (nov., provisoire);3;EURUSD#,GOLD#;3,9 %;4,0 %;Clé pour la hausse attendue de la BCE le 17 décembre : un chiffre élevé soutient l'euro
+2026-12-01;12:00;2026-12-01T15:00Z;US;ISM manufacturier (nov.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;55,2 · prix payés 71,1;55,5 · prix payés 75,2;Surveiller les prix payés : une hausse renforce le scénario d'une hausse de la Fed
+2026-12-01;12:00;2026-12-01T15:00Z;US;Offres d'emploi JOLTS (oct.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;7,5 M;7,52 M;
 2026-12-01;18:30;2026-12-01T21:30Z;US;Stocks de pétrole API;1;OILCash#,BRENTCash#;;;
-2026-12-02;07:00;2026-12-02T10:00Z;EU;Inflation zone euro (nov., provisoire);2;EURUSD#;;4,0 % (oct.);Date et heure à confirmer, clé pour la hausse attendue de la BCE en décembre
-2026-12-02;10:15;2026-12-02T13:15Z;US;Emplois privés ADP (nov.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;;Avant-goût du NFP de vendredi
+2026-12-02;07:00;2026-12-02T10:00Z;EU;Chômage zone euro (oct.);1;EURUSD#;6,5 %;6,5 %;
+2026-12-02;10:15;2026-12-02T13:15Z;US;Emplois privés ADP (nov.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;+80 k;+86 k;Avant-goût du NFP de vendredi
 2026-12-02;12:30;2026-12-02T15:30Z;US;Stocks de pétrole EIA;2;OILCash#,BRENTCash#;;;Baisse des stocks = soutien du brut
 2026-12-03;10:30;2026-12-03T13:30Z;US;Inscriptions au chômage;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;;
-2026-12-03;12:00;2026-12-03T15:00Z;US;ISM des services (nov.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;;Date à confirmer (3 ou 4 déc.)
+2026-12-03;12:00;2026-12-03T15:00Z;US;ISM des services (nov.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;54,5;54,5;Les services pèsent le plus dans l'économie américaine
+2026-12-03;12:00;2026-12-03T15:00Z;US;Commandes à l'industrie (oct.);1;US500Cash#,US100Cash#;+0,5 %;+1,8 %;
 2026-12-03;12:30;2026-12-03T15:30Z;US;Stocks de gaz EIA;2;NGASCash#;;;
-2026-12-04;10:30;2026-12-04T13:30Z;US;Rapport sur l'emploi (nov.) : NFP, chômage, salaires;3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;Dernier rapport emploi avant la Fed du 9 décembre, gros mouvement sur l'or et le dollar
-2026-12-04;12:00;2026-12-04T15:00Z;US;Confiance Michigan (déc., prélim.);1;US500Cash#,US100Cash#,EURUSD#;;51,5;Surveiller les anticipations d'inflation
+2026-12-04;10:30;2026-12-04T13:30Z;US;Rapport sur l'emploi (nov.) : NFP, chômage, salaires;3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;+90 k · chômage 4,1 % · salaires +0,3 %;+165 k · 4,1 % · +0,4 %;Dernier rapport emploi avant la Fed du 9 décembre (période de silence de la Fed en cours), gros mouvement sur l'or et le dollar
+2026-12-04;12:00;2026-12-04T15:00Z;US;Confiance Michigan (déc., prélim.);1;US500Cash#,US100Cash#,EURUSD#;51,9;51,5;Date à confirmer, surveiller les anticipations d'inflation
 2026-12-04;16:00;2026-12-04T19:00Z;EA;Fermeture du vendredi : l'EA ferme tout;0;;;;
-2026-12-09;16:00;2026-12-09T19:00Z;US;Fed : décision sur les taux, projections et conférence;3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;hausse de 25 pb (FedWatch ~94–99 %);;plus tard
-2026-12-10;10:30;2026-12-10T13:30Z;US;Inflation CPI (nov.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;plus tard
+2026-12-08;07:00;2026-12-08T10:00Z;EU;Indice ZEW allemand (déc.);1;EURUSD#;;;Date et heure à confirmer
+2026-12-08;10:30;2026-12-08T13:30Z;US;Balance commerciale (oct.) et productivité (T3 révisé);1;US500Cash#,US100Cash#,EURUSD#,USDJPY#;;;
+2026-12-08;18:30;2026-12-08T21:30Z;US;Stocks de pétrole API;1;OILCash#,BRENTCash#;;;
+2026-12-09;12:30;2026-12-09T15:30Z;US;Stocks de pétrole EIA;2;OILCash#,BRENTCash#;;;Quelques heures avant la Fed
+2026-12-09;16:00;2026-12-09T19:00Z;US;Fed : décision sur les taux, projections et conférence (16h30);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;hausse de 25 pb à 4,00–4,25 % (~95 %);3,75–4,00 %;Conférence de Kevin Warsh à 16h30, le ton sur 2027 fera bouger l'or et le dollar
+2026-12-10;10:30;2026-12-10T13:30Z;US;Inflation CPI (nov.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;Au lendemain de la Fed, volatilité forte sur l'or et les indices
+2026-12-10;10:30;2026-12-10T13:30Z;US;Inscriptions au chômage;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;;
+2026-12-10;12:30;2026-12-10T15:30Z;US;Stocks de gaz EIA;2;NGASCash#;;;
+2026-12-11;04:00;2026-12-11T07:00Z;UK;PIB mensuel britannique (oct.);2;GBPUSD#;;;Date et heure à confirmer
+2026-12-11;16:00;2026-12-11T19:00Z;EA;Fermeture du vendredi : l'EA ferme tout;0;;;;Fin de la période de silence de la Fed : discours possibles
 2026-12-16;10:30;2026-12-16T13:30Z;US;Ventes au détail (nov.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;plus tard
-2026-12-18;00:00;2026-12-18T03:00Z;JP;BoJ : décision sur les taux;3;USDJPY#,GOLD#;hausse à 1,50 % (sondage Reuters);;plus tard
+2026-12-17;09:00;2026-12-17T12:00Z;UK;BoE : décision sur les taux;3;GBPUSD#,GOLD#;maintien à 4,00 % (sondage Reuters);;plus tard
+2026-12-17;10:15;2026-12-17T13:15Z;EU;BCE : décision sur les taux et conférence;3;EURUSD#,GOLD#;hausse à 2,75 % (sondage Reuters);2,50 %;plus tard
+2026-12-18;00:00;2026-12-18T03:00Z;JP;BoJ : décision sur les taux;3;USDJPY#,GOLD#;hausse à 1,50 % (sondage Reuters);1,25 %;plus tard
+2026-12-23;10:30;2026-12-23T13:30Z;US;Inflation PCE (nov.) et PIB du 3e trimestre (3e estimation);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;plus tard
