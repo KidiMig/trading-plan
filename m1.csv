@@ -1,4 +1,4 @@
-#generated_utc;2026.12.01 06:40
+#generated_utc;2026.12.01 06:55
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-11-30;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;EURUSD#;SELL;rebond;1.09250;1.09350;1.09650;1.08450;1.08850;en attente de la zone;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
