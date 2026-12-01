@@ -1,7 +1,7 @@
-#generated_utc;2026.12.01 13:16
+#generated_utc;2026.12.01 13:31
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-01;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
-ZONE;US100Cash#;BUY;rebond;27180.00;27250.00;26810.00;28130.00;27700.00;dans la zone, attente d'une clôture M1 au-dessus de 27236.40;dans la zone, attente d'une clôture M5 au-dessus de 27305.15;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;US100Cash#;BUY;rebond;27180.00;27250.00;26810.00;28130.00;27700.00;dans la zone, attente d'une clôture M1 au-dessus de 27223.52;dans la zone, attente d'une clôture M5 au-dessus de 27305.15;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;BUY;cassure;27390.00;27500.00;26950.00;28400.00;27740.00;CASSURE : attente d'une clôture M1 au-dessus de 27390.00;CASSURE : attente d'une clôture M5 au-dessus de 27390.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;BUY;rebond;7345.00;7360.00;7285.00;7510.00;7420.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;BUY;cassure;7400.00;7418.00;7325.00;7570.00;7500.00;CASSURE : attente d'une clôture M1 au-dessus de 7400.00;CASSURE : attente d'une clôture M5 au-dessus de 7400.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
