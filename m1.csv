@@ -1,9 +1,9 @@
-#generated_utc;2026.12.01 15:37
+#generated_utc;2026.12.01 15:52
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-01;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US100Cash#;BUY;rebond;27180.00;27250.00;26810.00;28130.00;27700.00;SIGNAL M1 à 10:49, prix 27216.47, SL 26810.00, ratio 2.25;SIGNAL M5 à 11:50, prix 27318.10, SL 26810.00, ratio 1.60;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;BUY;cassure;27390.00;27500.00;26950.00;28400.00;27740.00;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;US500Cash#;BUY;rebond;7345.00;7360.00;7285.00;7510.00;7420.00;annulée : l'autre zone de ce marché a eu son signal M1;dans la zone, attente d'une clôture M5 au-dessus de 7392.66;mèche 0 / sens M5 4 / spread 1 / ratio 6 / horaires 0
+ZONE;US500Cash#;BUY;rebond;7345.00;7360.00;7285.00;7510.00;7420.00;annulée : l'autre zone de ce marché a eu son signal M1;signal M5 écarté : ratio 1.01 trop faible, zone gardée;mèche 0 / sens M5 4 / spread 1 / ratio 6 / horaires 0
 ZONE;US500Cash#;BUY;cassure;7400.00;7418.00;7325.00;7570.00;7500.00;CASSURE : SIGNAL M1 à 11:59, prix 7400.75, SL 7325.00, ratio 2.23;CASSURE : attente d'une clôture M5 au-dessus de 7400.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;EURUSD#;SELL;rebond;1.09350;1.09450;1.09700;1.08650;1.08900;objectif atteint sans signal;objectif atteint sans signal;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;159.500;159.600;159.200;160.350;159.950;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
