@@ -1,4 +1,4 @@
-#generated_utc;2026.12.01 07:55
+#generated_utc;2026.12.01 08:10
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-11-30;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;EURUSD#;SELL;rebond;1.09250;1.09350;1.09650;1.08450;1.08850;en attente de la zone;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -19,8 +19,8 @@ SIG;2026-11-27;US500Cash#;BUY;rebond;M5;2026.11.27 12:25;7251.75;7165.00;7420.00
 SIG;2026-11-27;GBPUSD#;BUY;rebond;M1;2026.11.27 12:52;1.31058;1.30720;1.31900;1.31400;2.49;0.00013;clôturé au cours;-0.39;0.02;0.43;2026.11.27 16:00
 SIG;2026-11-27;OILCash#;BUY;rebond;M1;2026.11.27 13:18;84.58;84.10;89.95;87.55;11.19;0.03;stop;-1.00;0.00;1.04;2026.11.27 13:28
 SIG;2026-11-27;BRENTCash#;BUY;rebond;M1;2026.11.27 13:18;93.79;92.95;99.30;96.45;6.56;0.03;clôturé au cours;-0.17;0.00;0.86;2026.11.27 16:00
-SIG;2026-11-30;GBPUSD#;SELL;cassure;M5;2026.11.30 10:05;1.30536;1.30950;1.29650;1.30150;2.14;0.00012;ouvert;;0.92;0.33;
-SIG;2026-11-30;EURUSD#;SELL;cassure;M5;2026.11.30 10:10;1.08935;1.09300;1.08200;1.08450;2.01;0.00010;ouvert;;0.80;0.41;
+SIG;2026-11-30;GBPUSD#;SELL;cassure;M5;2026.11.30 10:05;1.30536;1.30950;1.29650;1.30150;2.14;0.00012;ouvert;;0.92;0.61;
+SIG;2026-11-30;EURUSD#;SELL;cassure;M5;2026.11.30 10:10;1.08935;1.09300;1.08200;1.08450;2.01;0.00010;ouvert;;0.80;0.61;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;5;0;3;0;2;-1.56
 RESUME;M5;5;0;1;0;4;-0.13
