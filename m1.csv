@@ -1,4 +1,4 @@
-#generated_utc;2026.12.01 16:00
+#generated_utc;2026.12.01 16:15
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-01;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US100Cash#;BUY;rebond;27180.00;27250.00;26810.00;28130.00;27700.00;SIGNAL M1 à 10:49, prix 27216.47, SL 26810.00, ratio 2.25;SIGNAL M5 à 11:50, prix 27318.10, SL 26810.00, ratio 1.60;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -24,7 +24,7 @@ SIG;2026-11-30;EURUSD#;SELL;cassure;M5;2026.11.30 10:10;1.08935;1.09300;1.08200;
 SIG;2026-12-01;US100Cash#;BUY;rebond;M1;2026.12.01 10:49;27216.47;26810.00;28130.00;27700.00;2.25;1.95;ouvert;;0.58;0.28;
 SIG;2026-12-01;US100Cash#;BUY;rebond;M5;2026.12.01 11:50;27318.10;26810.00;28130.00;27700.00;1.60;1.95;ouvert;;0.26;0.40;
 SIG;2026-12-01;US500Cash#;BUY;cassure;M1;2026.12.01 11:59;7400.75;7325.00;7570.00;7500.00;2.23;0.65;ouvert;;0.14;0.68;
-SIG;2026-12-01;US500Cash#;BUY;cassure;M5;2026.12.01 13:00;7401.45;7325.00;7570.00;7500.00;2.20;0.65;ouvert;;0.00;0.00;
+SIG;2026-12-01;US500Cash#;BUY;cassure;M5;2026.12.01 13:00;7401.45;7325.00;7570.00;7500.00;2.20;0.65;ouvert;;0.06;0.10;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;7;1;3;0;3;2.12
 RESUME;M5;7;1;1;0;5;2.53
