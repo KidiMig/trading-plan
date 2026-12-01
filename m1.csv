@@ -1,9 +1,9 @@
-#generated_utc;2026.12.01 14:49
+#generated_utc;2026.12.01 14:51
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-01;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
-ZONE;US100Cash#;BUY;rebond;27180.00;27250.00;26810.00;28130.00;27700.00;SIGNAL M1 à 10:49, prix 27216.47, SL 26810.00, ratio 2.25;dans la zone, attente d'une clôture M5 au-dessus de 27224.02;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;US100Cash#;BUY;cassure;27390.00;27500.00;26950.00;28400.00;27740.00;annulée : l'autre zone de ce marché a eu son signal M1;CASSURE : attente d'une clôture M5 au-dessus de 27390.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;US500Cash#;BUY;rebond;7345.00;7360.00;7285.00;7510.00;7420.00;signal M1 écarté : ratio 1.20 trop faible, zone gardée;dans la zone, attente d'une clôture M5 au-dessus de 7381.34;mèche 0 / sens M5 0 / spread 0 / ratio 1 / horaires 0
+ZONE;US100Cash#;BUY;rebond;27180.00;27250.00;26810.00;28130.00;27700.00;SIGNAL M1 à 10:49, prix 27216.47, SL 26810.00, ratio 2.25;SIGNAL M5 à 11:50, prix 27318.10, SL 26810.00, ratio 1.60;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;US100Cash#;BUY;cassure;27390.00;27500.00;26950.00;28400.00;27740.00;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;US500Cash#;BUY;rebond;7345.00;7360.00;7285.00;7510.00;7420.00;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;signal M5 écarté : ratio 1.10 trop faible, zone gardée;mèche 0 / sens M5 1 / spread 0 / ratio 2 / horaires 0
 ZONE;US500Cash#;BUY;cassure;7400.00;7418.00;7325.00;7570.00;7500.00;CASSURE : attente d'une clôture M1 au-dessus de 7400.00;CASSURE : attente d'une clôture M5 au-dessus de 7400.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;EURUSD#;SELL;rebond;1.09350;1.09450;1.09700;1.08650;1.08900;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;159.500;159.600;159.200;160.350;159.950;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -21,7 +21,8 @@ SIG;2026-11-27;OILCash#;BUY;rebond;M1;2026.11.27 13:18;84.58;84.10;89.95;87.55;1
 SIG;2026-11-27;BRENTCash#;BUY;rebond;M1;2026.11.27 13:18;93.79;92.95;99.30;96.45;6.56;0.03;clôturé au cours;-0.17;0.00;0.86;2026.11.27 16:00
 SIG;2026-11-30;GBPUSD#;SELL;cassure;M5;2026.11.30 10:05;1.30536;1.30950;1.29650;1.30150;2.14;0.00012;ouvert;;0.92;0.95;
 SIG;2026-11-30;EURUSD#;SELL;cassure;M5;2026.11.30 10:10;1.08935;1.09300;1.08200;1.08450;2.01;0.00010;ouvert;;0.80;0.89;
-SIG;2026-12-01;US100Cash#;BUY;rebond;M1;2026.12.01 10:49;27216.47;26810.00;28130.00;27700.00;2.25;1.95;ouvert;;0.19;0.28;
+SIG;2026-12-01;US100Cash#;BUY;rebond;M1;2026.12.01 10:49;27216.47;26810.00;28130.00;27700.00;2.25;1.95;ouvert;;0.27;0.28;
+SIG;2026-12-01;US100Cash#;BUY;rebond;M5;2026.12.01 11:50;27318.10;26810.00;28130.00;27700.00;1.60;1.95;ouvert;;0.02;0.08;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;6;0;3;0;3;-1.56
-RESUME;M5;5;0;1;0;4;-0.13
+RESUME;M5;6;0;1;0;5;-0.13
