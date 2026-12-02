@@ -1,4 +1,4 @@
-; Réglages du compte DÉMO XM 27743317 (test agressif à 20 %) - PlanExecutor v1.57
+; Réglages du compte DÉMO XM 27743317 (test agressif à 20 %) - PlanExecutor v1.58
 ; Les jetons (GitHubToken, RoutineToken) et l'adresse RoutineURL se saisissent dans MT5, jamais dans ce fichier.
 DataBranch=live
 RiskPercent=20

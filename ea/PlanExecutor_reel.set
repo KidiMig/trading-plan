@@ -1,6 +1,6 @@
-; Réglages du compte réel (20 % de risque, 1 seule position, seulement les 3 premières zones du plan) - PlanExecutor v1.57
+; Réglages du compte réel (20 % de risque, 1 seule position, seulement les 3 premiers marchés du plan) - PlanExecutor v1.58
 ; Mêmes options que le démo (feu vert de Claude, ordres de Claude, réveils, cassures, alerte mouvement brutal, coup du mois).
-; Seuls les montants changent : 20 % de risque, 1 seule position (toute la marge sur le meilleur trade), 3 premières zones du plan, gain minimum 40 € (refuse les trades trop petits à cause de la marge).
+; Seuls les montants changent : 20 % de risque, 1 seule position (toute la marge sur le meilleur trade), 3 premiers marchés du plan (rebond et cassure ensemble), gain minimum 40 € (refuse les trades trop petits à cause de la marge).
 ; Les jetons (GitHubToken, RoutineToken) et l'adresse RoutineURL se saisissent dans MT5, jamais dans ce fichier.
 DataBranch=reel
 RiskPercent=20

@@ -10,6 +10,9 @@
 //|    GOLD#;SELL;4205;4219;4255;4115;4150                            |
 //|    8e colonne facultative COUP = coup du mois (v1.45)            |
 //|    ou CASSURE = entrée sur cassure d'un niveau (v1.51)           |
+//|  v1.58 : PriorityZones compte les MARCHÉS, pas les lignes : le   |
+//|    rebond et la cassure d'un marché partagent une place, et un   |
+//|    marché dont toutes les zones sont refusées laisse sa place    |
 //|  v1.57 : indices US (IndexSymbols) : aucune entrée ni feu vert   |
 //|    anticipé avant l'ouverture de Wall Street (IndexOpenNY, heure |
 //|    de New York, été/hiver calculés) ; l'état des zones (demandes |
@@ -58,7 +61,7 @@
 //|  positions et les trades dans xm.csv (branche « live » du dépôt). |
 //+------------------------------------------------------------------+
 #property copyright "Plan de trading du jour"
-#property version   "1.57"
+#property version   "1.58"
 
 #include <Trade\Trade.mqh>
 
@@ -83,7 +86,7 @@ input ENUM_ENTRY_MODE EntryMode = ENTRY_M5; // Mode d'entrée dans la zone
 input string PlanURL            = "https://raw.githubusercontent.com/kidimig/trading-plan/main/plan.csv"; // Adresse du plan
 input double RiskPercent        = 1.0;   // Risque par trade (% du solde)
 input int    MaxPositions       = 2;     // Positions ouvertes maximum en même temps
-input int    PriorityZones      = 0;     // v1.47 : 0 = toutes les zones ; N = seules les N premières zones du plan peuvent entrer, les autres attendent en réserve
+input int    PriorityZones      = 0;     // 0 = tous les marchés ; N = seuls les N premiers marchés du plan entrent (rebond et cassure ensemble, un marché refusé laisse sa place)
 input int    MaxLossesPerDay    = 2;     // Arrêt pour la journée après N pertes
 input double MinRR              = 1.5;   // Ratio gain/risque minimum à l'entrée
 input bool   DayFilter          = true;  // v1.48 : vente seulement sous l'ouverture du jour, achat seulement au-dessus
@@ -780,20 +783,41 @@ string HandleConfirm(const string act, long id, const string why)
    return act + " n°" + IntegerToString(id) + " ignoré : demande inconnue";
   }
 
+// v1.58 : les places prioritaires vont aux N premiers MARCHÉS du plan (rebond et cassure d'un même
+// marché partagent une place). Un marché compte s'il a encore une zone active ou une position ouverte :
+// un marché dont toutes les zones sont refusées, invalidées ou terminées laisse sa place au suivant.
 void MarkReserve()
   {
-   int used = 0;
+   string counted[];
    for(int i = 0; i < ArraySize(zones); i++)
      {
-      bool occupies = !zones[i].done || CountPositions(zones[i].sym) > 0;
       if(PriorityZones <= 0)
         {
          zones[i].reserve = false;
          continue;
         }
-      zones[i].reserve = (!zones[i].done && used >= PriorityZones);
-      if(occupies && !zones[i].reserve)
-         used++;
+      string sym = zones[i].sym;
+      int idx = -1;
+      for(int k = 0; k < ArraySize(counted); k++)
+         if(counted[k] == sym)
+           {
+            idx = k;
+            break;
+           }
+      if(idx < 0)
+        {
+         bool alive = (CountPositions(sym) > 0);
+         for(int j = 0; j < ArraySize(zones) && !alive; j++)
+            if(zones[j].sym == sym && !zones[j].done)
+               alive = true;
+         if(alive)
+           {
+            idx = ArraySize(counted);
+            ArrayResize(counted, idx + 1);
+            counted[idx] = sym;
+           }
+        }
+      zones[i].reserve = (!zones[i].done && (idx < 0 || idx >= PriorityZones));
      }
   }
 
@@ -1134,7 +1158,7 @@ int LossesToday()
 //+------------------------------------------------------------------+
 string lotNote = "";   // explique une réduction du volume (marge insuffisante)
 string lotDiag = "";   // v1.55 : chiffres du dernier refus « lot minimum »
-const string EA_VERSION = "1.57";
+const string EA_VERSION = "1.58";
 
 // Coup du mois : clé du mois en cours (heure de Cayenne), ex. 202611
 string CoupMonth()
@@ -1216,7 +1240,7 @@ void TryEnter(Zone &z, const MqlRates &r[])
      }
    if(z.reserve)
      {
-      z.status = StringFormat("signal ignoré : zone en réserve (seules les %d premières zones actives du plan entrent)", PriorityZones);
+      z.status = StringFormat("signal ignoré : marché en réserve (seuls les %d premiers marchés actifs du plan entrent)", PriorityZones);
       return;
      }
    string idx = IndexBlock(z.sym);     // v1.57 : indices US avant l'ouverture de Wall Street
@@ -2538,7 +2562,7 @@ void UpdateComment()
    s += "Entrées : " + (why == "" ? "autorisées" : "bloquées (" + why + ")") + "\n";
    s += StringFormat("Mode : %s · risque %.1f %% · positions %d/%d · pertes du jour %d/%d%s\n",
                      EntryModeName(), RiskPercent, CountPositions(""), MaxPositions, LossesToday(), MaxLossesPerDay,
-                     PriorityZones > 0 ? StringFormat(" · %d zones prioritaires, les autres en réserve", PriorityZones) : "");
+                     PriorityZones > 0 ? StringFormat(" · %d marchés prioritaires, les autres en réserve", PriorityZones) : "");
    for(int i = 0; i < ArraySize(zones); i++)
      {
       Zone z = zones[i];
