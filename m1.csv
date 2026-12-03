@@ -1,4 +1,4 @@
-#generated_utc;2026.12.03 02:56
+#generated_utc;2026.12.03 03:11
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-02;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;EURUSD#;SELL;rebond;1.08750;1.08880;1.09320;1.07600;1.08200;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -11,7 +11,7 @@ ZONE;OILCash#;BUY;cassure;88.80;89.20;86.75;93.20;91.90;CASSURE : attente d'une 
 ZONE;GBPUSD#;SELL;rebond;1.30450;1.30580;1.30850;1.29650;1.30150;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;BUY;rebond;7350.00;7370.00;7295.00;7520.00;7415.00;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;BUY;cassure;7420.00;7438.00;7345.00;7590.00;7495.00;CASSURE : SIGNAL M1 à 10:33, prix 7423.07, SL 7345.00, ratio 2.14;CASSURE : SIGNAL M5 à 10:35, prix 7425.19, SL 7345.00, ratio 2.06;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;US100Cash#;BUY;rebond;27120.00;27220.00;26790.00;28080.00;27560.00;signal M1 hors des horaires d'entrée, zone gardée;signal M5 hors des horaires d'entrée, zone gardée;mèche 164 / sens M5 0 / spread 0 / ratio 0 / horaires 315
+ZONE;US100Cash#;BUY;rebond;27120.00;27220.00;26790.00;28080.00;27560.00;signal M1 hors des horaires d'entrée, zone gardée;signal M5 hors des horaires d'entrée, zone gardée;mèche 164 / sens M5 0 / spread 0 / ratio 0 / horaires 318
 ZONE;US100Cash#;BUY;cassure;27510.00;27610.00;27080.00;28480.00;28100.00;CASSURE : attente d'une clôture M1 au-dessus de 27510.00;CASSURE : attente d'une clôture M5 au-dessus de 27510.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GOLD#;SELL;rebond;3660.00;3677.00;3712.00;3556.00;3585.00;SIGNAL M1 à 11:00, prix 3660.03, SL 3712.00, ratio 2.00;SIGNAL M5 à 11:35, prix 3651.30, SL 3712.00, ratio 1.57;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;SILVER#;SELL;rebond;44.200;44.480;45.400;41.800;42.900;invalidée (stop journalier touché);SIGNAL M5 à 11:25, prix 44.262, SL 45.400, ratio 2.16;mèche 0 / sens M5 107 / spread 114 / ratio 0 / horaires 167
