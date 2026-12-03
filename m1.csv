@@ -1,9 +1,9 @@
-#generated_utc;2026.12.03 14:11
+#generated_utc;2026.12.03 14:26
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-03;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;EURUSD#;SELL;rebond;1.08430;1.08560;1.08800;1.07650;1.08050;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;rebond;1.29980;1.30100;1.30400;1.29150;1.29550;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;USDJPY#;BUY;rebond;160.000;160.200;159.700;161.150;160.800;signal M1 écarté : pas de mèche de rejet dans la zone, zone gardée;signal M5 écarté : ratio 1.23 trop faible, zone gardée;mèche 70 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;USDJPY#;BUY;rebond;160.000;160.200;159.700;161.150;160.800;signal M1 écarté : pas de mèche de rejet dans la zone, zone gardée;signal M5 écarté : ratio 1.12 trop faible, zone gardée;mèche 85 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;BRENTCash#;BUY;rebond;94.20;94.50;92.60;98.00;96.50;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;OILCash#;BUY;rebond;84.00;84.35;82.55;87.70;85.75;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;NGASCash#;BUY;rebond;3.100;3.115;3.025;3.280;3.205;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
