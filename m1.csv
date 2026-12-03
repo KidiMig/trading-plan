@@ -1,4 +1,4 @@
-#generated_utc;2026.12.03 03:11
+#generated_utc;2026.12.03 03:21
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-02;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;EURUSD#;SELL;rebond;1.08750;1.08880;1.09320;1.07600;1.08200;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -25,8 +25,8 @@ SIG;2026-11-27;US500Cash#;BUY;rebond;M5;2026.11.27 12:25;7251.75;7165.00;7420.00
 SIG;2026-11-27;GBPUSD#;BUY;rebond;M1;2026.11.27 12:52;1.31058;1.30720;1.31900;1.31400;2.49;0.00013;clôturé au cours;-0.39;0.02;0.43;2026.11.27 16:00
 SIG;2026-11-27;OILCash#;BUY;rebond;M1;2026.11.27 13:18;84.58;84.10;89.95;87.55;11.19;0.03;stop;-1.00;0.00;1.04;2026.11.27 13:28
 SIG;2026-11-27;BRENTCash#;BUY;rebond;M1;2026.11.27 13:18;93.79;92.95;99.30;96.45;6.56;0.03;clôturé au cours;-0.17;0.00;0.86;2026.11.27 16:00
-SIG;2026-11-30;GBPUSD#;SELL;cassure;M5;2026.11.30 10:05;1.30536;1.30950;1.29650;1.30150;2.14;0.00012;ouvert (objectif 1 atteint);;1.71;0.95;
-SIG;2026-11-30;EURUSD#;SELL;cassure;M5;2026.11.30 10:10;1.08935;1.09300;1.08200;1.08450;2.01;0.00010;ouvert (objectif 1 atteint);;1.87;0.89;
+SIG;2026-11-30;GBPUSD#;SELL;cassure;M5;2026.11.30 10:05;1.30536;1.30950;1.29650;1.30150;2.14;0.00012;ouvert (objectif 1 atteint);;1.92;0.95;
+SIG;2026-11-30;EURUSD#;SELL;cassure;M5;2026.11.30 10:10;1.08935;1.09300;1.08200;1.08450;2.01;0.00010;objectif;2.01;2.01;0.89;2026.12.03 00:21
 SIG;2026-12-01;US100Cash#;BUY;rebond;M1;2026.12.01 10:49;27216.47;26810.00;28130.00;27700.00;2.25;1.95;ouvert;;0.87;0.28;
 SIG;2026-12-01;US100Cash#;BUY;rebond;M5;2026.12.01 11:50;27318.10;26810.00;28130.00;27700.00;1.60;1.95;ouvert;;0.50;0.40;
 SIG;2026-12-01;US500Cash#;BUY;cassure;M1;2026.12.01 11:59;7400.75;7325.00;7570.00;7500.00;2.23;0.65;ouvert;;0.35;0.68;
@@ -43,4 +43,4 @@ SIG;2026-12-02;BRENTCash#;BUY;rebond;M5;2026.12.02 12:45;98.73;96.40;102.25;100.
 SIG;2026-12-02;BRENTCash#;BUY;rebond;M1;2026.12.02 13:05;98.49;96.40;102.25;100.20;1.80;0.03;ouvert;;0.14;0.47;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;11;2;3;0;6;5.38
-RESUME;M5;13;2;2;0;9;3.47
+RESUME;M5;13;3;2;0;8;5.49
