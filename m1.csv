@@ -1,4 +1,4 @@
-#generated_utc;2026.12.04 15:35
+#generated_utc;2026.12.04 15:50
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-04;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;EURUSD#;SELL;rebond;1.08160;1.08280;1.08480;1.07550;1.07910;invalidée (stop journalier touché);invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -6,7 +6,7 @@ ZONE;EURUSD#;SELL;cassure;1.07810;1.07880;1.08190;1.07150;1.07500;CASSURE : inva
 ZONE;GBPUSD#;SELL;rebond;1.29600;1.29720;1.29970;1.28850;1.29200;invalidée (stop journalier touché);invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;cassure;1.29080;1.29160;1.29570;1.28250;1.28600;CASSURE : invalidée (stop journalier touché);CASSURE : invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;160.650;160.800;160.350;161.650;161.400;SIGNAL M1 à 10:46, prix 160.596, SL 160.350, ratio 4.28;SIGNAL M5 à 10:50, prix 160.596, SL 160.350, ratio 4.28;mèche 1 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;NGASCash#;BUY;rebond;3.295;3.310;3.230;3.460;3.395;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;SIGNAL M5 à 11:35, prix 3.322, SL 3.230, ratio 1.50;mèche 0 / sens M5 59 / spread 76 / ratio 0 / horaires 0
+ZONE;NGASCash#;BUY;rebond;3.295;3.310;3.230;3.460;3.395;dans la zone, attente d'une clôture M1 au-dessus de 3.288;SIGNAL M5 à 11:35, prix 3.322, SL 3.230, ratio 1.50;mèche 0 / sens M5 69 / spread 78 / ratio 0 / horaires 0
 ZONE;BRENTCash#;BUY;rebond;92.80;93.10;91.00;97.00;94.95;SIGNAL M1 à 10:53, prix 93.40, SL 91.05, ratio 1.53;SIGNAL M5 à 10:00, prix 93.34, SL 91.00, ratio 1.56;mèche 5 / sens M5 21 / spread 25 / ratio 0 / horaires 0
 ZONE;OILCash#;BUY;rebond;82.75;83.00;80.95;86.80;84.90;SIGNAL M1 à 10:31, prix 83.07, SL 80.95, ratio 1.76;SIGNAL M5 à 10:00, prix 83.14, SL 80.95, ratio 1.67;mèche 0 / sens M5 25 / spread 30 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
@@ -40,7 +40,7 @@ SIG;2026-12-04;OILCash#;BUY;rebond;M1;2026.12.04 10:31;83.07;80.95;86.80;84.90;1
 SIG;2026-12-04;USDJPY#;BUY;rebond;M1;2026.12.04 10:46;160.596;160.350;161.650;161.400;4.28;0.016;ouvert;;0.65;0.65;
 SIG;2026-12-04;USDJPY#;BUY;rebond;M5;2026.12.04 10:50;160.596;160.350;161.650;161.400;4.28;0.015;ouvert;;0.65;0.65;
 SIG;2026-12-04;BRENTCash#;BUY;rebond;M1;2026.12.04 10:53;93.40;91.05;97.00;94.95;1.53;0.03;ouvert;;0.09;0.35;
-SIG;2026-12-04;NGASCash#;BUY;rebond;M5;2026.12.04 11:35;3.322;3.230;3.460;3.395;1.50;0.011;ouvert;;0.22;0.21;
+SIG;2026-12-04;NGASCash#;BUY;rebond;M5;2026.12.04 11:35;3.322;3.230;3.460;3.395;1.50;0.011;ouvert;;0.22;0.48;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;14;2;8;1;3;0.38
 RESUME;M5;17;4;8;1;4;1.63
