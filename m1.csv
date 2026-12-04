@@ -1,4 +1,4 @@
-#generated_utc;2026.12.04 12:42
+#generated_utc;2026.12.04 12:57
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-04;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;EURUSD#;SELL;rebond;1.08160;1.08280;1.08480;1.07550;1.07910;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -6,9 +6,9 @@ ZONE;EURUSD#;SELL;cassure;1.07810;1.07880;1.08190;1.07150;1.07500;CASSURE : atte
 ZONE;GBPUSD#;SELL;rebond;1.29600;1.29720;1.29970;1.28850;1.29200;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;cassure;1.29080;1.29160;1.29570;1.28250;1.28600;CASSURE : attente d'une clôture M1 sous 1.29160;CASSURE : attente d'une clôture M5 sous 1.29160;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;160.650;160.800;160.350;161.650;161.400;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;NGASCash#;BUY;rebond;3.295;3.310;3.230;3.460;3.395;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;dans la zone, attente d'une clôture M5 au-dessus de 3.331;mèche 0 / sens M5 2 / spread 3 / ratio 0 / horaires 0
-ZONE;BRENTCash#;BUY;rebond;92.80;93.10;91.00;97.00;94.95;dans la zone, attente d'une clôture M1 au-dessus de 93.17;dans la zone, attente d'une clôture M5 au-dessus de 93.22;mèche 5 / sens M5 0 / spread 1 / ratio 0 / horaires 0
-ZONE;OILCash#;BUY;rebond;82.75;83.00;80.95;86.80;84.90;signal M1 écarté : spread 0.03 pour une bougie de 0.03, zone gardée;dans la zone, attente d'une clôture M5 au-dessus de 83.02;mèche 0 / sens M5 0 / spread 8 / ratio 0 / horaires 0
+ZONE;NGASCash#;BUY;rebond;3.295;3.310;3.230;3.460;3.395;dans la zone, attente d'une clôture M1 au-dessus de 3.304;dans la zone, attente d'une clôture M5 au-dessus de 3.331;mèche 0 / sens M5 3 / spread 9 / ratio 0 / horaires 0
+ZONE;BRENTCash#;BUY;rebond;92.80;93.10;91.00;97.00;94.95;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;dans la zone, attente d'une clôture M5 au-dessus de 93.22;mèche 5 / sens M5 6 / spread 6 / ratio 0 / horaires 0
+ZONE;OILCash#;BUY;rebond;82.75;83.00;80.95;86.80;84.90;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;dans la zone, attente d'une clôture M5 au-dessus de 83.02;mèche 0 / sens M5 9 / spread 14 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
 SIG;2026-11-27;NGASCash#;BUY;rebond;M5;2026.11.27 11:00;3.128;3.045;3.265;3.205;1.65;0.011;clôturé au cours;-0.13;0.22;0.42;2026.11.27 16:00
 SIG;2026-11-27;US500Cash#;BUY;rebond;M1;2026.11.27 12:07;7224.99;7165.00;7420.00;7325.00;3.25;0.65;objectif;3.25;3.30;0.15;2026.12.02 10:33
