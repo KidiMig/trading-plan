@@ -1,4 +1,4 @@
-#generated_utc;2026.12.07 13:14
+#generated_utc;2026.12.07 13:29
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-07;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7312.00;7330.00;7392.00;7150.00;7258.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -43,7 +43,7 @@ SIG;2026-12-04;USDJPY#;BUY;rebond;M1;2026.12.04 10:46;160.596;160.350;161.650;16
 SIG;2026-12-04;USDJPY#;BUY;rebond;M5;2026.12.04 10:50;160.596;160.350;161.650;161.400;4.28;0.015;clôturé au cours;0.05;0.65;0.65;2026.12.04 16:00
 SIG;2026-12-04;BRENTCash#;BUY;rebond;M1;2026.12.04 10:53;93.40;91.05;97.00;94.95;1.53;0.03;clôturé au cours;0.39;0.43;0.35;2026.12.04 16:00
 SIG;2026-12-04;NGASCash#;BUY;rebond;M5;2026.12.04 11:35;3.322;3.230;3.460;3.395;1.50;0.011;clôturé au cours;-0.48;0.22;0.87;2026.12.04 16:00
-SIG;2026-12-07;GOLD#;BUY;rebond;M1;2026.12.07 10:14;3762.19;3700.00;3866.00;3820.00;1.67;0.30;ouvert;;0.00;0.00;
+SIG;2026-12-07;GOLD#;BUY;rebond;M1;2026.12.07 10:14;3762.19;3700.00;3866.00;3820.00;1.67;0.30;ouvert;;0.05;0.07;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;15;5;8;1;1;1.25
 RESUME;M5;17;7;9;1;0;2.01
