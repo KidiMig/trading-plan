@@ -1,4 +1,4 @@
-#generated_utc;2026.12.07 15:36
+#generated_utc;2026.12.07 15:51
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-07;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7312.00;7330.00;7392.00;7150.00;7258.00;annulée : l'autre zone de ce marché a déjà son signal;annulée : l'autre zone de ce marché a déjà son signal;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -46,8 +46,8 @@ SIG;2026-12-04;NGASCash#;BUY;rebond;M5;2026.12.04 11:35;3.322;3.230;3.460;3.395;
 SIG;2026-12-07;GOLD#;BUY;rebond;M1;2026.12.07 10:14;3762.19;3700.00;3866.00;3820.00;1.67;0.30;ouvert;;0.43;0.19;
 SIG;2026-12-07;US100Cash#;SELL;cassure;M1;2026.12.07 10:39;26578.65;27000.00;25670.00;25960.00;2.16;1.95;ouvert;;0.48;0.16;
 SIG;2026-12-07;US100Cash#;SELL;cassure;M5;2026.12.07 10:40;26561.27;27000.00;25670.00;25960.00;2.03;1.95;ouvert;;0.42;0.19;
-SIG;2026-12-07;US500Cash#;SELL;cassure;M1;2026.12.07 11:31;7244.04;7325.00;7100.00;7150.00;1.78;0.65;ouvert;;0.14;0.30;
-SIG;2026-12-07;US500Cash#;SELL;cassure;M5;2026.12.07 11:40;7239.79;7325.00;7100.00;7150.00;1.64;0.65;ouvert;;0.05;0.25;
+SIG;2026-12-07;US500Cash#;SELL;cassure;M1;2026.12.07 11:31;7244.04;7325.00;7100.00;7150.00;1.78;0.65;ouvert;;0.23;0.30;
+SIG;2026-12-07;US500Cash#;SELL;cassure;M5;2026.12.07 11:40;7239.79;7325.00;7100.00;7150.00;1.64;0.65;ouvert;;0.17;0.25;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;17;5;8;1;3;1.25
 RESUME;M5;19;7;9;1;2;2.01
