@@ -1,9 +1,9 @@
-#generated_utc;2026.12.08 13:11
+#generated_utc;2026.12.08 13:26
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-08;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7285.00;7305.00;7360.00;7135.00;7205.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;SELL;cassure;7180.00;7198.00;7272.00;7000.00;7135.00;CASSURE : attente d'une clôture M1 sous 7198.00;CASSURE : attente d'une clôture M5 sous 7198.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;BRENTCash#;SELL;rebond;93.10;93.50;95.00;89.30;91.30;dans la zone, attente d'une clôture M1 sous 92.86;dans la zone, attente d'une clôture M5 sous 92.61;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;BRENTCash#;SELL;rebond;93.10;93.50;95.00;89.30;91.30;dans la zone, attente d'une clôture M1 sous 92.94;dans la zone, attente d'une clôture M5 sous 92.86;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;BRENTCash#;SELL;cassure;90.83;91.20;93.15;87.10;89.10;CASSURE : attente d'une clôture M1 sous 91.20;CASSURE : attente d'une clôture M5 sous 91.20;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;rebond;26790.00;26890.00;27200.00;25970.00;26360.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;cassure;26230.00;26330.00;26740.00;25380.00;25970.00;CASSURE : attente d'une clôture M1 sous 26330.00;CASSURE : attente d'une clôture M5 sous 26330.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
