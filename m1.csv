@@ -1,4 +1,4 @@
-#generated_utc;2026.12.08 07:35
+#generated_utc;2026.12.08 07:50
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-07;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7312.00;7330.00;7392.00;7150.00;7258.00;annulée : l'autre zone de ce marché a déjà son signal;annulée : l'autre zone de ce marché a déjà son signal;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
