@@ -1,4 +1,4 @@
-#generated_utc;2026.12.08 01:35
+#generated_utc;2026.12.08 01:50
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-07;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7312.00;7330.00;7392.00;7150.00;7258.00;annulée : l'autre zone de ce marché a déjà son signal;annulée : l'autre zone de ce marché a déjà son signal;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -9,7 +9,7 @@ ZONE;US100Cash#;SELL;rebond;26900.00;27000.00;27320.00;26050.00;26600.00;annulé
 ZONE;US100Cash#;SELL;cassure;26490.00;26580.00;27000.00;25670.00;25960.00;signal déjà noté;signal déjà noté;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;EURUSD#;BUY;rebond;1.08130;1.08280;1.07820;1.09180;1.08700;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;BUY;rebond;1.29600;1.29760;1.29380;1.30500;1.30180;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;BRENTCash#;BUY;rebond;92.70;93.10;91.20;96.90;95.80;signal M1 hors des horaires d'entrée, zone gardée;dans la zone, attente d'une clôture M5 au-dessus de 91.71;mèche 0 / sens M5 20 / spread 27 / ratio 0 / horaires 58
+ZONE;BRENTCash#;BUY;rebond;92.70;93.10;91.20;96.90;95.80;signal M1 hors des horaires d'entrée, zone gardée;dans la zone, attente d'une clôture M5 au-dessus de 91.71;mèche 0 / sens M5 20 / spread 27 / ratio 0 / horaires 73
 ZONE;OILCash#;BUY;rebond;82.50;82.90;81.00;86.70;85.40;SIGNAL M1 à 13:54, prix 82.98, SL 81.00, ratio 1.88;SIGNAL M5 à 15:20, prix 82.92, SL 81.00, ratio 1.97;mèche 0 / sens M5 0 / spread 1 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
 SIG;2026-11-27;NGASCash#;BUY;rebond;M5;2026.11.27 11:00;3.128;3.045;3.265;3.205;1.65;0.011;clôturé au cours;-0.13;0.22;0.42;2026.11.27 16:00
