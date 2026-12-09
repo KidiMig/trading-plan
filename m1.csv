@@ -1,7 +1,7 @@
-#generated_utc;2026.12.09 15:15
+#generated_utc;2026.12.09 15:19
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-09;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
-ZONE;US500Cash#;SELL;rebond;7260.00;7275.00;7345.00;7000.00;7135.00;dans la zone, attente d'une clôture M1 sous 7276.18;dans la zone, attente d'une clôture M5 sous 7265.34;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;US500Cash#;SELL;rebond;7260.00;7275.00;7345.00;7000.00;7135.00;SIGNAL M1 à 12:19, prix 7272.74, SL 7345.00, ratio 3.77;dans la zone, attente d'une clôture M5 sous 7265.34;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;SELL;cassure;7180.00;7198.00;7265.00;7000.00;7135.00;CASSURE : invalidée (stop journalier touché);CASSURE : invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;rebond;26700.00;26780.00;27100.00;25950.00;26370.00;SIGNAL M1 à 11:49, prix 26734.45, SL 27100.00, ratio 2.15;dans la zone, attente d'une clôture M5 sous 26729.54;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;cassure;26230.00;26330.00;26740.00;25380.00;25950.00;CASSURE : invalidée (stop journalier touché);CASSURE : invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -58,6 +58,7 @@ SIG;2026-12-09;BRENTCash#;SELL;rebond;M1;2026.12.09 11:47;93.17;95.20;89.30;91.6
 SIG;2026-12-09;OILCash#;SELL;rebond;M1;2026.12.09 11:47;83.46;85.15;80.20;81.80;1.93;0.03;ouvert;;0.00;0.20;
 SIG;2026-12-09;US100Cash#;SELL;rebond;M1;2026.12.09 11:49;26734.45;27100.00;25950.00;26370.00;2.15;1.95;ouvert;;0.00;0.51;
 SIG;2026-12-09;GBPUSD#;SELL;rebond;M5;2026.12.09 12:00;1.30460;1.30700;1.29550;1.29800;3.79;0.00015;ouvert;;0.00;0.74;
+SIG;2026-12-09;US500Cash#;SELL;rebond;M1;2026.12.09 12:19;7272.74;7345.00;7000.00;7135.00;3.77;0.65;ouvert;;0.00;0.00;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
-RESUME;M1;22;5;8;1;8;1.25
+RESUME;M1;23;5;8;1;9;1.25
 RESUME;M5;24;7;10;1;6;1.01
