@@ -1,4 +1,4 @@
-#generated_utc;2026.12.09 01:30
+#generated_utc;2026.12.09 01:45
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-08;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7285.00;7305.00;7360.00;7135.00;7205.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -8,7 +8,7 @@ ZONE;BRENTCash#;SELL;cassure;90.83;91.20;93.15;87.10;89.10;annulée : l'autre zo
 ZONE;US100Cash#;SELL;rebond;26790.00;26890.00;27200.00;25970.00;26360.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;cassure;26230.00;26330.00;26740.00;25380.00;25970.00;CASSURE : invalidée (stop journalier touché);CASSURE : invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;OILCash#;SELL;rebond;83.50;83.80;85.25;80.20;81.45;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;EURUSD#;SELL;rebond;1.08580;1.08700;1.08900;1.07950;1.08150;signal M1 hors des horaires d'entrée, zone gardée;SIGNAL M5 à 12:00, prix 1.08522, SL 1.08900, ratio 1.51;mèche 0 / sens M5 82 / spread 98 / ratio 0 / horaires 391
+ZONE;EURUSD#;SELL;rebond;1.08580;1.08700;1.08900;1.07950;1.08150;signal M1 hors des horaires d'entrée, zone gardée;SIGNAL M5 à 12:00, prix 1.08522, SL 1.08900, ratio 1.51;mèche 0 / sens M5 82 / spread 98 / ratio 0 / horaires 406
 ZONE;GBPUSD#;SELL;rebond;1.30100;1.30220;1.30480;1.29340;1.29750;dans la zone, attente d'une clôture M1 sous 1.30136;dans la zone, attente d'une clôture M5 sous 1.30075;mèche 0 / sens M5 37 / spread 33 / ratio 0 / horaires 269
 ZONE;USDJPY#;BUY;rebond;160.150;160.300;159.850;161.150;160.950;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;NGASCash#;BUY;rebond;3.245;3.270;3.194;3.410;3.360;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -52,8 +52,8 @@ SIG;2026-12-07;US500Cash#;SELL;cassure;M5;2026.12.07 11:40;7239.79;7325.00;7100.
 SIG;2026-12-07;OILCash#;BUY;rebond;M1;2026.12.07 13:54;82.98;81.00;86.70;85.40;1.88;0.03;ouvert;;0.09;0.80;
 SIG;2026-12-07;OILCash#;BUY;rebond;M5;2026.12.07 15:20;82.92;81.00;86.70;85.40;1.97;0.03;ouvert;;0.12;0.80;
 SIG;2026-12-07;GOLD#;BUY;rebond;M5;2026.12.07 15:35;3766.18;3700.00;3866.00;3820.00;1.51;0.28;ouvert;;0.53;0.33;
-SIG;2026-12-08;BRENTCash#;SELL;rebond;M1;2026.12.08 10:51;92.84;95.00;89.30;91.30;1.64;0.03;ouvert;;0.57;0.10;
-SIG;2026-12-08;BRENTCash#;SELL;rebond;M5;2026.12.08 10:55;92.82;95.00;89.30;91.30;1.61;0.04;ouvert;;0.56;0.11;
+SIG;2026-12-08;BRENTCash#;SELL;rebond;M1;2026.12.08 10:51;92.84;95.00;89.30;91.30;1.64;0.03;ouvert;;0.57;0.12;
+SIG;2026-12-08;BRENTCash#;SELL;rebond;M5;2026.12.08 10:55;92.82;95.00;89.30;91.30;1.61;0.04;ouvert;;0.56;0.13;
 SIG;2026-12-08;EURUSD#;SELL;rebond;M5;2026.12.08 12:00;1.08522;1.08900;1.07950;1.08150;1.51;0.00011;ouvert;;0.19;0.64;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;19;5;8;1;5;1.25
