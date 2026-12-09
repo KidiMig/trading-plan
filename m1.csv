@@ -1,4 +1,4 @@
-#generated_utc;2026.12.09 15:50
+#generated_utc;2026.12.09 16:05
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-09;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7260.00;7275.00;7345.00;7000.00;7135.00;SIGNAL M1 à 12:19, prix 7272.74, SL 7345.00, ratio 3.77;SIGNAL M5 à 12:30, prix 7258.98, SL 7345.00, ratio 3.01;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -6,10 +6,10 @@ ZONE;US500Cash#;SELL;cassure;7180.00;7198.00;7265.00;7000.00;7135.00;CASSURE : i
 ZONE;US100Cash#;SELL;rebond;26700.00;26780.00;27100.00;25950.00;26370.00;SIGNAL M1 à 11:49, prix 26734.45, SL 27100.00, ratio 2.15;dans la zone, attente d'une clôture M5 sous 26729.54;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;cassure;26230.00;26330.00;26740.00;25380.00;25950.00;CASSURE : invalidée (stop journalier touché);CASSURE : invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;BRENTCash#;SELL;rebond;93.40;93.70;95.20;89.30;91.60;SIGNAL M1 à 11:47, prix 93.17, SL 95.20, ratio 1.91;SIGNAL M5 à 12:35, prix 92.86, SL 95.10, ratio 1.59;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;OILCash#;SELL;rebond;83.45;83.75;85.15;80.20;81.80;SIGNAL M1 à 11:47, prix 83.46, SL 85.15, ratio 1.93;signal M5 écarté : ratio 1.11 trop faible, zone gardée;mèche 0 / sens M5 0 / spread 2 / ratio 0 / horaires 0
+ZONE;OILCash#;SELL;rebond;83.45;83.75;85.15;80.20;81.80;SIGNAL M1 à 11:47, prix 83.46, SL 85.15, ratio 1.93;signal M5 écarté : ratio 1.22 trop faible, zone gardée;mèche 0 / sens M5 0 / spread 2 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;160.900;161.000;160.550;161.850;161.450;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;cassure;161.500;161.620;161.050;162.600;161.950;CASSURE : attente d'une clôture M1 au-dessus de 161.500;CASSURE : attente d'une clôture M5 au-dessus de 161.500;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GBPUSD#;SELL;rebond;1.30350;1.30450;1.30700;1.29550;1.29800;signal M1 écarté : spread 0.00013 pour une bougie de 0.00019, zone gardée;SIGNAL M5 à 12:00, prix 1.30460, SL 1.30700, ratio 3.79;mèche 0 / sens M5 33 / spread 53 / ratio 0 / horaires 0
+ZONE;GBPUSD#;SELL;rebond;1.30350;1.30450;1.30700;1.29550;1.29800;signal M1 écarté : spread 0.00013 pour une bougie de 0.00015, zone gardée;SIGNAL M5 à 12:00, prix 1.30460, SL 1.30700, ratio 3.79;mèche 0 / sens M5 42 / spread 59 / ratio 0 / horaires 0
 ZONE;NGASCash#;BUY;rebond;3.250;3.270;3.195;3.410;3.380;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
 SIG;2026-11-27;NGASCash#;BUY;rebond;M5;2026.11.27 11:00;3.128;3.045;3.265;3.205;1.65;0.011;clôturé au cours;-0.13;0.22;0.42;2026.11.27 16:00
@@ -57,9 +57,9 @@ SIG;2026-12-08;EURUSD#;SELL;rebond;M5;2026.12.08 12:00;1.08522;1.08900;1.07950;1
 SIG;2026-12-09;BRENTCash#;SELL;rebond;M1;2026.12.09 11:47;93.17;95.20;89.30;91.60;1.91;0.03;ouvert;;0.40;0.11;
 SIG;2026-12-09;OILCash#;SELL;rebond;M1;2026.12.09 11:47;83.46;85.15;80.20;81.80;1.93;0.03;ouvert;;0.47;0.20;
 SIG;2026-12-09;US100Cash#;SELL;rebond;M1;2026.12.09 11:49;26734.45;27100.00;25950.00;26370.00;2.15;1.95;ouvert;;0.00;0.51;
-SIG;2026-12-09;GBPUSD#;SELL;rebond;M5;2026.12.09 12:00;1.30460;1.30700;1.29550;1.29800;3.79;0.00015;ouvert;;0.00;0.74;
+SIG;2026-12-09;GBPUSD#;SELL;rebond;M5;2026.12.09 12:00;1.30460;1.30700;1.29550;1.29800;3.79;0.00015;ouvert;;0.10;0.74;
 SIG;2026-12-09;US500Cash#;SELL;rebond;M1;2026.12.09 12:19;7272.74;7345.00;7000.00;7135.00;3.77;0.65;ouvert;;0.33;0.03;
-SIG;2026-12-09;US500Cash#;SELL;rebond;M5;2026.12.09 12:30;7258.98;7345.00;7000.00;7135.00;3.01;0.65;ouvert;;0.12;0.15;
+SIG;2026-12-09;US500Cash#;SELL;rebond;M5;2026.12.09 12:30;7258.98;7345.00;7000.00;7135.00;3.01;0.65;ouvert;;0.12;0.17;
 SIG;2026-12-09;BRENTCash#;SELL;rebond;M5;2026.12.09 12:35;92.86;95.10;89.30;91.60;1.59;0.03;ouvert;;0.23;0.02;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;23;5;8;1;9;1.25
