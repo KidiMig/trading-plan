@@ -1,11 +1,11 @@
-#generated_utc;2026.12.10 13:32
+#generated_utc;2026.12.10 13:40
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-10;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7270.00;7290.00;7345.00;7000.00;7140.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;BRENTCash#;SELL;rebond;92.45;92.75;94.20;89.10;90.95;dans la zone, attente d'une clôture M1 sous 92.50;dans la zone, attente d'une clôture M5 sous 92.11;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;BRENTCash#;SELL;rebond;92.45;92.75;94.20;89.10;90.95;SIGNAL M1 à 10:40, prix 92.46, SL 94.20, ratio 1.93;dans la zone, attente d'une clôture M5 sous 92.11;mèche 0 / sens M5 0 / spread 2 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;rebond;26830.00;26930.00;27250.00;25950.00;26310.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;USDJPY#;BUY;rebond;160.850;160.950;160.500;161.850;161.600;annulée : l'autre zone de ce marché a eu son signal M1;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;USDJPY#;BUY;cassure;161.250;161.370;160.800;162.400;161.650;CASSURE : SIGNAL M1 à 10:32, prix 161.271, SL 160.800, ratio 2.40;CASSURE : attente d'une clôture M5 au-dessus de 161.250;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;USDJPY#;BUY;rebond;160.850;160.950;160.500;161.850;161.600;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;USDJPY#;BUY;cassure;161.250;161.370;160.800;162.400;161.650;CASSURE : SIGNAL M1 à 10:32, prix 161.271, SL 160.800, ratio 2.40;CASSURE : SIGNAL M5 à 10:40, prix 161.262, SL 160.800, ratio 2.46;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;OILCash#;SELL;rebond;83.20;83.45;84.85;80.20;81.70;dans la zone, attente d'une clôture M1 sous 83.22;dans la zone, attente d'une clôture M5 sous 82.84;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;EURUSD#;SELL;rebond;1.08900;1.09000;1.09280;1.08150;1.08500;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;rebond;1.30550;1.30650;1.30950;1.29800;1.30100;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -61,7 +61,9 @@ SIG;2026-12-09;US500Cash#;SELL;rebond;M1;2026.12.09 12:19;7272.74;7345.00;7000.0
 SIG;2026-12-09;US500Cash#;SELL;rebond;M5;2026.12.09 12:30;7258.98;7345.00;7000.00;7135.00;3.01;0.65;objectif 1 puis retour à l'entrée;0.00;1.49;0.21;2026.12.09 18:42
 SIG;2026-12-09;BRENTCash#;SELL;rebond;M5;2026.12.09 12:35;92.86;95.10;89.30;91.60;1.59;0.03;objectif 1 puis retour à l'entrée;0.00;0.87;0.02;2026.12.10 10:21
 SIG;2026-12-09;US100Cash#;SELL;rebond;M5;2026.12.09 14:00;26702.45;27100.00;25950.00;26370.00;1.89;1.95;objectif 1 puis retour à l'entrée;0.00;0.90;0.21;2026.12.09 17:53
-SIG;2026-12-10;USDJPY#;BUY;cassure;M1;2026.12.10 10:32;161.271;160.800;162.400;161.650;2.40;0.008;ouvert;;0.00;0.00;
+SIG;2026-12-10;USDJPY#;BUY;cassure;M1;2026.12.10 10:32;161.271;160.800;162.400;161.650;2.40;0.008;ouvert;;0.03;0.14;
+SIG;2026-12-10;BRENTCash#;SELL;rebond;M1;2026.12.10 10:40;92.46;94.20;89.10;90.95;1.93;0.03;ouvert;;0.00;0.00;
+SIG;2026-12-10;USDJPY#;BUY;cassure;M5;2026.12.10 10:40;161.262;160.800;162.400;161.650;2.46;0.011;ouvert;;0.00;0.00;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
-RESUME;M1;24;5;9;7;3;0.25
-RESUME;M5;27;7;11;8;1;0.01
+RESUME;M1;25;5;9;7;4;0.25
+RESUME;M5;28;7;11;8;2;0.01
