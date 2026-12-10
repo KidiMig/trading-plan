@@ -1,4 +1,4 @@
-; Réglages du compte réel (20 % de risque, 1 seule position, seulement les 3 premiers marchés du plan) - PlanExecutor v1.58
+; Réglages du compte réel (20 % de risque, 1 seule position, seulement les 3 premiers marchés du plan) - PlanExecutor v1.59
 ; Mêmes options que le démo (feu vert de Claude, ordres de Claude, réveils, cassures, alerte mouvement brutal, coup du mois).
 ; Seuls les montants changent : 20 % de risque, 1 seule position (toute la marge sur le meilleur trade), 3 premiers marchés du plan (rebond et cassure ensemble), gain minimum 40 € (refuse les trades trop petits à cause de la marge).
 ; Les jetons (GitHubToken, RoutineToken) et l'adresse RoutineURL se saisissent dans MT5, jamais dans ce fichier.
@@ -50,3 +50,7 @@ FastMoveATR=0.5
 FastMoveMinutes=15
 CoupEnabled=true
 CoupRiskPercent=30
+; v1.59 : zone de rebond touchée dès que le prix arrive à 0,12 ATR D1 de son bord ; la cassure du marché du coup devient le coup si elle entre la première ; un marché qui ne peut pas viser le gain minimum avec la marge ne prend pas de place prioritaire.
+ZoneNearATR=0.12
+PriorityNeedsGain=true
+CoupBreakout=true

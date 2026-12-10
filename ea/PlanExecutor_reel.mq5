@@ -10,6 +10,12 @@
 //|    GOLD#;SELL;4205;4219;4255;4115;4150                            |
 //|    8e colonne facultative COUP = coup du mois (v1.45)            |
 //|    ou CASSURE = entrée sur cassure d'un niveau (v1.51)           |
+//|  v1.59 : (1) la ligne CASSURE du marché du coup devient le coup  |
+//|    si elle entre la première (CoupBreakout), au lieu d'annuler   |
+//|    le coup ; (2) un marché qui ne peut pas viser MinGainMoney    |
+//|    avec la marge du compte ne prend pas de place prioritaire     |
+//|    (PriorityNeedsGain) ; (3) zone de rebond touchée dès que le   |
+//|    prix arrive à ZoneNearATR × ATR D1 de son bord               |
 //|  v1.58 : PriorityZones compte les MARCHÉS, pas les lignes : le   |
 //|    rebond et la cassure d'un marché partagent une place, et un   |
 //|    marché dont toutes les zones sont refusées laisse sa place    |
@@ -61,7 +67,7 @@
 //|  positions et les trades dans xm.csv (branche « live » du dépôt). |
 //+------------------------------------------------------------------+
 #property copyright "Plan de trading du jour"
-#property version   "1.58"
+#property version   "1.59"
 
 #include <Trade\Trade.mqh>
 
@@ -87,6 +93,8 @@ input string PlanURL            = "https://raw.githubusercontent.com/kidimig/tra
 input double RiskPercent        = 1.0;   // Risque par trade (% du solde)
 input int    MaxPositions       = 2;     // Positions ouvertes maximum en même temps
 input int    PriorityZones      = 0;     // 0 = tous les marchés ; N = seuls les N premiers marchés du plan entrent (rebond et cassure ensemble, un marché refusé laisse sa place)
+input bool   PriorityNeedsGain  = true;  // v1.59 : un marché qui ne peut pas viser le gain minimum (marge du compte) ne prend pas de place prioritaire
+input double ZoneNearATR        = 0.12;  // v1.59 : zone de rebond touchée dès que le prix arrive à X fois l'ATR D1 de son bord (0 = bord exact)
 input int    MaxLossesPerDay    = 2;     // Arrêt pour la journée après N pertes
 input double MinRR              = 1.5;   // Ratio gain/risque minimum à l'entrée
 input bool   DayFilter          = true;  // v1.48 : vente seulement sous l'ouverture du jour, achat seulement au-dessus
@@ -149,6 +157,7 @@ input double CoupRiskPercent    = 30;    // Risque de la mise de départ (% du s
 input int    CoupMaxAdds        = 3;     // Nombre d'ajouts maximum (pyramide)
 input double CoupAddFactor      = 0.5;   // Taille de chaque ajout (fraction de la mise de départ)
 input double CoupAddStepR       = 1.0;   // Un ajout tous les X fois le risque de départ
+input bool   CoupBreakout       = true;  // v1.59 : la ligne CASSURE du marché du coup devient le coup si elle entre la première
 
 //--- Une zone du plan
 struct Zone
@@ -177,6 +186,7 @@ struct Zone
    datetime          armUntil;     // v1.56 : fin de validité du GO anticipé
    int               armState;     // v1.56 : 0 aucune, 1 demandée, 2 armée (GO reçu)
    int               armCount;     // v1.56 : demandes anticipées faites aujourd'hui pour cette zone
+   double            gainMax;      // v1.59 : gain maximal au TP permis par la marge et le risque (-1 = inconnu)
   };
 
 Zone     zones[];
@@ -401,6 +411,7 @@ void ParsePlan(string text)
       z.armUntil    = 0;
       z.armState    = 0;
       z.armCount    = 0;
+      z.gainMax     = -1;
       if(z.coup)
          z.status = "COUP DU MOIS : en attente de la zone";
       if(z.cassure)
@@ -669,8 +680,8 @@ void RequestArm(Zone &z, double px, const string where)
       return;
    if(BlockReason() != "" || IndexBlock(z.sym) != "")
       return;                           // hors horaires, positions pleines, indices avant l'ouverture... : inutile de demander
-   if(z.coup && CoupEnabled && !CoupUsedThisMonth())
-      return;                           // le coup du mois garde sa demande au moment du signal
+   if(IsCoupZone(z))
+      return;                           // le coup du mois (et la cassure qui le remplace, v1.59) garde sa demande au moment du signal
    int dg = SymDigits(z.sym);
    reqSeq++;
    z.armId    = (long)TimeGMT() * 10 + (reqSeq % 10);
@@ -783,12 +794,83 @@ string HandleConfirm(const string act, long id, const string why)
    return act + " n°" + IntegerToString(id) + " ignoré : demande inconnue";
   }
 
+// v1.59 : le marché porte la ligne COUP du plan du jour
+bool CoupMarket(const string sym)
+  {
+   for(int i = 0; i < ArraySize(zones); i++)
+      if(zones[i].coup && zones[i].sym == sym)
+         return true;
+   return false;
+  }
+
+// v1.59 : cette zone joue le coup du mois : la ligne COUP, ou la ligne CASSURE du même marché
+// (si la cassure entre la première, elle devient le coup au lieu de l'annuler)
+bool IsCoupZone(const Zone &z)
+  {
+   if(!CoupEnabled || CoupUsedThisMonth())
+      return false;
+   if(z.coup)
+      return true;
+   return CoupBreakout && z.cassure && CoupMarket(z.sym);
+  }
+
+// v1.59 : gain maximal au TP qu'une zone peut viser, en devise du compte : le lot le plus gros que
+// permettent à la fois le risque (avec le stop le plus serré possible, MinStopATR × ATR D1) et la marge
+// libre (même plafond que LotsForRisk). -1 = données XM illisibles (la zone n'est pas écartée).
+double MaxGainMoney(const Zone &z)
+  {
+   string sym       = z.sym;
+   double tickSize  = SymbolInfoDouble(sym, SYMBOL_TRADE_TICK_SIZE);
+   double tickValue = SymbolInfoDouble(sym, SYMBOL_TRADE_TICK_VALUE);
+   double vMin      = SymbolInfoDouble(sym, SYMBOL_VOLUME_MIN);
+   double vMax      = SymbolInfoDouble(sym, SYMBOL_VOLUME_MAX);
+   double vStep     = SymbolInfoDouble(sym, SYMBOL_VOLUME_STEP);
+   if(tickSize <= 0 || tickValue <= 0 || vStep <= 0)
+      return -1;
+   double entry  = (z.dir == -1) ? z.zlo : z.zhi;      // prix d'entrée du plan (le moins bon pour une cassure)
+   double tpDist = MathAbs(z.tp - entry);
+   double slDist = MathAbs(z.slDay - entry);
+   if(tpDist <= 0 || slDist <= 0)
+      return 0;
+   bool   coupZ     = IsCoupZone(z);
+   double riskPct   = coupZ ? CoupRiskPercent : RiskPercent;
+   double riskMoney = AccountInfoDouble(ACCOUNT_BALANCE) * riskPct / 100.0;
+   double minDist   = MinStopATR * AtrD1(sym);
+   double bestStop  = (minDist > 0) ? MathMin(slDist, minDist) : slDist;
+   double lotsRisk  = riskMoney / (bestStop / tickSize * tickValue);
+   double price     = (z.dir == 1) ? SymbolInfoDouble(sym, SYMBOL_ASK) : SymbolInfoDouble(sym, SYMBOL_BID);
+   double marginPerLot = 0;
+   if(price <= 0 || !OrderCalcMargin(z.dir == 1 ? ORDER_TYPE_BUY : ORDER_TYPE_SELL, sym, 1.0, price, marginPerLot) || marginPerLot <= 0)
+      return -1;
+   int    slots      = coupZ ? 1 : MathMax(1, MaxPositions - CountPositions(""));
+   double lotsMargin = AccountInfoDouble(ACCOUNT_MARGIN_FREE) * 0.9 / slots / marginPerLot;
+   double lots = MathMin(MathMin(lotsRisk, lotsMargin), vMax);
+   lots = MathFloor(lots / vStep + 1e-9) * vStep;
+   if(lots < vMin && lotsMargin >= vMin && lotsRisk * 1.5 >= vMin)
+      lots = vMin;                                      // même tolérance de 50 % que LotsForRisk
+   if(lots < vMin)
+      return 0;
+   return tpDist / tickSize * tickValue * lots;
+  }
+
+// v1.59 : la zone peut-elle viser le gain minimum ? (sans réglage ou sans données : oui)
+bool CanReachGain(const Zone &z)
+  {
+   if(!PriorityNeedsGain || MinGainMoney <= 0 || z.gainMax < 0)
+      return true;
+   return z.gainMax >= MinGainMoney;
+  }
+
 // v1.58 : les places prioritaires vont aux N premiers MARCHÉS du plan (rebond et cassure d'un même
 // marché partagent une place). Un marché compte s'il a encore une zone active ou une position ouverte :
 // un marché dont toutes les zones sont refusées, invalidées ou terminées laisse sa place au suivant.
+// v1.59 : une zone qui ne peut pas viser MinGainMoney avec la marge du compte ne garde pas sa place.
 void MarkReserve()
   {
    string counted[];
+   if(PriorityZones > 0 && PriorityNeedsGain && MinGainMoney > 0)
+      for(int g = 0; g < ArraySize(zones); g++)
+         zones[g].gainMax = zones[g].done ? -1 : MaxGainMoney(zones[g]);
    for(int i = 0; i < ArraySize(zones); i++)
      {
       if(PriorityZones <= 0)
@@ -808,7 +890,7 @@ void MarkReserve()
         {
          bool alive = (CountPositions(sym) > 0);
          for(int j = 0; j < ArraySize(zones) && !alive; j++)
-            if(zones[j].sym == sym && !zones[j].done)
+            if(zones[j].sym == sym && !zones[j].done && CanReachGain(zones[j]))
                alive = true;
          if(alive)
            {
@@ -849,7 +931,7 @@ void ProcessZone(Zone &z)
         {
          if(ask >= z.slDay) { z.done = true; z.status = "invalidée (stop journalier touché)"; return; }
          if(bid <= z.tp && !z.touched) { z.done = true; z.status = "objectif atteint sans entrée"; return; }
-         if(bid >= z.zlo && bid <= z.zhi)
+         if(bid >= z.zlo - NearZone(z.sym) && bid <= z.zhi)
            {
             z.touched = true;
             z.extreme = bid;
@@ -863,7 +945,7 @@ void ProcessZone(Zone &z)
         {
          if(bid <= z.slDay) { z.done = true; z.status = "invalidée (stop journalier touché)"; return; }
          if(bid >= z.tp && !z.touched) { z.done = true; z.status = "objectif atteint sans entrée"; return; }
-         if(ask >= z.zlo && ask <= z.zhi)
+         if(ask >= z.zlo && ask <= z.zhi + NearZone(z.sym))
            {
             z.touched = true;
             z.extreme = ask;
@@ -880,12 +962,13 @@ void ProcessZone(Zone &z)
       return;                       // pas de nouvelle bougie clôturée
    z.lastBar = r[1].time;
    MqlRates b = r[1];
+   double nearTol = NearZone(z.sym);   // v1.59 : tolérance autour du bord de la zone
 
    if(z.dir == -1)
      {
       if(b.high >= z.slDay)  { z.done = true; z.status = "invalidée (stop journalier touché)"; return; }
       if(b.low  <= z.tp && !z.touched) { z.done = true; z.status = "objectif atteint sans entrée"; return; }
-      if(b.high >= z.zlo)
+      if(b.high >= z.zlo - nearTol)
         {
          bool first = !z.touched;
          if(!z.touched || b.high > z.extreme)
@@ -896,8 +979,11 @@ void ProcessZone(Zone &z)
            }
          z.touched = true;
          z.status  = "dans la zone, attente de cassure " + TfName() + " sous " + DoubleToString(z.structLevel, SymDigits(z.sym));
+         if(z.extreme < z.zlo)
+            z.status += " (zone approchée à " + DoubleToString(z.zlo - z.extreme, SymDigits(z.sym)) + " de son bord)";
          if(first || z.armCount == 0)
-            RequestArm(z, b.close, "le prix est dans la zone");
+            RequestArm(z, b.close, z.extreme < z.zlo ? "le prix arrive au bord de la zone (" + DoubleToString(z.zlo - z.extreme, SymDigits(z.sym)) + " sous la zone)"
+                                                     : "le prix est dans la zone");
         }
       if(z.touched && b.time > z.extremeTime && b.close < z.structLevel)
          TryEnter(z, r);
@@ -906,7 +992,7 @@ void ProcessZone(Zone &z)
      {
       if(b.low  <= z.slDay)  { z.done = true; z.status = "invalidée (stop journalier touché)"; return; }
       if(b.high >= z.tp && !z.touched) { z.done = true; z.status = "objectif atteint sans entrée"; return; }
-      if(b.low <= z.zhi)
+      if(b.low <= z.zhi + nearTol)
         {
          bool first = !z.touched;
          if(!z.touched || b.low < z.extreme)
@@ -917,8 +1003,11 @@ void ProcessZone(Zone &z)
            }
          z.touched = true;
          z.status  = "dans la zone, attente de cassure " + TfName() + " au-dessus de " + DoubleToString(z.structLevel, SymDigits(z.sym));
+         if(z.extreme > z.zhi)
+            z.status += " (zone approchée à " + DoubleToString(z.extreme - z.zhi, SymDigits(z.sym)) + " de son bord)";
          if(first || z.armCount == 0)
-            RequestArm(z, b.close, "le prix est dans la zone");
+            RequestArm(z, b.close, z.extreme > z.zhi ? "le prix arrive au bord de la zone (" + DoubleToString(z.extreme - z.zhi, SymDigits(z.sym)) + " au-dessus de la zone)"
+                                                     : "le prix est dans la zone");
         }
       if(z.touched && b.time > z.extremeTime && b.close > z.structLevel)
          TryEnter(z, r);
@@ -1025,6 +1114,14 @@ double AtrD1(string sym)
    if(CopyRates(sym, PERIOD_D1, 0, 16, d) < 16)
       return 0;
    return AtrM15(d, 14);
+  }
+
+// v1.59 : tolérance autour du bord d'une zone de rebond (ZoneNearATR × ATR D1)
+double NearZone(string sym)
+  {
+   if(ZoneNearATR <= 0)
+      return 0;
+   return ZoneNearATR * AtrD1(sym);
   }
 
 //+------------------------------------------------------------------+
@@ -1158,7 +1255,7 @@ int LossesToday()
 //+------------------------------------------------------------------+
 string lotNote = "";   // explique une réduction du volume (marge insuffisante)
 string lotDiag = "";   // v1.55 : chiffres du dernier refus « lot minimum »
-const string EA_VERSION = "1.58";
+const string EA_VERSION = "1.59";
 
 // Coup du mois : clé du mois en cours (heure de Cayenne), ex. 202611
 string CoupMonth()
@@ -1240,7 +1337,11 @@ void TryEnter(Zone &z, const MqlRates &r[])
      }
    if(z.reserve)
      {
-      z.status = StringFormat("signal ignoré : marché en réserve (seuls les %d premiers marchés actifs du plan entrent)", PriorityZones);
+      if(!CanReachGain(z))
+         z.status = StringFormat("signal ignoré : gain maximal %.0f %s avec la marge du compte, sous le minimum de %.0f : le marché laisse sa place",
+                                 z.gainMax, AccountInfoString(ACCOUNT_CURRENCY), MinGainMoney);
+      else
+         z.status = StringFormat("signal ignoré : marché en réserve (seuls les %d premiers marchés actifs du plan entrent)", PriorityZones);
       return;
      }
    string idx = IndexBlock(z.sym);     // v1.57 : indices US avant l'ouverture de Wall Street
@@ -1348,7 +1449,8 @@ void TryEnter(Zone &z, const MqlRates &r[])
      }
 
    // v1.45 : coup du mois = risque CoupRiskPercent, toute la marge libre, une seule fois par mois
-   bool isCoup = z.coup && CoupEnabled && !CoupUsedThisMonth();
+   // v1.59 : la ligne CASSURE du marché du coup, si elle entre la première, devient le coup
+   bool isCoup = IsCoupZone(z);
    double lots = isCoup ? LotsForRisk(z.sym, risk, z.dir, CoupRiskPercent, true)
                         : LotsForRisk(z.sym, risk, z.dir);
    if(lots <= 0)
@@ -1414,10 +1516,13 @@ void TryEnter(Zone &z, const MqlRates &r[])
       z.reqState = 1;
       z.reqCount++;
       double riskMoney = (tickSize > 0) ? risk / tickSize * tickValue * lots : 0;
+      string kind = z.cassure ? "SUR CASSURE" : "SUR REBOND";
+      if(isCoup)
+         kind += " (COUP DU MOIS)";
       QueueFire(StringFormat("DEMANDE D'ENTRÉE n°%I64d : %s %s %s %s lot au prix %s, SL %s, TP %s, ratio %.2f, risque %.0f %s "
                              "(zone %s–%s). Réponds dans " + ActionsFileName() + " par une ligne <id>;GO;%I64d;0;raison ou <id>;NON;%I64d;0;raison. "
                              "Sans réponse en %d min : pas d'entrée.\n",
-                             z.reqId, z.sym, z.dir == -1 ? "VENTE" : "ACHAT", z.cassure ? "SUR CASSURE" : "SUR REBOND",
+                             z.reqId, z.sym, z.dir == -1 ? "VENTE" : "ACHAT", kind,
                              LotStr(z.sym, lots), DoubleToString(price, dg),
                              DoubleToString(sl, dg), DoubleToString(tp, dg), rr, riskMoney, AccountInfoString(ACCOUNT_CURRENCY),
                              DoubleToString(z.zlo, dg), DoubleToString(z.zhi, dg), z.reqId, z.reqId, ConfirmTimeoutMin));
@@ -2254,7 +2359,9 @@ string SettingsStr()
           " / feu vert " + (ConfirmEntries ? "oui" : "non") +
           " / feu vert anticipé " + (ArmEnabled ? IntegerToString(ArmValidMin) + " min" : "non") +
           " / indices US après " + (IndexSymbols != "" ? IndexOpenNY + " New York" + (IndexDelayMin > 0 ? " +" + IntegerToString(IndexDelayMin) + " min" : "") : "sans règle") +
-          " / coup " + (CoupEnabled ? D(CoupRiskPercent, 0) + "%" : "non") +
+          " / coup " + (CoupEnabled ? D(CoupRiskPercent, 0) + "%" + (CoupBreakout ? " (cassure du marché incluse)" : "") : "non") +
+          " / tolérance de zone " + D(ZoneNearATR, 2) + " ATR" +
+          " / places prioritaires selon le gain possible " + (PriorityNeedsGain ? "oui" : "non") +
           " / pause " + (Paused ? "oui" : "non") +
           " / compte réel autorisé " + (AllowRealAccount ? "oui" : "non");
   }
@@ -2323,7 +2430,10 @@ string BuildDataCsv()
       int dg = SymDigits(zones[i].sym);
       s += "ZONE;" + zones[i].sym + ";" + (zones[i].dir == 1 ? "BUY" : "SELL") + ";" + D(zones[i].zlo, dg) + ";" +
            D(zones[i].zhi, dg) + ";" + D(zones[i].slDay, dg) + ";" + D(zones[i].tp, dg) + ";" + D(zones[i].tp1, dg) + ";" +
-           (zones[i].touched ? "1" : "0") + ";" + (zones[i].reserve ? "réserve : " : "") + Clean(zones[i].status + ArmTag(zones[i])) + "\n";
+           (zones[i].touched ? "1" : "0") + ";" +
+           (zones[i].reserve ? (CanReachGain(zones[i]) ? "réserve : "
+                                : StringFormat("réserve (gain max %.0f %s < %.0f) : ", zones[i].gainMax, AccountInfoString(ACCOUNT_CURRENCY), MinGainMoney)) : "") +
+           Clean(zones[i].status + ArmTag(zones[i])) + "\n";
      }
 
    s += "#POS;ticket;symbole;type;volume;ouverture_utc;prix_ouverture;sl;tp;prix_actuel;profit;swap;magic;commentaire\n";

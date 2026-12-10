@@ -1,4 +1,4 @@
-; Réglages du compte DÉMO XM 27743317 (test agressif à 20 %) - PlanExecutor v1.58
+; Réglages du compte DÉMO XM 27743317 (test agressif à 20 %) - PlanExecutor v1.59
 ; Les jetons (GitHubToken, RoutineToken) et l'adresse RoutineURL se saisissent dans MT5, jamais dans ce fichier.
 DataBranch=live
 RiskPercent=20
@@ -48,3 +48,7 @@ FastMoveATR=0.5
 FastMoveMinutes=15
 CoupEnabled=true
 CoupRiskPercent=30
+; v1.59 : zone de rebond touchée dès que le prix arrive à 0,12 ATR D1 de son bord ; la cassure du marché du coup devient le coup si elle entre la première ; un marché qui ne peut pas viser le gain minimum avec la marge ne prend pas de place prioritaire.
+ZoneNearATR=0.12
+PriorityNeedsGain=true
+CoupBreakout=true
