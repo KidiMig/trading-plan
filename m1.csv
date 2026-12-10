@@ -1,4 +1,4 @@
-#generated_utc;2026.12.10 14:10
+#generated_utc;2026.12.10 14:25
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-10;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7270.00;7290.00;7345.00;7000.00;7140.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -6,7 +6,7 @@ ZONE;BRENTCash#;SELL;rebond;92.45;92.75;94.20;89.10;90.95;SIGNAL M1 à 10:40, pr
 ZONE;US100Cash#;SELL;rebond;26830.00;26930.00;27250.00;25950.00;26310.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;160.850;160.950;160.500;161.850;161.600;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;cassure;161.250;161.370;160.800;162.400;161.650;CASSURE : SIGNAL M1 à 10:32, prix 161.271, SL 160.800, ratio 2.40;CASSURE : SIGNAL M5 à 10:40, prix 161.262, SL 160.800, ratio 2.46;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;OILCash#;SELL;rebond;83.20;83.45;84.85;80.20;81.70;dans la zone, attente d'une clôture M1 sous 83.22;dans la zone, attente d'une clôture M5 sous 82.84;mèche 0 / sens M5 12 / spread 7 / ratio 1 / horaires 0
+ZONE;OILCash#;SELL;rebond;83.20;83.45;84.85;80.20;81.70;dans la zone, attente d'une clôture M1 sous 83.22;dans la zone, attente d'une clôture M5 sous 82.84;mèche 0 / sens M5 16 / spread 12 / ratio 1 / horaires 0
 ZONE;EURUSD#;SELL;rebond;1.08900;1.09000;1.09280;1.08150;1.08500;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;rebond;1.30550;1.30650;1.30950;1.29800;1.30100;objectif atteint sans signal;objectif atteint sans signal;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;NGASCash#;BUY;rebond;3.385;3.405;3.315;3.580;3.460;objectif atteint sans signal;objectif atteint sans signal;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
