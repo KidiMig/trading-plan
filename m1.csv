@@ -1,4 +1,4 @@
-#generated_utc;2026.12.10 23:47
+#generated_utc;2026.12.11 00:02
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-10;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7270.00;7290.00;7345.00;7000.00;7140.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -64,7 +64,7 @@ SIG;2026-12-09;US100Cash#;SELL;rebond;M5;2026.12.09 14:00;26702.45;27100.00;2595
 SIG;2026-12-10;USDJPY#;BUY;cassure;M1;2026.12.10 10:32;161.271;160.800;162.400;161.650;2.40;0.008;objectif 1 puis retour à l'entrée;0.00;0.99;0.30;2026.12.10 19:21
 SIG;2026-12-10;BRENTCash#;SELL;rebond;M1;2026.12.10 10:40;92.46;94.20;89.10;90.95;1.93;0.03;ouvert;;0.62;0.22;
 SIG;2026-12-10;USDJPY#;BUY;cassure;M5;2026.12.10 10:40;161.262;160.800;162.400;161.650;2.46;0.011;objectif 1 puis retour à l'entrée;0.00;1.03;0.29;2026.12.10 19:21
-SIG;2026-12-10;OILCash#;SELL;rebond;M1;2026.12.10 11:27;83.16;84.85;80.20;81.70;1.75;0.03;ouvert (objectif 1 atteint);;0.99;0.22;
+SIG;2026-12-10;OILCash#;SELL;rebond;M1;2026.12.10 11:27;83.16;84.85;80.20;81.70;1.75;0.03;ouvert (objectif 1 atteint);;1.01;0.22;
 SIG;2026-12-10;US100Cash#;SELL;rebond;M1;2026.12.10 11:59;26881.48;27250.00;25950.00;26310.00;2.53;1.95;objectif;2.53;2.54;0.07;2026.12.10 18:00
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;27;6;9;8;4;2.78
