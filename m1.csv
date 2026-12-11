@@ -1,4 +1,4 @@
-#generated_utc;2026.12.11 01:07
+#generated_utc;2026.12.11 01:22
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-10;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;US500Cash#;SELL;rebond;7270.00;7290.00;7345.00;7000.00;7140.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -47,13 +47,13 @@ SIG;2026-12-07;US100Cash#;SELL;cassure;M1;2026.12.07 10:39;26578.65;27000.00;256
 SIG;2026-12-07;US100Cash#;SELL;cassure;M5;2026.12.07 10:40;26561.27;27000.00;25670.00;25960.00;2.03;1.95;stop;-1.00;0.50;1.04;2026.12.09 18:45
 SIG;2026-12-07;US500Cash#;SELL;cassure;M1;2026.12.07 11:31;7244.04;7325.00;7100.00;7150.00;1.78;0.65;objectif 1 puis retour à l'entrée;0.00;1.40;0.55;2026.12.09 18:42
 SIG;2026-12-07;US500Cash#;SELL;cassure;M5;2026.12.07 11:40;7239.79;7325.00;7100.00;7150.00;1.64;0.65;objectif 1 puis retour à l'entrée;0.00;1.28;0.57;2026.12.09 18:42
-SIG;2026-12-07;OILCash#;BUY;rebond;M1;2026.12.07 13:54;82.98;81.00;86.70;85.40;1.88;0.03;ouvert;;0.44;0.95;
-SIG;2026-12-07;OILCash#;BUY;rebond;M5;2026.12.07 15:20;82.92;81.00;86.70;85.40;1.97;0.03;ouvert;;0.48;0.95;
+SIG;2026-12-07;OILCash#;BUY;rebond;M1;2026.12.07 13:54;82.98;81.00;86.70;85.40;1.88;0.03;ouvert;;0.44;0.98;
+SIG;2026-12-07;OILCash#;BUY;rebond;M5;2026.12.07 15:20;82.92;81.00;86.70;85.40;1.97;0.03;ouvert;;0.48;0.98;
 SIG;2026-12-07;GOLD#;BUY;rebond;M5;2026.12.07 15:35;3766.18;3700.00;3866.00;3820.00;1.51;0.28;objectif 1 puis retour à l'entrée;0.00;1.33;0.73;2026.12.09 22:43
 SIG;2026-12-08;BRENTCash#;SELL;rebond;M1;2026.12.08 10:51;92.84;95.00;89.30;91.30;1.64;0.03;objectif 1 puis retour à l'entrée;0.00;0.89;0.32;2026.12.10 10:20
 SIG;2026-12-08;BRENTCash#;SELL;rebond;M5;2026.12.08 10:55;92.82;95.00;89.30;91.30;1.61;0.04;objectif 1 puis retour à l'entrée;0.00;0.87;0.33;2026.12.10 10:20
 SIG;2026-12-08;EURUSD#;SELL;rebond;M5;2026.12.08 12:00;1.08522;1.08900;1.07950;1.08150;1.51;0.00011;stop;-1.00;0.19;1.00;2026.12.09 10:48
-SIG;2026-12-09;BRENTCash#;SELL;rebond;M1;2026.12.09 11:47;93.17;95.20;89.30;91.60;1.91;0.03;ouvert (objectif 1 atteint);;1.11;0.11;
+SIG;2026-12-09;BRENTCash#;SELL;rebond;M1;2026.12.09 11:47;93.17;95.20;89.30;91.60;1.91;0.03;ouvert (objectif 1 atteint);;1.18;0.11;
 SIG;2026-12-09;OILCash#;SELL;rebond;M1;2026.12.09 11:47;83.46;85.15;80.20;81.80;1.93;0.03;objectif 1 puis retour à l'entrée;0.00;1.05;0.20;2026.12.10 10:18
 SIG;2026-12-09;US100Cash#;SELL;rebond;M1;2026.12.09 11:49;26734.45;27100.00;25950.00;26370.00;2.15;1.95;objectif 1 puis retour à l'entrée;0.00;1.06;0.51;2026.12.09 17:54
 SIG;2026-12-09;GBPUSD#;SELL;rebond;M5;2026.12.09 12:00;1.30460;1.30700;1.29550;1.29800;3.79;0.00015;objectif 1 puis retour à l'entrée;0.00;3.08;0.74;2026.12.09 16:40
@@ -62,9 +62,9 @@ SIG;2026-12-09;US500Cash#;SELL;rebond;M5;2026.12.09 12:30;7258.98;7345.00;7000.0
 SIG;2026-12-09;BRENTCash#;SELL;rebond;M5;2026.12.09 12:35;92.86;95.10;89.30;91.60;1.59;0.03;objectif 1 puis retour à l'entrée;0.00;0.87;0.02;2026.12.10 10:21
 SIG;2026-12-09;US100Cash#;SELL;rebond;M5;2026.12.09 14:00;26702.45;27100.00;25950.00;26370.00;1.89;1.95;objectif 1 puis retour à l'entrée;0.00;0.90;0.21;2026.12.09 17:53
 SIG;2026-12-10;USDJPY#;BUY;cassure;M1;2026.12.10 10:32;161.271;160.800;162.400;161.650;2.40;0.008;objectif 1 puis retour à l'entrée;0.00;0.99;0.30;2026.12.10 19:21
-SIG;2026-12-10;BRENTCash#;SELL;rebond;M1;2026.12.10 10:40;92.46;94.20;89.10;90.95;1.93;0.03;ouvert (objectif 1 atteint);;0.89;0.22;
+SIG;2026-12-10;BRENTCash#;SELL;rebond;M1;2026.12.10 10:40;92.46;94.20;89.10;90.95;1.93;0.03;ouvert (objectif 1 atteint);;0.97;0.22;
 SIG;2026-12-10;USDJPY#;BUY;cassure;M5;2026.12.10 10:40;161.262;160.800;162.400;161.650;2.46;0.011;objectif 1 puis retour à l'entrée;0.00;1.03;0.29;2026.12.10 19:21
-SIG;2026-12-10;OILCash#;SELL;rebond;M1;2026.12.10 11:27;83.16;84.85;80.20;81.70;1.75;0.03;ouvert (objectif 1 atteint);;1.20;0.22;
+SIG;2026-12-10;OILCash#;SELL;rebond;M1;2026.12.10 11:27;83.16;84.85;80.20;81.70;1.75;0.03;ouvert (objectif 1 atteint);;1.24;0.22;
 SIG;2026-12-10;US100Cash#;SELL;rebond;M1;2026.12.10 11:59;26881.48;27250.00;25950.00;26310.00;2.53;1.95;objectif;2.53;2.54;0.07;2026.12.10 18:00
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;27;6;9;8;4;2.78
