@@ -1,4 +1,4 @@
-#generated_utc;2026.12.11 13:31
+#generated_utc;2026.12.11 13:40
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-11;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;BRENTCash#;SELL;rebond;88.30;88.60;90.15;84.85;86.55;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -13,8 +13,8 @@ ZONE;USDJPY#;BUY;rebond;160.950;161.050;160.600;161.900;161.650;en attente de la
 ZONE;USDJPY#;BUY;cassure;161.300;161.420;160.850;162.400;161.700;CASSURE : attente d'une clôture M1 au-dessus de 161.300;CASSURE : attente d'une clôture M5 au-dessus de 161.300;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;rebond;1.29750;1.29900;1.30140;1.29000;1.29300;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;NGASCash#;BUY;rebond;3.620;3.645;3.555;3.820;3.760;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;SILVER#;SELL;rebond;44.900;45.100;46.200;42.500;43.500;annulée : l'autre zone de ce marché a eu son signal M1;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;SILVER#;SELL;cassure;43.450;43.800;45.100;40.750;42.500;CASSURE : SIGNAL M1 à 10:01, prix 43.616, SL 45.100, ratio 1.93;CASSURE : attente d'une clôture M5 sous 43.800;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;SILVER#;SELL;rebond;44.900;45.100;46.200;42.500;43.500;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;SILVER#;SELL;cassure;43.450;43.800;45.100;40.750;42.500;CASSURE : SIGNAL M1 à 10:01, prix 43.616, SL 45.100, ratio 1.93;CASSURE : SIGNAL M5 à 10:40, prix 43.772, SL 45.100, ratio 2.28;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
 SIG;2026-11-27;NGASCash#;BUY;rebond;M5;2026.11.27 11:00;3.128;3.045;3.265;3.205;1.65;0.011;clôturé au cours;-0.13;0.22;0.42;2026.11.27 16:00
 SIG;2026-11-27;US500Cash#;BUY;rebond;M1;2026.11.27 12:07;7224.99;7165.00;7420.00;7325.00;3.25;0.65;objectif;3.25;3.30;0.15;2026.12.02 10:33
@@ -73,6 +73,7 @@ SIG;2026-12-10;OILCash#;SELL;rebond;M1;2026.12.10 11:27;83.16;84.85;80.20;81.70;
 SIG;2026-12-10;US100Cash#;SELL;rebond;M1;2026.12.10 11:59;26881.48;27250.00;25950.00;26310.00;2.53;1.95;objectif;2.53;2.54;0.07;2026.12.10 18:00
 SIG;2026-12-11;GOLD#;SELL;cassure;M1;2026.12.11 10:01;3711.08;3770.00;3580.00;3648.00;2.22;0.24;ouvert;;0.03;0.39;
 SIG;2026-12-11;SILVER#;SELL;cassure;M1;2026.12.11 10:01;43.616;45.100;40.750;42.500;1.93;0.050;ouvert;;0.00;0.30;
+SIG;2026-12-11;SILVER#;SELL;cassure;M5;2026.12.11 10:40;43.772;45.100;40.750;42.500;2.28;0.050;ouvert;;0.00;0.00;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;29;9;10;8;2;7.37
-RESUME;M5;28;7;12;9;0;-0.99
+RESUME;M5;29;7;12;9;1;-0.99
