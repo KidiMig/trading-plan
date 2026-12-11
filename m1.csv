@@ -1,4 +1,4 @@
-#generated_utc;2026.12.11 14:10
+#generated_utc;2026.12.11 14:25
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-11;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;BRENTCash#;SELL;rebond;88.30;88.60;90.15;84.85;86.55;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -72,8 +72,8 @@ SIG;2026-12-10;USDJPY#;BUY;cassure;M5;2026.12.10 10:40;161.262;160.800;162.400;1
 SIG;2026-12-10;OILCash#;SELL;rebond;M1;2026.12.10 11:27;83.16;84.85;80.20;81.70;1.75;0.03;objectif;1.75;1.76;0.22;2026.12.11 01:47
 SIG;2026-12-10;US100Cash#;SELL;rebond;M1;2026.12.10 11:59;26881.48;27250.00;25950.00;26310.00;2.53;1.95;objectif;2.53;2.54;0.07;2026.12.10 18:00
 SIG;2026-12-11;GOLD#;SELL;cassure;M1;2026.12.11 10:01;3711.08;3770.00;3580.00;3648.00;2.22;0.24;ouvert;;0.03;0.39;
-SIG;2026-12-11;SILVER#;SELL;cassure;M1;2026.12.11 10:01;43.616;45.100;40.750;42.500;1.93;0.050;ouvert;;0.15;0.30;
-SIG;2026-12-11;SILVER#;SELL;cassure;M5;2026.12.11 10:40;43.772;45.100;40.750;42.500;2.28;0.050;ouvert;;0.29;0.04;
+SIG;2026-12-11;SILVER#;SELL;cassure;M1;2026.12.11 10:01;43.616;45.100;40.750;42.500;1.93;0.050;ouvert;;0.21;0.30;
+SIG;2026-12-11;SILVER#;SELL;cassure;M5;2026.12.11 10:40;43.772;45.100;40.750;42.500;2.28;0.050;ouvert;;0.35;0.04;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;29;9;10;8;2;7.37
 RESUME;M5;29;7;12;9;1;-0.99
