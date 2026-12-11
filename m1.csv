@@ -1,9 +1,9 @@
-#generated_utc;2026.12.11 15:45
+#generated_utc;2026.12.11 16:00
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-11;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;BRENTCash#;SELL;rebond;88.30;88.60;90.15;84.85;86.55;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;BRENTCash#;SELL;cassure;86.05;86.45;88.30;82.25;84.85;CASSURE : SIGNAL M1 à 11:35, prix 86.38, SL 88.30, ratio 2.15;CASSURE : SIGNAL M5 à 11:35, prix 86.38, SL 88.30, ratio 2.15;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;US100Cash#;SELL;rebond;26300.00;26400.00;26720.00;25380.00;25650.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;US100Cash#;SELL;rebond;26300.00;26400.00;26720.00;25380.00;25650.00;dans la zone, attente d'une clôture M1 sous 26225.06;dans la zone, attente d'une clôture M5 sous 26156.47;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;OILCash#;SELL;rebond;78.80;79.10;80.50;75.60;77.40;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;SELL;rebond;7120.00;7140.00;7195.00;6975.00;7000.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GOLD#;SELL;rebond;3755.00;3770.00;3812.00;3648.00;3700.00;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -74,8 +74,8 @@ SIG;2026-12-10;US100Cash#;SELL;rebond;M1;2026.12.10 11:59;26881.48;27250.00;2595
 SIG;2026-12-11;GOLD#;SELL;cassure;M1;2026.12.11 10:01;3711.08;3770.00;3580.00;3648.00;2.22;0.24;ouvert;;0.47;0.39;
 SIG;2026-12-11;SILVER#;SELL;cassure;M1;2026.12.11 10:01;43.616;45.100;40.750;42.500;1.93;0.050;ouvert;;0.60;0.30;
 SIG;2026-12-11;SILVER#;SELL;cassure;M5;2026.12.11 10:40;43.772;45.100;40.750;42.500;2.28;0.050;ouvert;;0.79;0.04;
-SIG;2026-12-11;BRENTCash#;SELL;cassure;M1;2026.12.11 11:35;86.38;88.30;82.25;84.85;2.15;0.03;ouvert;;0.45;0.05;
-SIG;2026-12-11;BRENTCash#;SELL;cassure;M5;2026.12.11 11:35;86.38;88.30;82.25;84.85;2.15;0.03;ouvert;;0.45;0.05;
+SIG;2026-12-11;BRENTCash#;SELL;cassure;M1;2026.12.11 11:35;86.38;88.30;82.25;84.85;2.15;0.03;ouvert;;0.45;0.26;
+SIG;2026-12-11;BRENTCash#;SELL;cassure;M5;2026.12.11 11:35;86.38;88.30;82.25;84.85;2.15;0.03;ouvert;;0.45;0.26;
 SIG;2026-12-11;GOLD#;SELL;cassure;M5;2026.12.11 11:45;3714.82;3770.00;3580.00;3648.00;2.44;0.30;ouvert;;0.56;0.01;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;30;9;10;8;3;7.37
