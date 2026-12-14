@@ -13,15 +13,15 @@ BreakoutZones=true
 MinStopATR=0.7
 ConfirmMaxATR=0.25
 MinGainMoney=40
-; v1.55 : verrou à 1 fois le risque du trade (0,7 fois garanti) ; les montants fixes ne servent que si le risque du trade est inconnu.
-LockTriggerR=1.0
-LockKeepR=0.7
+; v1.55 : verrou en fois le risque du trade ; depuis le 13 déc. 2026 : à 0,5 fois le risque, 0,25 fois garanti (les trades atteignaient +0,5R puis rendaient tout). Les montants fixes ne servent que si le risque du trade est inconnu.
+LockTriggerR=0.5
+LockKeepR=0.25
 LockTriggerMoney=50
 LockKeepMoney=35
 Paused=false
 AllowRealAccount=true
 EntryStartHour=3
-EntryEndHour=16
+EntryEndHour=18
 FridayCloseHour=16
 NewsMinutes=0
 CayenneUtcOffset=-3
