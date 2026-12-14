@@ -1,11 +1,11 @@
-#generated_utc;2026.12.14 12:58
+#generated_utc;2026.12.14 13:13
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-14;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;BRENTCash#;SELL;rebond;88.80;89.10;91.00;82.25;85.55;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;EURUSD#;SELL;rebond;1.07800;1.07900;1.08160;1.07100;1.07550;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;rebond;1.29050;1.29200;1.29450;1.28300;1.28780;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;OILCash#;SELL;rebond;79.40;79.70;81.25;75.60;77.10;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GOLD#;SELL;rebond;3715.00;3725.00;3770.00;3612.00;3650.00;dans la zone, attente d'une clôture M1 sous 3706.91;dans la zone, attente d'une clôture M5 sous 3697.90;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;GOLD#;SELL;rebond;3715.00;3725.00;3770.00;3612.00;3650.00;signal M1 écarté : ratio 1.19 trop faible, zone gardée;dans la zone, attente d'une clôture M5 sous 3697.90;mèche 0 / sens M5 2 / spread 0 / ratio 7 / horaires 0
 ZONE;GOLD#;SELL;cassure;3662.00;3673.00;3728.00;3555.00;3612.00;CASSURE : attente d'une clôture M1 sous 3673.00;CASSURE : attente d'une clôture M5 sous 3673.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;161.550;161.650;161.220;162.500;161.950;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;cassure;162.000;162.120;161.480;163.150;162.500;CASSURE : attente d'une clôture M1 au-dessus de 162.000;CASSURE : attente d'une clôture M5 au-dessus de 162.000;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
