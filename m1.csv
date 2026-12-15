@@ -1,9 +1,9 @@
-#generated_utc;2026.12.15 16:31
+#generated_utc;2026.12.15 16:46
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-15;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;BRENTCash#;SELL;rebond;86.30;86.60;88.25;82.25;84.70;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;OILCash#;SELL;rebond;78.05;78.35;79.65;74.75;76.85;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GBPUSD#;SELL;rebond;1.28450;1.28570;1.28840;1.27700;1.28180;signal M1 écarté : pas de mèche de rejet dans la zone, zone gardée;dans la zone, attente d'une clôture M5 sous 1.28312;mèche 9 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;GBPUSD#;SELL;rebond;1.28450;1.28570;1.28840;1.27700;1.28180;signal M1 écarté : pas de mèche de rejet dans la zone, zone gardée;dans la zone, attente d'une clôture M5 sous 1.28312;mèche 18 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;EURUSD#;SELL;rebond;1.07450;1.07550;1.07800;1.06780;1.07240;dans la zone, attente d'une clôture M1 sous 1.07498;dans la zone, attente d'une clôture M5 sous 1.07419;mèche 0 / sens M5 33 / spread 34 / ratio 0 / horaires 0
 ZONE;US500Cash#;SELL;rebond;7060.00;7075.00;7132.00;6890.00;6980.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;161.620;161.720;161.310;162.500;162.000;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
