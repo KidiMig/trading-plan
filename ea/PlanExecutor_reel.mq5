@@ -10,6 +10,11 @@
 //|    GOLD#;SELL;4205;4219;4255;4115;4150                            |
 //|    8e colonne facultative COUP = coup du mois (v1.45)            |
 //|    ou CASSURE = entrée sur cassure d'un niveau (v1.51)           |
+//|    ou CASSURE COUP = cassure qui devient le coup du mois (v1.60) |
+//|  v1.60 : seule une ligne « CASSURE COUP » devient le coup ; une  |
+//|    ligne CASSURE simple sur le marché du coup reste une cassure  |
+//|    normale (risque habituel), le plan peut donc toujours en     |
+//|    poser une sur le marché du coup                               |
 //|  v1.59 : (1) la ligne CASSURE du marché du coup devient le coup  |
 //|    si elle entre la première (CoupBreakout), au lieu d'annuler   |
 //|    le coup ; (2) un marché qui ne peut pas viser MinGainMoney    |
@@ -67,7 +72,7 @@
 //|  positions et les trades dans xm.csv (branche « live » du dépôt). |
 //+------------------------------------------------------------------+
 #property copyright "Plan de trading du jour"
-#property version   "1.59"
+#property version   "1.60"
 
 #include <Trade\Trade.mqh>
 
@@ -157,7 +162,7 @@ input double CoupRiskPercent    = 30;    // Risque de la mise de départ (% du s
 input int    CoupMaxAdds        = 3;     // Nombre d'ajouts maximum (pyramide)
 input double CoupAddFactor      = 0.5;   // Taille de chaque ajout (fraction de la mise de départ)
 input double CoupAddStepR       = 1.0;   // Un ajout tous les X fois le risque de départ
-input bool   CoupBreakout       = true;  // v1.59 : la ligne CASSURE du marché du coup devient le coup si elle entre la première
+input bool   CoupBreakout       = true;  // v1.59/v1.60 : la ligne « CASSURE COUP » du marché du coup devient le coup si elle entre la première (une ligne CASSURE simple reste une cassure normale)
 
 //--- Une zone du plan
 struct Zone
@@ -176,6 +181,7 @@ struct Zone
    string            status;
    bool              coup;         // v1.45 : zone « coup du mois » (8e colonne COUP)
    bool              cassure;      // v1.51 : entrée sur cassure (8e colonne CASSURE)
+   bool              cassureCoup;  // v1.60 : 8e colonne « CASSURE COUP » = cette cassure peut devenir le coup du mois
    bool              reserve;      // v1.47 : zone en réserve (hors des PriorityZones premières)
    long              reqId;        // v1.49 : numéro de la demande de feu vert
    datetime          reqTime;      // v1.49 : heure de la demande
@@ -399,6 +405,7 @@ void ParsePlan(string text)
       z.status      = "en attente de la zone";
       z.coup        = (k >= 8 && StringFind(f[7], "COUP") == 0);
       z.cassure     = (k >= 8 && StringFind(f[7], "CASSURE") == 0);
+      z.cassureCoup = (z.cassure && StringFind(f[7], "COUP") > 0);
       if(z.cassure && !BreakoutZones)
          continue;                  // lignes CASSURE ignorées si l'option est coupée
       z.reserve     = false;
@@ -805,13 +812,14 @@ bool CoupMarket(const string sym)
 
 // v1.59 : cette zone joue le coup du mois : la ligne COUP, ou la ligne CASSURE du même marché
 // (si la cassure entre la première, elle devient le coup au lieu de l'annuler)
+// v1.60 : seulement une ligne marquée « CASSURE COUP » ; une ligne CASSURE simple reste normale
 bool IsCoupZone(const Zone &z)
   {
    if(!CoupEnabled || CoupUsedThisMonth())
       return false;
    if(z.coup)
       return true;
-   return CoupBreakout && z.cassure && CoupMarket(z.sym);
+   return CoupBreakout && z.cassure && z.cassureCoup && CoupMarket(z.sym);
   }
 
 // v1.59 : gain maximal au TP qu'une zone peut viser, en devise du compte : le lot le plus gros que
@@ -1255,7 +1263,7 @@ int LossesToday()
 //+------------------------------------------------------------------+
 string lotNote = "";   // explique une réduction du volume (marge insuffisante)
 string lotDiag = "";   // v1.55 : chiffres du dernier refus « lot minimum »
-const string EA_VERSION = "1.59";
+const string EA_VERSION = "1.60";
 
 // Coup du mois : clé du mois en cours (heure de Cayenne), ex. 202611
 string CoupMonth()
@@ -2359,7 +2367,7 @@ string SettingsStr()
           " / feu vert " + (ConfirmEntries ? "oui" : "non") +
           " / feu vert anticipé " + (ArmEnabled ? IntegerToString(ArmValidMin) + " min" : "non") +
           " / indices US après " + (IndexSymbols != "" ? IndexOpenNY + " New York" + (IndexDelayMin > 0 ? " +" + IntegerToString(IndexDelayMin) + " min" : "") : "sans règle") +
-          " / coup " + (CoupEnabled ? D(CoupRiskPercent, 0) + "%" + (CoupBreakout ? " (cassure du marché incluse)" : "") : "non") +
+          " / coup " + (CoupEnabled ? D(CoupRiskPercent, 0) + "%" + (CoupBreakout ? " (cassure COUP incluse)" : "") : "non") +
           " / tolérance de zone " + D(ZoneNearATR, 2) + " ATR" +
           " / places prioritaires selon le gain possible " + (PriorityNeedsGain ? "oui" : "non") +
           " / pause " + (Paused ? "oui" : "non") +
