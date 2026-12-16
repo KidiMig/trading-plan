@@ -1,20 +1,20 @@
-#generated_utc;2026.12.16 16:53
+#generated_utc;2026.12.16 17:08
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-16;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;SILVER#;SELL;rebond;42.650;42.850;43.850;40.200;41.750;en attente de la zone;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;SILVER#;SELL;cassure;41.400;41.680;42.900;38.300;40.700;CASSURE : signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;CASSURE : SIGNAL M5 à 12:40, prix 41.649, SL 42.900, ratio 2.68;mèche 0 / sens M5 37 / spread 23 / ratio 0 / horaires 0
+ZONE;SILVER#;SELL;cassure;41.400;41.680;42.900;38.300;40.700;CASSURE : attente d'une clôture M1 sous 41.680;CASSURE : SIGNAL M5 à 12:40, prix 41.649, SL 42.900, ratio 2.68;mèche 0 / sens M5 38 / spread 29 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;rebond;1.27880;1.28000;1.28300;1.27040;1.27580;en attente de la zone;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GBPUSD#;SELL;cassure;1.27380;1.27510;1.27920;1.26500;1.27000;CASSURE : signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;CASSURE : SIGNAL M5 à 09:20, prix 1.27383, SL 1.27873, ratio 1.80;mèche 0 / sens M5 33 / spread 22 / ratio 0 / horaires 0
+ZONE;GBPUSD#;SELL;cassure;1.27380;1.27510;1.27920;1.26500;1.27000;CASSURE : signal M1 écarté : spread 0.00015 pour une bougie de 0.00010, zone gardée;CASSURE : SIGNAL M5 à 09:20, prix 1.27383, SL 1.27873, ratio 1.80;mèche 0 / sens M5 39 / spread 30 / ratio 0 / horaires 0
 ZONE;EURUSD#;SELL;rebond;1.07210;1.07310;1.07560;1.06510;1.07030;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;EURUSD#;SELL;cassure;1.06870;1.06990;1.07340;1.06100;1.06510;CASSURE : SIGNAL M1 à 09:18, prix 1.06951, SL 1.07340, ratio 2.19;CASSURE : SIGNAL M5 à 09:20, prix 1.06947, SL 1.07340, ratio 2.16;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;BRENTCash#;SELL;rebond;86.10;86.40;87.80;82.25;84.40;dans la zone, attente d'une clôture M1 sous 86.64;dans la zone, attente d'une clôture M5 sous 86.38;mèche 0 / sens M5 4 / spread 12 / ratio 0 / horaires 0
+ZONE;BRENTCash#;SELL;rebond;86.10;86.40;87.80;82.25;84.40;dans la zone, attente d'une clôture M1 sous 86.97;dans la zone, attente d'une clôture M5 sous 86.82;mèche 0 / sens M5 4 / spread 12 / ratio 0 / horaires 0
 ZONE;BRENTCash#;SELL;cassure;83.95;84.30;86.00;80.65;82.25;CASSURE : invalidée (stop journalier touché);CASSURE : invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;SELL;rebond;6970.00;6990.00;7062.00;6785.00;6862.00;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;SELL;cassure;6900.00;6920.00;6995.00;6745.00;6862.00;CASSURE : SIGNAL M1 à 11:31, prix 6919.24, SL 6995.00, ratio 2.30;CASSURE : SIGNAL M5 à 11:45, prix 6918.99, SL 6995.00, ratio 2.29;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;OILCash#;SELL;rebond;78.00;78.30;79.60;74.75;76.10;dans la zone, attente d'une clôture M1 sous 78.21;dans la zone, attente d'une clôture M5 sous 77.97;mèche 0 / sens M5 10 / spread 15 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;rebond;26200.00;26290.00;26600.00;25370.00;25560.00;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;cassure;25820.00;25920.00;26320.00;25000.00;25560.00;CASSURE : SIGNAL M1 à 11:53, prix 25904.27, SL 26320.00, ratio 2.18;CASSURE : SIGNAL M5 à 11:55, prix 25917.89, SL 26320.00, ratio 2.28;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;USDJPY#;BUY;rebond;161.800;161.880;161.480;162.620;162.180;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;signal M5 écarté : ratio 0.81 trop faible, zone gardée;mèche 0 / sens M5 41 / spread 63 / ratio 1 / horaires 0
+ZONE;USDJPY#;BUY;rebond;161.800;161.880;161.480;162.620;162.180;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;signal M5 écarté : ratio 0.79 trop faible, zone gardée;mèche 0 / sens M5 48 / spread 71 / ratio 1 / horaires 0
 ZONE;USDJPY#;BUY;cassure;162.220;162.300;161.800;163.150;162.620;CASSURE : attente d'une clôture M1 au-dessus de 162.220;CASSURE : attente d'une clôture M5 au-dessus de 162.220;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;NGASCash#;BUY;rebond;3.640;3.660;3.577;3.820;3.755;objectif atteint sans signal;objectif atteint sans signal;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
@@ -91,17 +91,17 @@ SIG;2026-12-14;US100Cash#;SELL;rebond;M5;2026.12.14 12:55;26505.90;27023.50;2564
 SIG;2026-12-15;USDJPY#;BUY;cassure;M5;2026.12.15 09:25;162.067;161.600;163.150;162.500;2.32;0.014;ouvert;;0.28;0.87;
 SIG;2026-12-15;US100Cash#;SELL;rebond;M1;2026.12.15 10:25;26238.67;26720.00;25370.00;25900.00;1.80;1.95;ouvert (objectif 1 atteint);;1.46;0.08;
 SIG;2026-12-15;US100Cash#;SELL;rebond;M5;2026.12.15 10:35;26186.02;26692.44;25370.00;25900.00;1.61;1.95;ouvert (objectif 1 atteint);;1.28;0.14;
-SIG;2026-12-15;USDJPY#;BUY;cassure;M1;2026.12.15 11:32;162.105;161.600;163.150;162.500;2.07;0.010;ouvert;;0.18;0.88;
+SIG;2026-12-15;USDJPY#;BUY;cassure;M1;2026.12.15 11:32;162.105;161.600;163.150;162.500;2.07;0.010;ouvert;;0.19;0.88;
 SIG;2026-12-15;EURUSD#;SELL;rebond;M5;2026.12.15 15:50;1.07711;1.07800;1.06780;1.07240;10.46;0.00010;objectif;10.46;10.51;0.43;2026.12.16 13:23
 SIG;2026-12-15;GBPUSD#;SELL;rebond;M5;2026.12.15 15:55;1.28478;1.28840;1.27700;1.28180;2.15;0.00013;objectif;2.15;2.16;0.16;2026.12.16 05:11
 SIG;2026-12-16;EURUSD#;SELL;cassure;M1;2026.12.16 09:18;1.06951;1.07340;1.06100;1.06510;2.19;0.00010;ouvert;;0.57;0.47;
 SIG;2026-12-16;GBPUSD#;SELL;cassure;M5;2026.12.16 09:20;1.27383;1.27873;1.26500;1.27000;1.80;0.00015;ouvert;;0.19;0.82;
 SIG;2026-12-16;EURUSD#;SELL;cassure;M5;2026.12.16 09:20;1.06947;1.07340;1.06100;1.06510;2.16;0.00012;ouvert;;0.55;0.48;
-SIG;2026-12-16;US500Cash#;SELL;cassure;M1;2026.12.16 11:31;6919.24;6995.00;6745.00;6862.00;2.30;0.65;ouvert;;0.44;0.26;
-SIG;2026-12-16;US500Cash#;SELL;cassure;M5;2026.12.16 11:45;6918.99;6995.00;6745.00;6862.00;2.29;0.65;ouvert;;0.43;0.27;
+SIG;2026-12-16;US500Cash#;SELL;cassure;M1;2026.12.16 11:31;6919.24;6995.00;6745.00;6862.00;2.30;0.65;ouvert;;0.44;0.33;
+SIG;2026-12-16;US500Cash#;SELL;cassure;M5;2026.12.16 11:45;6918.99;6995.00;6745.00;6862.00;2.29;0.65;ouvert;;0.43;0.33;
 SIG;2026-12-16;US100Cash#;SELL;cassure;M1;2026.12.16 11:53;25904.27;26320.00;25000.00;25560.00;2.18;1.95;ouvert;;0.28;0.57;
 SIG;2026-12-16;US100Cash#;SELL;cassure;M5;2026.12.16 11:55;25917.89;26320.00;25000.00;25560.00;2.28;1.95;ouvert;;0.33;0.56;
-SIG;2026-12-16;SILVER#;SELL;cassure;M5;2026.12.16 12:40;41.649;42.900;38.300;40.700;2.68;0.048;ouvert;;0.21;0.12;
+SIG;2026-12-16;SILVER#;SELL;cassure;M5;2026.12.16 12:40;41.649;42.900;38.300;40.700;2.68;0.048;ouvert;;0.21;0.13;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;40;11;14;8;7;8.45
 RESUME;M5;44;11;15;9;9;12.87
