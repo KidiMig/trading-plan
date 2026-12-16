@@ -1,10 +1,10 @@
-#generated_utc;2026.12.16 22:07
+#generated_utc;2026.12.16 22:22
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-16;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;SILVER#;SELL;rebond;42.650;42.850;43.850;40.200;41.750;en attente de la zone;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;SILVER#;SELL;cassure;41.400;41.680;42.900;38.300;40.700;CASSURE : attente d'une clôture M1 sous 41.680;CASSURE : SIGNAL M5 à 12:40, prix 41.649, SL 42.900, ratio 2.68;mèche 0 / sens M5 76 / spread 58 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;rebond;1.27880;1.28000;1.28300;1.27040;1.27580;en attente de la zone;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GBPUSD#;SELL;cassure;1.27380;1.27510;1.27920;1.26500;1.27000;CASSURE : attente d'une clôture M1 sous 1.27510;CASSURE : SIGNAL M5 à 09:20, prix 1.27383, SL 1.27873, ratio 1.80;mèche 0 / sens M5 84 / spread 59 / ratio 0 / horaires 73
+ZONE;GBPUSD#;SELL;cassure;1.27380;1.27510;1.27920;1.26500;1.27000;CASSURE : signal M1 hors des horaires d'entrée, zone gardée;CASSURE : SIGNAL M5 à 09:20, prix 1.27383, SL 1.27873, ratio 1.80;mèche 0 / sens M5 84 / spread 59 / ratio 0 / horaires 83
 ZONE;EURUSD#;SELL;rebond;1.07210;1.07310;1.07560;1.06510;1.07030;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;EURUSD#;SELL;cassure;1.06870;1.06990;1.07340;1.06100;1.06510;CASSURE : SIGNAL M1 à 09:18, prix 1.06951, SL 1.07340, ratio 2.19;CASSURE : SIGNAL M5 à 09:20, prix 1.06947, SL 1.07340, ratio 2.16;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;BRENTCash#;SELL;rebond;86.10;86.40;87.80;82.25;84.40;invalidée (stop journalier touché);invalidée (stop journalier touché);mèche 0 / sens M5 4 / spread 12 / ratio 0 / horaires 0
@@ -14,7 +14,7 @@ ZONE;US500Cash#;SELL;cassure;6900.00;6920.00;6995.00;6745.00;6862.00;CASSURE : S
 ZONE;OILCash#;SELL;rebond;78.00;78.30;79.60;74.75;76.10;signal M1 hors des horaires d'entrée, zone gardée;signal M5 hors des horaires d'entrée, zone gardée;mèche 0 / sens M5 13 / spread 25 / ratio 0 / horaires 52
 ZONE;US100Cash#;SELL;rebond;26200.00;26290.00;26600.00;25370.00;25560.00;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;cassure;25820.00;25920.00;26320.00;25000.00;25560.00;CASSURE : SIGNAL M1 à 11:53, prix 25904.27, SL 26320.00, ratio 2.18;CASSURE : SIGNAL M5 à 11:55, prix 25917.89, SL 26320.00, ratio 2.28;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;USDJPY#;BUY;rebond;161.800;161.880;161.480;162.620;162.180;signal M1 hors des horaires d'entrée, zone gardée;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 111 / spread 119 / ratio 1 / horaires 187
+ZONE;USDJPY#;BUY;rebond;161.800;161.880;161.480;162.620;162.180;signal M1 hors des horaires d'entrée, zone gardée;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 111 / spread 119 / ratio 1 / horaires 202
 ZONE;USDJPY#;BUY;cassure;162.220;162.300;161.800;163.150;162.620;CASSURE : attente d'une clôture M1 au-dessus de 162.220;CASSURE : SIGNAL M5 à 14:20, prix 162.253, SL 161.800, ratio 1.98;mèche 0 / sens M5 27 / spread 30 / ratio 0 / horaires 75
 ZONE;NGASCash#;BUY;rebond;3.640;3.660;3.577;3.820;3.755;objectif atteint sans signal;objectif atteint sans signal;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
