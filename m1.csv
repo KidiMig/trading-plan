@@ -1,4 +1,4 @@
-#generated_utc;2026.12.16 05:12
+#generated_utc;2026.12.16 05:27
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-15;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;BRENTCash#;SELL;rebond;86.30;86.60;88.25;82.25;84.70;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -85,8 +85,8 @@ SIG;2026-12-15;USDJPY#;BUY;cassure;M5;2026.12.15 09:25;162.067;161.600;163.150;1
 SIG;2026-12-15;US100Cash#;SELL;rebond;M1;2026.12.15 10:25;26238.67;26720.00;25370.00;25900.00;1.80;1.95;ouvert (objectif 1 atteint);;1.46;0.08;
 SIG;2026-12-15;US100Cash#;SELL;rebond;M5;2026.12.15 10:35;26186.02;26692.44;25370.00;25900.00;1.61;1.95;ouvert (objectif 1 atteint);;1.28;0.14;
 SIG;2026-12-15;USDJPY#;BUY;cassure;M1;2026.12.15 11:32;162.105;161.600;163.150;162.500;2.07;0.010;ouvert;;0.00;0.88;
-SIG;2026-12-15;EURUSD#;SELL;rebond;M5;2026.12.15 15:50;1.07711;1.07800;1.06780;1.07240;10.46;0.00010;ouvert;;3.46;0.43;
-SIG;2026-12-15;GBPUSD#;SELL;rebond;M5;2026.12.15 15:55;1.28478;1.28840;1.27700;1.28180;2.15;0.00013;ouvert (objectif 1 atteint);;0.88;0.16;
+SIG;2026-12-15;EURUSD#;SELL;rebond;M5;2026.12.15 15:50;1.07711;1.07800;1.06780;1.07240;10.46;0.00010;ouvert;;3.61;0.43;
+SIG;2026-12-15;GBPUSD#;SELL;rebond;M5;2026.12.15 15:55;1.28478;1.28840;1.27700;1.28180;2.15;0.00013;ouvert (objectif 1 atteint);;0.93;0.16;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;37;11;14;8;4;8.45
 RESUME;M5;39;9;15;9;6;0.26
