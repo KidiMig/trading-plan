@@ -1,0 +1,63 @@
+; Réglages du compte réel pour PlanExecutorM1 (rebonds confirmés en M1, cassures en M5) - même compte, mêmes montants que PlanExecutor_reel.set v1.60
+; Mêmes options que le démo (feu vert de Claude, ordres de Claude, réveils, cassures, alerte mouvement brutal, coup du mois).
+; Seuls les montants changent : 20 % de risque, 1 seule position (toute la marge sur le meilleur trade), 3 premiers marchés du plan (rebond et cassure ensemble), gain minimum 40 € (refuse les trades trop petits à cause de la marge).
+; Les jetons (GitHubToken, RoutineToken) et l'adresse RoutineURL se saisissent dans MT5, jamais dans ce fichier.
+DataBranch=reel
+RiskPercent=20
+MaxPositions=1
+PriorityZones=3
+MaxLossesPerDay=2
+MinRR=1.5
+DayFilter=false
+BreakoutZones=true
+MinStopATR=0.7
+ConfirmMaxATR=0.25
+MinGainMoney=40
+; v1.55 : verrou en fois le risque du trade ; depuis le 13 déc. 2026 : à 0,5 fois le risque, 0,25 fois garanti (les trades atteignaient +0,5R puis rendaient tout). Les montants fixes ne servent que si le risque du trade est inconnu.
+LockTriggerR=0.5
+LockKeepR=0.25
+LockTriggerMoney=50
+LockKeepMoney=35
+Paused=false
+AllowRealAccount=true
+EntryStartHour=3
+EntryEndHour=18
+FridayCloseHour=16
+NewsMinutes=0
+CayenneUtcOffset=-3
+Magic=20261110
+TrailEnabled=true
+TrailStartR=0.5
+TrailBarsH1=2
+ActionsEnabled=true
+ActionsURL=https://raw.githubusercontent.com/kidimig/trading-plan/main/actions_reel.csv
+RoutineEnabled=true
+RoutineMinMinutes=10
+RoutineMaxPerDay=30
+ConfirmEntries=true
+ConfirmTimeoutMin=30
+ConfirmMaxAsk=2
+; v1.56 : feu vert anticipé, demandé dès que le prix touche la zone ; GO = entrée à la seconde du signal pendant 30 min.
+ArmEnabled=true
+ArmValidMin=30
+ArmBreakoutATR=0.15
+; v1.57 : indices US sans entrée avant l'ouverture de Wall Street (9h30 à New York = 11h30 à Cayenne en hiver, 10h30 en été).
+IndexSymbols=US500Cash#,US100Cash#
+IndexOpenNY=09:30
+IndexDelayMin=0
+FastMoveAlert=true
+FastMoveATR=0.5
+FastMoveMinutes=15
+CoupEnabled=true
+CoupRiskPercent=30
+; v1.59 : zone de rebond touchée dès que le prix arrive à 0,12 ATR D1 de son bord ; la cassure du marché du coup devient le coup si elle entre la première ; un marché qui ne peut pas viser le gain minimum avec la marge ne prend pas de place prioritaire.
+ZoneNearATR=0.12
+PriorityNeedsGain=true
+CoupBreakout=true
+; PlanExecutorM1 : les zones de rebond se confirment en M1 avec les filtres de l'observateur M1 (mèche de rejet M1 dans la zone, bougie M5 dans le sens du trade, spread au plus 20 % de la bougie de signal). Les cassures restent en M5 (EntryMode).
+EntryMode=1
+RebondM1=true
+M1StructBars=5
+M1WickMinRatio=0.5
+M1RequireM5Dir=true
+M1SpreadMaxPct=20
