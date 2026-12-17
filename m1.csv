@@ -1,4 +1,4 @@
-#generated_utc;2026.12.17 09:22
+#generated_utc;2026.12.17 09:24
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-16;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;SILVER#;SELL;rebond;42.650;42.850;43.850;40.200;41.750;dans la zone, attente d'une clôture M1 sous 42.623;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 110
@@ -95,7 +95,7 @@ SIG;2026-12-15;USDJPY#;BUY;cassure;M1;2026.12.15 11:32;162.105;161.600;163.150;1
 SIG;2026-12-15;EURUSD#;SELL;rebond;M5;2026.12.15 15:50;1.07711;1.07800;1.06780;1.07240;10.46;0.00010;objectif;10.46;10.51;0.43;2026.12.16 13:23
 SIG;2026-12-15;GBPUSD#;SELL;rebond;M5;2026.12.15 15:55;1.28478;1.28840;1.27700;1.28180;2.15;0.00013;objectif;2.15;2.16;0.16;2026.12.16 05:11
 SIG;2026-12-16;EURUSD#;SELL;cassure;M1;2026.12.16 09:18;1.06951;1.07340;1.06100;1.06510;2.19;0.00010;ouvert;;0.82;0.47;
-SIG;2026-12-16;GBPUSD#;SELL;cassure;M5;2026.12.16 09:20;1.27383;1.27873;1.26500;1.27000;1.80;0.00015;ouvert;;0.19;0.97;
+SIG;2026-12-16;GBPUSD#;SELL;cassure;M5;2026.12.16 09:20;1.27383;1.27873;1.26500;1.27000;1.80;0.00015;stop;-1.00;0.19;1.01;2026.12.17 06:23
 SIG;2026-12-16;EURUSD#;SELL;cassure;M5;2026.12.16 09:20;1.06947;1.07340;1.06100;1.06510;2.16;0.00012;ouvert;;0.80;0.48;
 SIG;2026-12-16;US500Cash#;SELL;cassure;M1;2026.12.16 11:31;6919.24;6995.00;6745.00;6862.00;2.30;0.65;stop;-1.00;0.44;1.01;2026.12.16 22:44
 SIG;2026-12-16;US500Cash#;SELL;cassure;M5;2026.12.16 11:45;6918.99;6995.00;6745.00;6862.00;2.29;0.65;stop;-1.00;0.43;1.01;2026.12.16 22:44
@@ -105,4 +105,4 @@ SIG;2026-12-16;SILVER#;SELL;cassure;M5;2026.12.16 12:40;41.649;42.900;38.300;40.
 SIG;2026-12-16;USDJPY#;BUY;cassure;M5;2026.12.16 14:20;162.253;161.800;163.150;162.620;1.98;0.011;ouvert;;0.01;0.56;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;40;11;16;9;4;6.45
-RESUME;M5;45;11;18;10;6;9.87
+RESUME;M5;45;11;19;10;5;8.87
