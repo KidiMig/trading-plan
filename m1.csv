@@ -1,4 +1,4 @@
-#generated_utc;2026.12.18 06:01
+#generated_utc;2026.12.18 06:16
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-17;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GOLD#;SELL;rebond;3692.00;3706.00;3749.00;3575.00;3615.00;SIGNAL M1 à 10:14, prix 3688.51, SL 3749.00, ratio 1.88;SIGNAL M5 à 13:55, prix 3679.59, SL 3749.00, ratio 1.51;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -99,7 +99,7 @@ SIG;2026-12-16;US100Cash#;SELL;cassure;M5;2026.12.16 11:55;25917.89;26320.00;250
 SIG;2026-12-16;SILVER#;SELL;cassure;M5;2026.12.16 12:40;41.649;42.900;38.300;40.700;2.68;0.048;stop;-1.00;0.21;1.01;2026.12.16 23:07
 SIG;2026-12-16;USDJPY#;BUY;cassure;M5;2026.12.16 14:20;162.253;161.800;163.150;162.620;1.98;0.011;stop;-1.00;0.01;1.04;2026.12.17 09:34
 SIG;2026-12-17;GOLD#;SELL;rebond;M1;2026.12.17 10:14;3688.51;3749.00;3575.00;3615.00;1.88;0.27;ouvert;;0.45;0.51;
-SIG;2026-12-17;EURUSD#;SELL;rebond;M5;2026.12.17 10:40;1.07050;1.07546;1.06250;1.06650;1.61;0.00012;ouvert;;0.41;0.69;
+SIG;2026-12-17;EURUSD#;SELL;rebond;M5;2026.12.17 10:40;1.07050;1.07546;1.06250;1.06650;1.61;0.00012;ouvert;;0.41;0.76;
 SIG;2026-12-17;US100Cash#;SELL;rebond;M1;2026.12.17 12:24;27046.15;27350.00;26150.00;26450.00;2.95;1.95;stop;-1.00;0.13;1.02;2026.12.17 16:59
 SIG;2026-12-17;US500Cash#;SELL;rebond;M1;2026.12.17 12:34;7123.26;7205.00;6950.00;7010.00;2.12;0.65;stop;-1.00;0.03;1.04;2026.12.17 18:01
 SIG;2026-12-17;GOLD#;SELL;rebond;M5;2026.12.17 13:55;3679.59;3749.00;3575.00;3615.00;1.51;0.26;ouvert;;0.13;0.57;
