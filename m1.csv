@@ -1,9 +1,9 @@
-#generated_utc;2026.12.18 18:18
+#generated_utc;2026.12.18 18:33
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-18;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GBPUSD#;SELL;rebond;1.28150;1.28300;1.28570;1.27350;1.27720;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;160.850;161.000;160.500;162.000;161.600;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;SILVER#;SELL;rebond;42.850;43.050;44.000;40.700;41.450;dans la zone, attente d'une clôture M1 sous 42.875;dans la zone, attente d'une clôture M5 sous 42.789;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;SILVER#;SELL;rebond;42.850;43.050;44.000;40.700;41.450;signal M1 écarté : spread 0.048 pour une bougie de 0.036, zone gardée;dans la zone, attente d'une clôture M5 sous 42.789;mèche 0 / sens M5 0 / spread 1 / ratio 0 / horaires 0
 ZONE;US100Cash#;BUY;rebond;26940.00;27000.00;26600.00;27740.00;27420.00;objectif atteint sans signal;objectif atteint sans signal;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
 SIG;2026-11-30;GBPUSD#;SELL;cassure;M5;2026.11.30 10:05;1.30536;1.30950;1.29650;1.30150;2.14;0.00012;objectif;2.14;2.18;0.95;2026.12.03 01:28
