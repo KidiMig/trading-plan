@@ -1,4 +1,4 @@
-#generated_utc;2026.12.18 15:07
+#generated_utc;2026.12.18 15:15
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-18;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GBPUSD#;SELL;rebond;1.28150;1.28300;1.28570;1.27350;1.27720;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -6,7 +6,6 @@ ZONE;USDJPY#;BUY;rebond;160.850;161.000;160.500;162.000;161.600;en attente de la
 ZONE;SILVER#;SELL;rebond;42.850;43.050;44.000;40.700;41.450;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;BUY;rebond;26940.00;27000.00;26600.00;27740.00;27420.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
-SIG;2026-11-27;US100Cash#;BUY;rebond;M5;2026.11.27 12:15;26331.09;25930.00;27400.00;26800.00;2.67;1.95;objectif;2.67;2.70;0.11;2026.12.01 12:56
 SIG;2026-11-27;US500Cash#;BUY;rebond;M5;2026.11.27 12:25;7251.75;7165.00;7420.00;7325.00;1.94;0.65;objectif;1.94;1.97;0.14;2026.12.02 10:33
 SIG;2026-11-27;GBPUSD#;BUY;rebond;M1;2026.11.27 12:52;1.31058;1.30720;1.31900;1.31400;2.49;0.00013;clôturé au cours;-0.39;0.02;0.43;2026.11.27 16:00
 SIG;2026-11-27;OILCash#;BUY;rebond;M1;2026.11.27 13:18;84.58;84.10;89.95;87.55;11.19;0.03;stop;-1.00;0.00;1.04;2026.11.27 13:28
@@ -95,4 +94,4 @@ SIG;2026-12-17;US500Cash#;SELL;rebond;M1;2026.12.17 12:34;7123.26;7205.00;6950.0
 SIG;2026-12-17;GOLD#;SELL;rebond;M5;2026.12.17 13:55;3679.59;3749.00;3575.00;3615.00;1.51;0.26;ouvert;;0.74;0.57;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;41;9;21;10;1;-5.49
-RESUME;M5;46;11;22;10;3;5.01
+RESUME;M5;45;10;22;10;3;2.34
