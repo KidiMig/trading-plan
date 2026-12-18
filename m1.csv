@@ -1,8 +1,8 @@
-#generated_utc;2026.12.17 23:46
+#generated_utc;2026.12.18 00:01
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-17;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GOLD#;SELL;rebond;3692.00;3706.00;3749.00;3575.00;3615.00;SIGNAL M1 à 10:14, prix 3688.51, SL 3749.00, ratio 1.88;SIGNAL M5 à 13:55, prix 3679.59, SL 3749.00, ratio 1.51;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;EURUSD#;SELL;rebond;1.07220;1.07350;1.07700;1.06250;1.06650;dans la zone, attente d'une clôture M1 sous 1.07293;SIGNAL M5 à 10:40, prix 1.07050, SL 1.07546, ratio 1.61;mèche 157 / sens M5 0 / spread 0 / ratio 0 / horaires 161
+ZONE;EURUSD#;SELL;rebond;1.07220;1.07350;1.07700;1.06250;1.06650;signal M1 hors des horaires d'entrée, zone gardée;SIGNAL M5 à 10:40, prix 1.07050, SL 1.07546, ratio 1.61;mèche 157 / sens M5 0 / spread 0 / ratio 0 / horaires 163
 ZONE;GBPUSD#;SELL;rebond;1.28100;1.28250;1.28550;1.27200;1.27450;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;161.650;161.750;161.250;162.700;162.250;invalidée (stop journalier touché);invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;cassure;162.260;162.340;161.850;163.200;162.700;CASSURE : invalidée (stop journalier touché);CASSURE : invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -11,7 +11,7 @@ ZONE;NGASCash#;BUY;rebond;3.620;3.640;3.555;3.820;3.740;invalidée (stop journal
 ZONE;US500Cash#;SELL;rebond;7120.00;7135.00;7205.00;6950.00;7010.00;SIGNAL M1 à 12:34, prix 7123.26, SL 7205.00, ratio 2.12;invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;SELL;rebond;26950.00;27020.00;27350.00;26150.00;26450.00;SIGNAL M1 à 12:24, prix 27046.15, SL 27350.00, ratio 2.95;invalidée (stop journalier touché);mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;BRENTCash#;SELL;rebond;91.20;91.60;93.00;87.65;88.60;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;OILCash#;SELL;rebond;82.30;82.70;84.00;79.05;80.40;signal M1 hors des horaires d'entrée, zone gardée;signal M5 hors des horaires d'entrée, zone gardée;mèche 0 / sens M5 52 / spread 70 / ratio 0 / horaires 227
+ZONE;OILCash#;SELL;rebond;82.30;82.70;84.00;79.05;80.40;signal M1 hors des horaires d'entrée, zone gardée;signal M5 hors des horaires d'entrée, zone gardée;mèche 0 / sens M5 52 / spread 70 / ratio 0 / horaires 242
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
 SIG;2026-11-27;NGASCash#;BUY;rebond;M5;2026.11.27 11:00;3.128;3.045;3.265;3.205;1.65;0.011;clôturé au cours;-0.13;0.22;0.42;2026.11.27 16:00
 SIG;2026-11-27;US500Cash#;BUY;rebond;M1;2026.11.27 12:07;7224.99;7165.00;7420.00;7325.00;3.25;0.65;objectif;3.25;3.30;0.15;2026.12.02 10:33
