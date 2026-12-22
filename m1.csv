@@ -1,4 +1,4 @@
-#generated_utc;2026.12.22 21:16
+#generated_utc;2026.12.22 21:31
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-22;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GOLD#;SELL;rebond;3605.00;3615.00;3654.00;3506.00;3572.00;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -10,8 +10,8 @@ ZONE;OILCash#;BUY;cassure;83.87;84.25;82.35;88.80;86.20;CASSURE : prix trop loin
 ZONE;SILVER#;SELL;rebond;41.350;41.550;42.450;38.300;40.700;dans la zone, attente d'une clôture M1 sous 41.275;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 57 / spread 74 / ratio 0 / horaires 39
 ZONE;SILVER#;SELL;cassure;40.700;40.930;42.050;38.300;39.700;CASSURE : attente d'une clôture M1 sous 40.930;CASSURE : SIGNAL M5 à 09:50, prix 40.842, SL 42.050, ratio 2.10;mèche 0 / sens M5 33 / spread 50 / ratio 0 / horaires 0
 ZONE;US100Cash#;BUY;rebond;27300.00;27430.00;27040.00;28450.00;28000.00;SIGNAL M1 à 10:32, prix 27486.47, SL 27040.00, ratio 2.16;SIGNAL M5 à 11:05, prix 27529.60, SL 27040.00, ratio 1.88;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GBPUSD#;SELL;rebond;1.27950;1.28050;1.28350;1.27200;1.27450;signal M1 hors des horaires d'entrée, zone gardée;SIGNAL M5 à 11:30, prix 1.27918, SL 1.28350, ratio 1.66;mèche 0 / sens M5 190 / spread 167 / ratio 0 / horaires 136
-ZONE;EURUSD#;SELL;rebond;1.07120;1.07220;1.07500;1.06400;1.06700;signal M1 hors des horaires d'entrée, zone gardée;signal M5 hors des horaires d'entrée, zone gardée;mèche 0 / sens M5 108 / spread 113 / ratio 0 / horaires 137
+ZONE;GBPUSD#;SELL;rebond;1.27950;1.28050;1.28350;1.27200;1.27450;signal M1 hors des horaires d'entrée, zone gardée;SIGNAL M5 à 11:30, prix 1.27918, SL 1.28350, ratio 1.66;mèche 0 / sens M5 190 / spread 167 / ratio 0 / horaires 152
+ZONE;EURUSD#;SELL;rebond;1.07120;1.07220;1.07500;1.06400;1.06700;signal M1 hors des horaires d'entrée, zone gardée;signal M5 hors des horaires d'entrée, zone gardée;mèche 0 / sens M5 108 / spread 113 / ratio 0 / horaires 151
 ZONE;USDJPY#;BUY;rebond;161.220;161.360;160.900;162.200;161.900;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
 SIG;2026-12-02;USDJPY#;BUY;rebond;M5;2026.12.02 10:20;161.108;160.573;162.150;161.450;1.95;0.013;stop;-1.00;0.33;1.04;2026.12.03 05:47
