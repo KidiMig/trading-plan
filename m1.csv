@@ -1,4 +1,4 @@
-#generated_utc;2026.12.23 13:33
+#generated_utc;2026.12.23 13:35
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-23;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GOLD#;SELL;rebond;3613.00;3623.00;3660.00;3506.00;3572.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -11,7 +11,6 @@ ZONE;US500Cash#;BUY;rebond;7277.00;7290.00;7220.00;7425.00;7360.00;en attente de
 ZONE;US100Cash#;BUY;rebond;27250.00;27300.00;26900.00;28040.00;27620.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;161.300;161.400;160.950;162.220;161.900;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
-SIG;2026-12-02;US500Cash#;BUY;cassure;M5;2026.12.02 10:35;7425.19;7345.00;7590.00;7495.00;2.06;0.65;stop;-1.00;0.02;1.04;2026.12.03 07:01
 SIG;2026-12-02;OILCash#;BUY;rebond;M5;2026.12.02 10:55;88.24;86.10;91.65;89.90;1.59;0.03;stop;-1.00;0.32;1.05;2026.12.03 08:32
 SIG;2026-12-02;GOLD#;SELL;rebond;M1;2026.12.02 11:00;3660.03;3712.00;3556.00;3585.00;2.00;0.26;stop;-1.00;0.45;1.05;2026.12.03 07:01
 SIG;2026-12-02;SILVER#;SELL;rebond;M5;2026.12.02 11:25;44.262;45.400;41.800;42.900;2.16;0.048;stop;-1.00;0.20;1.09;2026.12.02 22:56
@@ -99,4 +98,4 @@ SIG;2026-12-22;US100Cash#;BUY;rebond;M5;2026.12.22 11:05;27529.60;27040.00;28450
 SIG;2026-12-22;GBPUSD#;SELL;rebond;M5;2026.12.22 11:30;1.27918;1.28350;1.27200;1.27450;1.66;0.00011;ouvert;;0.93;0.30;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;40;10;18;9;3;-3.39
-RESUME;M5;46;10;22;9;5;-2.74
+RESUME;M5;45;10;21;9;5;-1.74
