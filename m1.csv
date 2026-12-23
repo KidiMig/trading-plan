@@ -1,4 +1,4 @@
-#generated_utc;2026.12.23 14:00
+#generated_utc;2026.12.23 14:15
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-23;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GOLD#;SELL;rebond;3613.00;3623.00;3660.00;3506.00;3572.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -88,7 +88,7 @@ SIG;2026-12-21;US100Cash#;BUY;rebond;M1;2026.12.21 12:12;27751.68;27450.00;28800
 SIG;2026-12-22;GOLD#;SELL;cassure;M1;2026.12.22 09:46;3581.27;3630.00;3430.00;3506.00;3.10;0.27;ouvert;;0.27;0.84;
 SIG;2026-12-22;GOLD#;SELL;cassure;M5;2026.12.22 09:50;3578.31;3630.00;3430.00;3506.00;2.87;0.27;ouvert;;0.20;0.85;
 SIG;2026-12-22;OILCash#;BUY;cassure;M5;2026.12.22 09:50;84.08;82.35;88.80;86.20;2.73;0.03;stop;-1.00;1.03;1.02;2026.12.23 06:58
-SIG;2026-12-22;SILVER#;SELL;cassure;M5;2026.12.22 09:50;40.842;42.050;38.300;39.700;2.10;0.050;ouvert;;0.08;0.83;
+SIG;2026-12-22;SILVER#;SELL;cassure;M5;2026.12.22 09:50;40.842;42.050;38.300;39.700;2.10;0.050;ouvert;;0.09;0.83;
 SIG;2026-12-22;BRENTCash#;BUY;cassure;M5;2026.12.22 10:00;93.68;91.80;98.20;95.70;2.40;0.04;stop;-1.00;0.73;1.03;2026.12.23 06:15
 SIG;2026-12-22;BRENTCash#;BUY;cassure;M1;2026.12.22 10:01;93.93;91.91;98.20;95.70;2.12;0.03;stop;-1.00;0.55;1.00;2026.12.23 06:14
 SIG;2026-12-22;US100Cash#;BUY;rebond;M1;2026.12.22 10:32;27486.47;27040.00;28450.00;28000.00;2.16;1.95;ouvert;;0.34;0.45;
