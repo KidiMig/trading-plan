@@ -1,10 +1,10 @@
-#generated_utc;2026.12.23 12:15
+#generated_utc;2026.12.23 12:30
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-23;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GOLD#;SELL;rebond;3613.00;3623.00;3660.00;3506.00;3572.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GOLD#;SELL;cassure;3555.00;3567.00;3618.00;3430.00;3506.00;CASSURE : en attente du niveau;CASSURE : en attente du niveau;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;GOLD#;SELL;cassure;3555.00;3567.00;3618.00;3430.00;3506.00;CASSURE : attente d'une clôture M1 sous 3567.00;CASSURE : attente d'une clôture M5 sous 3567.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;SILVER#;SELL;rebond;41.700;41.850;42.800;38.300;40.750;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;SILVER#;SELL;cassure;40.470;40.680;41.780;38.300;39.600;CASSURE : en attente du niveau;CASSURE : en attente du niveau;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;SILVER#;SELL;cassure;40.470;40.680;41.780;38.300;39.600;CASSURE : attente d'une clôture M1 sous 40.680;CASSURE : attente d'une clôture M5 sous 40.680;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;EURUSD#;SELL;rebond;1.06950;1.07050;1.07300;1.06250;1.06650;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;rebond;1.27800;1.27900;1.28220;1.27000;1.27450;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;BUY;rebond;7277.00;7290.00;7220.00;7425.00;7360.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
