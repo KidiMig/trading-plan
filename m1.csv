@@ -1,10 +1,10 @@
-#generated_utc;2026.12.24 17:45
+#generated_utc;2026.12.24 18:00
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-24;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
-ZONE;EURUSD#;SELL;rebond;1.07000;1.07100;1.07350;1.06300;1.06650;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;dans la zone, attente d'une clôture M5 sous 1.07023;mèche 0 / sens M5 82 / spread 74 / ratio 0 / horaires 0
+ZONE;EURUSD#;SELL;rebond;1.07000;1.07100;1.07350;1.06300;1.06650;signal M1 écarté : spread 0.00012 pour une bougie de 0.00027, zone gardée;dans la zone, attente d'une clôture M5 sous 1.07023;mèche 0 / sens M5 85 / spread 85 / ratio 0 / horaires 0
 ZONE;US100Cash#;BUY;rebond;27700.00;27785.00;27390.00;28540.00;28040.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;BUY;rebond;7355.00;7366.00;7295.00;7495.00;7425.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GBPUSD#;SELL;rebond;1.28000;1.28120;1.28400;1.27200;1.27450;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;SIGNAL M5 à 12:45, prix 1.28024, SL 1.28400, ratio 2.19;mèche 0 / sens M5 61 / spread 78 / ratio 0 / horaires 0
+ZONE;GBPUSD#;SELL;rebond;1.28000;1.28120;1.28400;1.27200;1.27450;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;SIGNAL M5 à 12:45, prix 1.28024, SL 1.28400, ratio 2.19;mèche 0 / sens M5 70 / spread 83 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;161.600;161.700;161.300;162.450;162.220;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GOLD#;SELL;rebond;3680.00;3690.00;3730.00;3575.00;3610.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;SILVER#;SELL;rebond;43.400;43.600;44.500;40.800;41.700;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
