@@ -1,4 +1,4 @@
-#generated_utc;2026.12.24 06:48
+#generated_utc;2026.12.24 07:03
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-23;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GOLD#;SELL;rebond;3613.00;3623.00;3660.00;3506.00;3572.00;dans la zone, attente d'une clôture M1 sous 3630.14;dans la zone, attente d'une clôture M5 sous 3619.64;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 198
