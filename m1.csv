@@ -1,7 +1,7 @@
-#generated_utc;2026.12.24 14:16
+#generated_utc;2026.12.24 14:31
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-24;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
-ZONE;EURUSD#;SELL;rebond;1.07000;1.07100;1.07350;1.06300;1.06650;dans la zone, attente d'une clôture M1 sous 1.07019;dans la zone, attente d'une clôture M5 sous 1.06947;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;EURUSD#;SELL;rebond;1.07000;1.07100;1.07350;1.06300;1.06650;dans la zone, attente d'une clôture M1 sous 1.07051;dans la zone, attente d'une clôture M5 sous 1.06979;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US100Cash#;BUY;rebond;27700.00;27785.00;27390.00;28540.00;28040.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;BUY;rebond;7355.00;7366.00;7295.00;7495.00;7425.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;GBPUSD#;SELL;rebond;1.28000;1.28120;1.28400;1.27200;1.27450;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -77,8 +77,8 @@ SIG;2026-12-17;EURUSD#;SELL;rebond;M5;2026.12.17 10:40;1.07050;1.07546;1.06250;1
 SIG;2026-12-17;US100Cash#;SELL;rebond;M1;2026.12.17 12:24;27046.15;27350.00;26150.00;26450.00;2.95;1.95;stop;-1.00;0.13;1.02;2026.12.17 16:59
 SIG;2026-12-17;US500Cash#;SELL;rebond;M1;2026.12.17 12:34;7123.26;7205.00;6950.00;7010.00;2.12;0.65;stop;-1.00;0.03;1.04;2026.12.17 18:01
 SIG;2026-12-17;GOLD#;SELL;rebond;M5;2026.12.17 13:55;3679.59;3749.00;3575.00;3615.00;1.51;0.26;clôturé au cours;0.34;0.74;0.57;2026.12.18 16:00
-SIG;2026-12-21;US500Cash#;BUY;cassure;M5;2026.12.21 10:05;7347.90;7270.00;7585.00;7490.00;3.04;0.65;ouvert;;0.70;0.91;
-SIG;2026-12-21;US500Cash#;BUY;cassure;M1;2026.12.21 11:20;7349.39;7270.00;7585.00;7490.00;2.97;0.65;ouvert;;0.67;0.91;
+SIG;2026-12-21;US500Cash#;BUY;cassure;M5;2026.12.21 10:05;7347.90;7270.00;7585.00;7490.00;3.04;0.65;ouvert;;0.71;0.91;
+SIG;2026-12-21;US500Cash#;BUY;cassure;M1;2026.12.21 11:20;7349.39;7270.00;7585.00;7490.00;2.97;0.65;ouvert;;0.68;0.91;
 SIG;2026-12-21;US100Cash#;BUY;rebond;M1;2026.12.21 12:12;27751.68;27450.00;28800.00;28500.00;3.47;1.95;stop;-1.00;0.77;1.03;2026.12.22 10:03
 SIG;2026-12-22;GOLD#;SELL;cassure;M1;2026.12.22 09:46;3581.27;3630.00;3430.00;3506.00;3.10;0.27;stop;-1.00;0.27;1.03;2026.12.23 23:48
 SIG;2026-12-22;GOLD#;SELL;cassure;M5;2026.12.22 09:50;3578.31;3630.00;3430.00;3506.00;2.87;0.27;stop;-1.00;0.20;1.03;2026.12.23 23:48
