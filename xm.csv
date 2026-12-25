@@ -1,19 +1,23 @@
 #ver;1
-#generated_utc;2026-12-25 12:01
+#generated_utc;2026-12-25 12:16
 #server_utc_offset_h;2
 #times;BAR D1 = date serveur XM, BAR H1/M15/M5, POS et DEAL = heure UTC
 ACCOUNT;27743317;XM.COM-MT5;EUR;930.99;930.99;930.99;DEMO
-EA;plan=2026-12-24;entrees=autorisees;erreur=;risque=20.00;maxpos=4;mode=confirmation M5;suivi=H1;ordres_claude=oui;dernier_ordre=NON anticipé n°17981232062 pour GBPUSD# (perte du jour sur le meme pari dollar - vente argent sortie a 00h04 a -175.25 EUR);reveil=dernier réveil le 2026.12.24 11:41;coup=déjà joué ce mois;prioritaires=0;feu_vert=oui;cassure=oui;verrou=1.00R/0.70R (sinon 280/200);version=1.60;reglages=risque 20.0% / positions 4 / pertes max par jour 2 / ratio min 1.50 / gain min 50 / filtre du jour non / stop min 0.70 ATR / preuve max 0.25 ATR / pause annonces 0 min / entrées 3h-16h / vendredi 16h / verrou 1.00R/0.70R (sinon 280/200) / suivi 0.50R 2 H1 / cassures oui / feu vert oui / feu vert anticipé 30 min / indices US après 09:30 New York / coup 30% (cassure COUP incluse) / tolérance de zone 0.12 ATR / places prioritaires selon le gain possible oui / pause non / compte réel autorisé non
+EA;plan=2026-12-25;entrees=autorisees;erreur=;risque=20.00;maxpos=4;mode=confirmation M5;suivi=H1;ordres_claude=oui;dernier_ordre=NON anticipé n°17981232062 pour GBPUSD# (perte du jour sur le meme pari dollar - vente argent sortie a 00h04 a -175.25 EUR);reveil=dernier réveil le 2026.12.24 11:41;coup=déjà joué ce mois;prioritaires=0;feu_vert=oui;cassure=oui;verrou=1.00R/0.70R (sinon 280/200);version=1.60;reglages=risque 20.0% / positions 4 / pertes max par jour 2 / ratio min 1.50 / gain min 50 / filtre du jour non / stop min 0.70 ATR / preuve max 0.25 ATR / pause annonces 0 min / entrées 3h-16h / vendredi 16h / verrou 1.00R/0.70R (sinon 280/200) / suivi 0.50R 2 H1 / cassures oui / feu vert oui / feu vert anticipé 30 min / indices US après 09:30 New York / coup 30% (cassure COUP incluse) / tolérance de zone 0.12 ATR / places prioritaires selon le gain possible oui / pause non / compte réel autorisé non
 #ZONE;symbole;sens;zone_bas;zone_haut;sl_jour;tp;tp1;touchee;etat
-ZONE;EURUSD#;SELL;1.07000;1.07100;1.07350;1.06300;1.06650;1;refusée par Claude au feu vert anticipé (perte du jour sur le meme pari dollar - vente argent sortie a 00h04 a -175.25 EUR)
-ZONE;US100Cash#;BUY;27700.00;27785.00;27390.00;28540.00;28040.00;0;en attente de la zone
-ZONE;US500Cash#;BUY;7355.00;7366.00;7295.00;7495.00;7425.00;0;en attente de la zone
-ZONE;GBPUSD#;SELL;1.28000;1.28120;1.28400;1.27200;1.27450;1;refusée par Claude au feu vert anticipé (perte du jour sur le meme pari dollar - vente argent sortie a 00h04 a -175.25 EUR)
-ZONE;USDJPY#;BUY;161.600;161.700;161.300;162.450;162.220;0;en attente de la zone
+ZONE;US500Cash#;BUY;7377.00;7390.00;7310.00;7550.00;7490.00;0;en attente de la zone
+ZONE;US500Cash#;BUY;7440.00;7460.00;7370.00;7645.00;7590.00;0;CASSURE : en attente de la cassure du niveau 7440.00
+ZONE;BRENTCash#;SELL;92.05;92.30;93.90;87.70;89.70;0;en attente de la zone
+ZONE;BRENTCash#;SELL;89.10;89.60;91.65;84.10;87.70;0;CASSURE : en attente de la cassure du niveau 89.60
+ZONE;OILCash#;SELL;82.50;82.70;84.25;79.10;81.00;0;en attente de la zone
+ZONE;OILCash#;SELL;80.23;80.68;82.20;76.20;79.10;0;CASSURE : en attente de la cassure du niveau 80.68
+ZONE;US100Cash#;BUY;27785.00;27850.00;27390.00;28780.00;28540.00;0;en attente de la zone
+ZONE;USDJPY#;BUY;161.600;161.700;161.300;162.500;162.200;0;en attente de la zone
+ZONE;NGASCash#;SELL;3.410;3.425;3.515;3.205;3.315;0;en attente de la zone
+ZONE;GBPUSD#;SELL;1.28250;1.28400;1.28700;1.27350;1.27750;0;en attente de la zone
+ZONE;EURUSD#;SELL;1.07120;1.07220;1.07500;1.06350;1.06680;0;en attente de la zone
 ZONE;GOLD#;SELL;3680.00;3690.00;3730.00;3575.00;3610.00;0;en attente de la zone
 ZONE;SILVER#;SELL;43.400;43.600;44.500;40.800;41.700;0;en attente de la zone
-ZONE;BRENTCash#;SELL;92.05;92.30;93.90;88.50;90.30;0;en attente de la zone
-ZONE;OILCash#;SELL;82.50;82.70;84.25;79.10;81.00;0;en attente de la zone
 #POS;ticket;symbole;type;volume;ouverture_utc;prix_ouverture;sl;tp;prix_actuel;profit;swap;magic;commentaire
 #DEAL;ticket;heure_utc;symbole;type;entree;volume;prix;profit;swap;commission;magic;position;commentaire
 DEAL;512188029;2026-12-18 19:00;GOLD#;BUY;OUT;0.051;3657.22;106.87;0.00;0.00;20261012;519489549;
