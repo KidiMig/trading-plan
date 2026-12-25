@@ -1,19 +1,23 @@
 #ver;1
-#generated_utc;2026-12-25 12:05
+#generated_utc;2026-12-25 12:20
 #server_utc_offset_h;2
 #times;BAR D1 = date serveur XM, BAR H1/M15/M5, POS et DEAL = heure UTC
 ACCOUNT;15188995;XM.COM-MT5;EUR;135.80;135.80;135.80;REAL
-EA;plan=2026-12-24;entrees=autorisees;erreur=;risque=20.00;maxpos=1;mode=rebonds M1 / cassures M5;suivi=H1;ordres_claude=oui;dernier_ordre=NON n°17979651085 ignoré : feu vert anticipé déjà traité ou expiré;reveil=dernier réveil le 2026.12.23 11:31;coup=disponible ce mois;prioritaires=3;feu_vert=oui;cassure=oui;verrou=0.50R/0.25R (sinon 50/35) - OILCash# : gain de 13 atteint (seuil 12), SL à 84.48, gain garanti +6;version=1.60-M1;reglages=rebonds M1 (preuve 5 bougies, mèche 0.50, sens M5 oui, spread max 20%) / risque 20.0% / positions 1 / pertes max par jour 2 / ratio min 1.50 / gain min 40 / filtre du jour non / stop min 0.70 ATR / preuve max 0.25 ATR / pause annonces 0 min / entrées 3h-18h / vendredi 16h / verrou 0.50R/0.25R (sinon 50/35) / suivi 0.50R 2 H1 / cassures oui / feu vert oui / feu vert anticipé 30 min / indices US après 09:30 New York / coup 30% (cassure COUP incluse) / tolérance de zone 0.12 ATR / places prioritaires selon le gain possible oui / pause non / compte réel autorisé oui
+EA;plan=2026-12-25;entrees=autorisees;erreur=;risque=20.00;maxpos=1;mode=rebonds M1 / cassures M5;suivi=H1;ordres_claude=oui;dernier_ordre=NON n°17979651085 ignoré : feu vert anticipé déjà traité ou expiré;reveil=dernier réveil le 2026.12.23 11:31;coup=disponible ce mois;prioritaires=3;feu_vert=oui;cassure=oui;verrou=0.50R/0.25R (sinon 50/35) - OILCash# : gain de 13 atteint (seuil 12), SL à 84.48, gain garanti +6;version=1.60-M1;reglages=rebonds M1 (preuve 5 bougies, mèche 0.50, sens M5 oui, spread max 20%) / risque 20.0% / positions 1 / pertes max par jour 2 / ratio min 1.50 / gain min 40 / filtre du jour non / stop min 0.70 ATR / preuve max 0.25 ATR / pause annonces 0 min / entrées 3h-18h / vendredi 16h / verrou 0.50R/0.25R (sinon 50/35) / suivi 0.50R 2 H1 / cassures oui / feu vert oui / feu vert anticipé 30 min / indices US après 09:30 New York / coup 30% (cassure COUP incluse) / tolérance de zone 0.12 ATR / places prioritaires selon le gain possible oui / pause non / compte réel autorisé oui
 #ZONE;symbole;sens;zone_bas;zone_haut;sl_jour;tp;tp1;touchee;etat
-ZONE;EURUSD#;SELL;1.07000;1.07100;1.07350;1.06300;1.06650;1;réserve (gain max 24 EUR < 40) : signal M1 écarté : spread 0.00010 pour une bougie de 0.00027, zone gardée
-ZONE;US100Cash#;BUY;27700.00;27785.00;27390.00;28540.00;28040.00;0;en attente de la zone
-ZONE;US500Cash#;BUY;7355.00;7366.00;7295.00;7495.00;7425.00;0;réserve (gain max 39 EUR < 40) : en attente de la zone
-ZONE;GBPUSD#;SELL;1.28000;1.28120;1.28400;1.27200;1.27450;1;réserve (gain max 22 EUR < 40) : signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée
-ZONE;USDJPY#;BUY;161.600;161.700;161.300;162.450;162.220;0;réserve (gain max 17 EUR < 40) : en attente de la zone
+ZONE;US500Cash#;BUY;7377.00;7390.00;7310.00;7550.00;7490.00;0;en attente de la zone
+ZONE;US500Cash#;BUY;7440.00;7460.00;7370.00;7645.00;7590.00;0;CASSURE : en attente de la cassure du niveau 7440.00
+ZONE;BRENTCash#;SELL;92.05;92.30;93.90;87.70;89.70;0;en attente de la zone
+ZONE;BRENTCash#;SELL;89.10;89.60;91.65;84.10;87.70;0;CASSURE : en attente de la cassure du niveau 89.60
+ZONE;OILCash#;SELL;82.50;82.70;84.25;79.10;81.00;0;en attente de la zone
+ZONE;OILCash#;SELL;80.23;80.68;82.20;76.20;79.10;0;CASSURE : en attente de la cassure du niveau 80.68
+ZONE;US100Cash#;BUY;27785.00;27850.00;27390.00;28780.00;28540.00;0;réserve (gain max 0 EUR < 40) : en attente de la zone
+ZONE;USDJPY#;BUY;161.600;161.700;161.300;162.500;162.200;0;réserve (gain max 18 EUR < 40) : en attente de la zone
+ZONE;NGASCash#;SELL;3.410;3.425;3.515;3.205;3.315;0;réserve : en attente de la zone
+ZONE;GBPUSD#;SELL;1.28250;1.28400;1.28700;1.27350;1.27750;0;réserve (gain max 25 EUR < 40) : en attente de la zone
+ZONE;EURUSD#;SELL;1.07120;1.07220;1.07500;1.06350;1.06680;0;réserve (gain max 26 EUR < 40) : en attente de la zone
 ZONE;GOLD#;SELL;3680.00;3690.00;3730.00;3575.00;3610.00;0;réserve (gain max 0 EUR < 40) : en attente de la zone
 ZONE;SILVER#;SELL;43.400;43.600;44.500;40.800;41.700;0;réserve (gain max 0 EUR < 40) : en attente de la zone
-ZONE;BRENTCash#;SELL;92.05;92.30;93.90;88.50;90.30;0;en attente de la zone
-ZONE;OILCash#;SELL;82.50;82.70;84.25;79.10;81.00;0;en attente de la zone
 #POS;ticket;symbole;type;volume;ouverture_utc;prix_ouverture;sl;tp;prix_actuel;profit;swap;magic;commentaire
 #DEAL;ticket;heure_utc;symbole;type;entree;volume;prix;profit;swap;commission;magic;position;commentaire
 DEAL;483464804;2026-12-17 18:09;US500Cash#;BUY;OUT;0.30;7178.91;-15.28;0.00;0.00;20261110;465501899;
