@@ -1,9 +1,9 @@
 #ver;1
-#generated_utc;2026-12-26 02:47
+#generated_utc;2026-12-26 08:47
 #server_utc_offset_h;2
 #times;BAR D1 = date serveur XM, BAR H1/M15/M5, POS et DEAL = heure UTC
 ACCOUNT;27743317;XM.COM-MT5;EUR;930.99;930.99;930.99;DEMO
-EA;plan=2026-12-25;entrees=vendredi soir;erreur=;risque=20.00;maxpos=4;mode=confirmation M5;suivi=H1;ordres_claude=oui;dernier_ordre=NON anticipé n°17981232062 pour GBPUSD# (perte du jour sur le meme pari dollar - vente argent sortie a 00h04 a -175.25 EUR);reveil=dernier réveil le 2026.12.24 11:41;coup=déjà joué ce mois;prioritaires=0;feu_vert=oui;cassure=oui;verrou=1.00R/0.70R (sinon 280/200);version=1.60;reglages=risque 20.0% / positions 4 / pertes max par jour 2 / ratio min 1.50 / gain min 50 / filtre du jour non / stop min 0.70 ATR / preuve max 0.25 ATR / pause annonces 0 min / entrées 3h-16h / vendredi 16h / verrou 1.00R/0.70R (sinon 280/200) / suivi 0.50R 2 H1 / cassures oui / feu vert oui / feu vert anticipé 30 min / indices US après 09:30 New York / coup 30% (cassure COUP incluse) / tolérance de zone 0.12 ATR / places prioritaires selon le gain possible oui / pause non / compte réel autorisé non
+EA;plan=2026-12-25;entrees=week-end;erreur=;risque=20.00;maxpos=4;mode=confirmation M5;suivi=H1;ordres_claude=oui;dernier_ordre=NON anticipé n°17981232062 pour GBPUSD# (perte du jour sur le meme pari dollar - vente argent sortie a 00h04 a -175.25 EUR);reveil=dernier réveil le 2026.12.24 11:41;coup=déjà joué ce mois;prioritaires=0;feu_vert=oui;cassure=oui;verrou=1.00R/0.70R (sinon 280/200);version=1.60;reglages=risque 20.0% / positions 4 / pertes max par jour 2 / ratio min 1.50 / gain min 50 / filtre du jour non / stop min 0.70 ATR / preuve max 0.25 ATR / pause annonces 0 min / entrées 3h-16h / vendredi 16h / verrou 1.00R/0.70R (sinon 280/200) / suivi 0.50R 2 H1 / cassures oui / feu vert oui / feu vert anticipé 30 min / indices US après 09:30 New York / coup 30% (cassure COUP incluse) / tolérance de zone 0.12 ATR / places prioritaires selon le gain possible oui / pause non / compte réel autorisé non
 #ZONE;symbole;sens;zone_bas;zone_haut;sl_jour;tp;tp1;touchee;etat
 ZONE;US500Cash#;BUY;7377.00;7390.00;7310.00;7550.00;7490.00;0;en attente de la zone
 ZONE;US500Cash#;BUY;7440.00;7460.00;7370.00;7645.00;7590.00;0;CASSURE : en attente de la cassure du niveau 7440.00
