@@ -11,6 +11,16 @@
 //|    mois, ordres de Claude, xm.csv. Fichier séparé de             |
 //|    PlanExecutor.mq5 (M5), qui reste sur le compte démo.           |
 //|  PlanExecutorM1 1.60-M1 : première version.                       |
+//|  PlanExecutorM1 1.61-M1 (28 déc. 2026) :                          |
+//|    (1) RebondDirect : une zone de rebond entre dès que le prix    |
+//|    touche son bord, avec le stop du plan, sans attendre la preuve |
+//|    M1 ; le feu vert est demandé quand le prix approche. Le coup   |
+//|    du mois garde sa preuve M1, les cassures leur preuve M5 ;      |
+//|    (2) sortie propre aux rebonds : verrou RebLockTriggerR /       |
+//|    RebLockKeepR et suivi à partir de RebTrailStartR. Les cassures |
+//|    gardent LockTriggerR / LockKeepR / TrailStartR.                |
+//|    Rejeu du 12 oct. au 24 déc. : 163 rebonds, +46R (+0,28R par    |
+//|    trade), contre +5R avec le verrou 0,5R/0,25R.                  |
 //|  Exécute le « Plan de trading du jour » publié chaque matin      |
 //|  sur GitHub : zones journalières + confirmation SMC en M15.       |
 //|                                                                  |
@@ -83,7 +93,7 @@
 //|  positions et les trades dans xm.csv (branche « live » du dépôt). |
 //+------------------------------------------------------------------+
 #property copyright "Plan de trading du jour"
-#property version   "1.60"
+#property version   "1.61"
 
 #include <Trade\Trade.mqh>
 
@@ -106,6 +116,7 @@ input string DataSymbols        = "GOLD#,SILVER#,BRENTCash#,OILCash#,NGASCash#,U
 input group "Plan et gestion du risque"
 input ENUM_ENTRY_MODE EntryMode = ENTRY_M5; // Mode d'entrée dans la zone (cassures ; les rebonds suivent RebondM1)
 input bool   RebondM1           = true;  // PlanExecutorM1 : les zones de rebond se confirment en M1 (les cassures restent en EntryMode)
+input bool   RebondDirect       = true;  // v1.61 : rebonds : entrée dès que le prix touche le bord de la zone, stop du plan (false = preuve M1 comme avant)
 input int    M1StructBars       = 5;     // Niveau de preuve M1 : plus bas (vente) ou plus haut (achat) des N bougies M1 avant le sommet
 input double M1WickMinRatio     = 0.5;   // Mèche de rejet M1 dans la zone : au moins cette part de la bougie (0 = sans)
 input bool   M1RequireM5Dir     = true;  // Signal M1 : la bougie M5 en cours doit aller dans le sens du trade
@@ -123,8 +134,10 @@ input bool   BreakoutZones      = true;  // v1.51 : jouer les lignes CASSURE du 
 input double MinStopATR         = 0.3;   // Stop minimum en fraction du mouvement moyen d'une journée (ATR D1)
 input double ConfirmMaxATR      = 0.25;  // v1.54 : preuve M5 au plus à cette fraction de l'ATR D1 du sommet (0 = sans limite)
 input double MinGainMoney       = 50;    // Gain minimum visé au TP (devise du compte), 0 = pas de minimum
-input double LockTriggerR       = 1.0;   // v1.55 : verrouiller quand le gain atteint X fois le risque du trade (0 = montant fixe ci-dessous)
-input double LockKeepR          = 0.7;   // v1.55 : gain garanti, en fois le risque du trade
+input double LockTriggerR       = 0.5;   // CASSURES : verrouiller quand le gain atteint X fois le risque du trade (0 = montant fixe ci-dessous)
+input double LockKeepR          = 0.25;  // CASSURES : gain garanti, en fois le risque du trade
+input double RebLockTriggerR    = 1.5;   // v1.61 REBONDS : verrouiller quand le gain atteint X fois le risque (0 = même verrou que les cassures)
+input double RebLockKeepR       = 0.75;  // v1.61 REBONDS : gain garanti, en fois le risque du trade
 input double LockTriggerMoney   = 70;    // Verrou en montant fixe, à partir de (devise du compte) : seulement si le verrou en fois le risque est à 0
 input double LockKeepMoney      = 50;    // Verrou en montant fixe : gain garanti (devise du compte)
 input bool   Paused             = false; // Pause : aucune nouvelle entrée
@@ -139,7 +152,8 @@ input long   Magic              = 20261012; // Numéro magique de l'EA
 
 input group "Suivi des positions ouvertes"
 input bool   TrailEnabled       = true;  // Sortie quand l'élan s'essouffle (SL qui suit les creux/sommets H1)
-input double TrailStartR        = 0.5;   // Activer quand le gain atteint X fois le risque
+input double TrailStartR        = 0.5;   // CASSURES : activer le suivi quand le gain atteint X fois le risque
+input double RebTrailStartR     = 1.5;   // v1.61 REBONDS : activer le suivi quand le gain atteint X fois le risque
 input int    TrailBarsH1        = 2;     // SL derrière le plus bas/haut des N dernières bougies H1
 input bool   ActionsEnabled     = true;  // Exécuter les ordres de Claude (actions.csv)
 input string ActionsURL         = "https://raw.githubusercontent.com/kidimig/trading-plan/main/actions.csv"; // Adresse des ordres de Claude
@@ -240,6 +254,8 @@ ENUM_TIMEFRAMES EntryTF() { return (EntryMode == ENTRY_M15) ? PERIOD_M15 : PERIO
 
 string EntryModeName()
   {
+   if(RebondDirect && EntryMode != ENTRY_DIRECT)
+      return "rebonds au bord de la zone / cassures " + TfName();
    if(RebondM1 && EntryMode != ENTRY_DIRECT)
       return "rebonds M1 / cassures " + TfName();
    if(EntryMode == ENTRY_M15)
@@ -252,9 +268,16 @@ string EntryModeName()
 string TfName() { return (EntryMode == ENTRY_M15) ? "M15" : "M5"; }
 
 // PlanExecutorM1 : une zone de rebond se confirme en M1, une cassure garde l'unité de temps d'EntryMode
-bool IsM1Zone(const Zone &z) { return RebondM1 && !z.cassure && EntryMode != ENTRY_DIRECT; }
+// v1.61 : un rebond entre directement au bord de la zone (RebondDirect), sauf le coup du mois qui garde sa preuve
+bool IsDirectZone(const Zone &z)
+  {
+   if(z.cassure)
+      return false;
+   return EntryMode == ENTRY_DIRECT || (RebondDirect && !IsCoupZone(z));
+  }
+bool IsM1Zone(const Zone &z) { return RebondM1 && !z.cassure && !IsDirectZone(z); }
 ENUM_TIMEFRAMES ZoneTF(const Zone &z) { return IsM1Zone(z) ? PERIOD_M1 : EntryTF(); }
-string ZoneTfName(const Zone &z) { return IsM1Zone(z) ? "M1" : TfName(); }
+string ZoneTfName(const Zone &z) { return IsDirectZone(z) ? "au bord de la zone" : (IsM1Zone(z) ? "M1" : TfName()); }
 
 // Mèche de rejet M1 : mèche haute (vente) ou basse (achat) d'au moins M1WickMinRatio de la bougie
 bool IsRejectionM1(const MqlRates &b, int dir)
@@ -280,7 +303,7 @@ int OnInit()
   {
    trade.SetExpertMagicNumber(Magic);
    trade.SetDeviationInPoints(30);
-   EventSetTimer(RebondM1 ? 10 : 60);   // PlanExecutorM1 : bougies M1 lues toutes les 10 s
+   EventSetTimer((RebondM1 || RebondDirect) ? 10 : 60);   // PlanExecutorM1 : prix et bougies M1 lus toutes les 10 s
    PollPlan();
    if(RoutineTest)
       QueueFire("Test de connexion envoyé par l'EA au démarrage. Vérifie juste que tu lis bien xm.csv, puis réponds « Réveil OK » en une ligne avec le solde du compte.");
@@ -755,7 +778,7 @@ void RequestArm(Zone &z, double px, const string where)
                           "Si le contexte est bon, réponds dans %s par <id>;GO;%I64d;0;raison : l'EA entrera à la seconde du signal %s "
                           "pendant %d min, sans redemander (ratio, lot et gain minimum vérifiés au signal). "
                           "<id>;NON;%I64d;0;raison refuse la zone pour la journée. Sans réponse en %d min, l'EA redemandera au moment du signal.\n",
-                          z.armId, z.sym, z.dir == -1 ? "VENTE" : "ACHAT", z.cassure ? "SUR CASSURE" : "SUR REBOND", where,
+                          z.armId, z.sym, z.dir == -1 ? "VENTE" : "ACHAT", z.cassure ? "SUR CASSURE" : (IsDirectZone(z) ? "SUR REBOND (entrée directe au bord de la zone, sans preuve M1 ni M5 : c'est voulu)" : "SUR REBOND"), where,
                           DoubleToString(px, dg), DoubleToString(z.zlo, dg), DoubleToString(z.zhi, dg),
                           DoubleToString(z.slDay, dg), DoubleToString(z.tp, dg), ActionsFileName(), z.armId, ZoneTfName(z),
                           ArmValidMin, z.armId, ConfirmTimeoutMin));
@@ -900,7 +923,7 @@ double MaxGainMoney(const Zone &z)
    double riskPct   = coupZ ? CoupRiskPercent : RiskPercent;
    double riskMoney = AccountInfoDouble(ACCOUNT_BALANCE) * riskPct / 100.0;
    double minDist   = MinStopATR * AtrD1(sym);
-   double bestStop  = (minDist > 0) ? MathMin(slDist, minDist) : slDist;
+   double bestStop  = (minDist > 0 && !IsDirectZone(z)) ? MathMin(slDist, minDist) : slDist;   // v1.61 : entrée directe = stop du plan
    double lotsRisk  = riskMoney / (bestStop / tickSize * tickValue);
    double price     = (z.dir == 1) ? SymbolInfoDouble(sym, SYMBOL_ASK) : SymbolInfoDouble(sym, SYMBOL_BID);
    double marginPerLot = 0;
@@ -1025,9 +1048,12 @@ void ProcessZone(Zone &z)
       return;
      }
 
-   // Entrée directe : on regarde le prix à chaque passage (toutes les minutes), sans attendre de cassure
-   if(EntryMode == ENTRY_DIRECT)
+   // Entrée directe : on regarde le prix à chaque passage, sans attendre de cassure
+   // v1.61 : RebondDirect = bord exact de la zone ; la tolérance ZoneNearATR sert à demander le feu vert avant le contact
+   if(IsDirectZone(z))
      {
+      double nearD = NearZone(z.sym);
+      double tol   = (EntryMode == ENTRY_DIRECT) ? nearD : 0;
       double bid = SymbolInfoDouble(z.sym, SYMBOL_BID);
       double ask = SymbolInfoDouble(z.sym, SYMBOL_ASK);
       if(bid <= 0 || ask <= 0)
@@ -1036,7 +1062,12 @@ void ProcessZone(Zone &z)
         {
          if(ask >= z.slDay) { z.done = true; z.status = "invalidée (stop journalier touché)"; return; }
          if(bid <= z.tp && !z.touched) { z.done = true; z.status = "objectif atteint sans entrée"; return; }
-         if(bid >= z.zlo - NearZone(z.sym) && bid <= z.zhi)
+         if(!z.touched && bid >= z.zlo - nearD && bid < z.zlo - tol)
+           {
+            z.status = "le prix approche de la zone (" + DoubleToString(z.zlo - bid, SymDigits(z.sym)) + " sous le bord)";
+            RequestArm(z, bid, "le prix approche de la zone (" + DoubleToString(z.zlo - bid, SymDigits(z.sym)) + " sous le bord)");
+           }
+         if(bid >= z.zlo - tol && bid <= z.zhi)
            {
             z.touched = true;
             z.extreme = bid;
@@ -1050,7 +1081,12 @@ void ProcessZone(Zone &z)
         {
          if(bid <= z.slDay) { z.done = true; z.status = "invalidée (stop journalier touché)"; return; }
          if(bid >= z.tp && !z.touched) { z.done = true; z.status = "objectif atteint sans entrée"; return; }
-         if(ask >= z.zlo && ask <= z.zhi + NearZone(z.sym))
+         if(!z.touched && ask <= z.zhi + nearD && ask > z.zhi + tol)
+           {
+            z.status = "le prix approche de la zone (" + DoubleToString(ask - z.zhi, SymDigits(z.sym)) + " au-dessus du bord)";
+            RequestArm(z, ask, "le prix approche de la zone (" + DoubleToString(ask - z.zhi, SymDigits(z.sym)) + " au-dessus du bord)");
+           }
+         if(ask >= z.zlo && ask <= z.zhi + tol)
            {
             z.touched = true;
             z.extreme = ask;
@@ -1366,7 +1402,7 @@ int LossesToday()
 //+------------------------------------------------------------------+
 string lotNote = "";   // explique une réduction du volume (marge insuffisante)
 string lotDiag = "";   // v1.55 : chiffres du dernier refus « lot minimum »
-const string EA_VERSION = "1.60-M1";
+const string EA_VERSION = "1.61-M1";
 
 // Coup du mois : clé du mois en cours (heure de Cayenne), ex. 202611
 string CoupMonth()
@@ -1443,7 +1479,7 @@ void TryEnter(Zone &z, const MqlRates &r[])
    string why = BlockReason();
    if(why != "")
      {
-      z.status = "signal " + (EntryMode == ENTRY_DIRECT ? "d'entrée directe" : ZoneTfName(z)) + " ignoré : " + why;
+      z.status = "signal " + ZoneTfName(z) + " ignoré : " + why;
       return;
      }
    if(z.reserve)
@@ -1528,7 +1564,7 @@ void TryEnter(Zone &z, const MqlRates &r[])
       sl    = z.extreme + buf;
       if(sl - price < minDist)
          sl = price + minDist;         // pas de stop plus serré que le minimum
-      if(sl >= z.slDay || EntryMode == ENTRY_DIRECT)
+      if(sl >= z.slDay || EntryMode == ENTRY_DIRECT || IsDirectZone(z))
          sl = z.slDay;                 // jamais plus loin que le stop du plan ; entrée directe : stop du plan
       if(sl - price < minStop || price - tp <= 0)
         {
@@ -1542,7 +1578,7 @@ void TryEnter(Zone &z, const MqlRates &r[])
       sl    = z.extreme - buf;
       if(price - sl < minDist)
          sl = price - minDist;         // pas de stop plus serré que le minimum
-      if(sl <= z.slDay || EntryMode == ENTRY_DIRECT)
+      if(sl <= z.slDay || EntryMode == ENTRY_DIRECT || IsDirectZone(z))
          sl = z.slDay;                 // jamais plus loin que le stop du plan ; entrée directe : stop du plan
       if(price - sl < minStop || tp - price <= 0)
         {
@@ -1627,7 +1663,7 @@ void TryEnter(Zone &z, const MqlRates &r[])
       z.reqState = 1;
       z.reqCount++;
       double riskMoney = (tickSize > 0) ? risk / tickSize * tickValue * lots : 0;
-      string kind = z.cassure ? "SUR CASSURE" : "SUR REBOND";
+      string kind = z.cassure ? "SUR CASSURE" : (IsDirectZone(z) ? "SUR REBOND (entrée directe au bord de la zone, sans preuve M1 ni M5 : c'est voulu)" : "SUR REBOND");
       if(isCoup)
          kind += " (COUP DU MOIS)";
       QueueFire(StringFormat("DEMANDE D'ENTRÉE n°%I64d : %s %s %s %s lot au prix %s, SL %s, TP %s, ratio %.2f, risque %.0f %s "
@@ -1658,6 +1694,9 @@ void TryEnter(Zone &z, const MqlRates &r[])
       z.armState = 0;
       // Mémorise le risque initial (distance entrée → SL) pour la sortie quand l'élan s'essouffle
       GlobalVariableSet("PE_R_" + IntegerToString((long)trade.ResultOrder()), MathAbs(trade.ResultPrice() - sl));
+      // v1.61 : retient qu'il s'agit d'une cassure (verrou et suivi plus serrés que ceux des rebonds)
+      if(z.cassure)
+         GlobalVariableSet("PE_C_" + IntegerToString((long)trade.ResultOrder()), 1);
       z.status = StringFormat("ENTRÉE %s %s lot à %s, SL %s, TP %s (ratio %.2f)",
                               z.dir == -1 ? "vente" : "achat", LotStr(z.sym, lots),
                               DoubleToString(trade.ResultPrice(), dg),
@@ -1703,13 +1742,21 @@ void TryEnter(Zone &z, const MqlRates &r[])
 //| initial est connu, sinon les montants fixes (LockTriggerMoney /   |
 //| LockKeepMoney). Laisse la position sélectionnée.                  |
 //+------------------------------------------------------------------+
+// v1.61 : la position vient-elle d'une zone de rebond ? (les cassures sont marquées PE_C_<ticket> à l'entrée)
+bool IsReboundPos(ulong tk) { return !GlobalVariableCheck("PE_C_" + IntegerToString((long)tk)); }
+
+// v1.61 : verrou en fois le risque, selon le type de trade
+double LockTrig(ulong tk) { return (RebLockTriggerR > 0 && IsReboundPos(tk)) ? RebLockTriggerR : LockTriggerR; }
+double LockKeep(ulong tk) { return (RebLockTriggerR > 0 && IsReboundPos(tk)) ? RebLockKeepR : LockKeepR; }
+
 bool LockLevels(ulong tk, double &trig, double &keep)
   {
    trig = 0;
    keep = 0;
+   double lockT = LockTrig(tk), lockK = LockKeep(tk);
    if(!PositionSelectByTicket(tk))
       return false;
-   if(LockTriggerR > 0 && LockKeepR > 0 && LockKeepR < LockTriggerR)
+   if(lockT > 0 && lockK > 0 && lockK < lockT)
      {
       string sym     = PositionGetString(POSITION_SYMBOL);
       bool   buy     = (PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY);
@@ -1725,8 +1772,8 @@ bool LockLevels(ulong tk, double &trig, double &keep)
       if(risk > 0 && tickSz > 0 && tickVal > 0 && vol > 0)
         {
          double riskMoney = risk / tickSz * tickVal * vol;
-         trig = LockTriggerR * riskMoney;
-         keep = LockKeepR * riskMoney;
+         trig = lockT * riskMoney;
+         keep = lockK * riskMoney;
          return true;
         }
      }
@@ -1742,6 +1789,9 @@ bool LockLevels(ulong tk, double &trig, double &keep)
 string LockSetting()
   {
    string money = (LockTriggerMoney > 0 && LockKeepMoney > 0) ? D(LockTriggerMoney, 0) + "/" + D(LockKeepMoney, 0) : "";
+   if(RebLockTriggerR > 0)
+      return "rebonds " + D(RebLockTriggerR, 2) + "R/" + D(RebLockKeepR, 2) + "R, cassures " + D(LockTriggerR, 2) + "R/" + D(LockKeepR, 2) + "R" +
+             (money != "" ? " (sinon " + money + ")" : "");
    if(LockTriggerR > 0 && LockKeepR > 0)
       return D(LockTriggerR, 2) + "R/" + D(LockKeepR, 2) + "R" + (money != "" ? " (sinon " + money + ")" : "");
    return money != "" ? money : "désactivé";
@@ -1859,8 +1909,18 @@ void TrailPosition(ulong tk)
    if(risk <= 0 && !locked)
       return;
    double gain = (type == POSITION_TYPE_BUY) ? bid - open : open - ask;
-   if(!locked && gain < TrailStartR * risk)
-      return;
+   // v1.61 : un rebond laisse courir : le suivi attend RebTrailStartR, même si l'objectif 1 a déjà mis le SL au
+   // prix d'entrée ; une fois le verrou du rebond posé (gain garanti), le suivi continue
+   if(IsReboundPos(tk) && RebTrailStartR > 0 && risk > 0)
+     {
+      double kept = (type == POSITION_TYPE_BUY) ? sl - open : open - sl;
+      bool   lockDone = (sl > 0 && RebLockKeepR > 0 && kept >= 0.9 * RebLockKeepR * risk);
+      if(!lockDone && gain < RebTrailStartR * risk)
+         return;
+     }
+   else
+      if(!locked && gain < TrailStartR * risk)
+         return;
 
    int n = MathMax(1, TrailBarsH1);
    double newSl;
@@ -2456,7 +2516,8 @@ string D(double v, int dg) { return DoubleToString(v, dg); }
 // v1.55 : réglages clés, écrits dans xm.csv pour vérifier qu'ils sont bien chargés
 string SettingsStr()
   {
-   return (RebondM1 ? "rebonds M1 (preuve " + IntegerToString(M1StructBars) + " bougies, mèche " + D(M1WickMinRatio, 2) +
+   return (RebondDirect ? "rebonds en entrée directe au bord de la zone (stop du plan) / " : "") +
+          ((RebondM1 && !RebondDirect) ? "rebonds M1 (preuve " + IntegerToString(M1StructBars) + " bougies, mèche " + D(M1WickMinRatio, 2) +
                       ", sens M5 " + (M1RequireM5Dir ? "oui" : "non") + ", spread max " + D(M1SpreadMaxPct, 0) + "%) / " : "") +
           "risque " + D(RiskPercent, 1) + "% / positions " + IntegerToString(MaxPositions) +
           " / pertes max par jour " + IntegerToString(MaxLossesPerDay) +
@@ -2467,7 +2528,7 @@ string SettingsStr()
           " / entrées " + IntegerToString(EntryStartHour) + "h-" + IntegerToString(EntryEndHour) + "h" +
           " / vendredi " + IntegerToString(FridayCloseHour) + "h" +
           " / verrou " + LockSetting() +
-          " / suivi " + (TrailEnabled ? D(TrailStartR, 2) + "R " + IntegerToString(TrailBarsH1) + " H1" : "non") +
+          " / suivi " + (TrailEnabled ? (RebTrailStartR > 0 ? "rebonds " + D(RebTrailStartR, 2) + "R, cassures " : "") + D(TrailStartR, 2) + "R " + IntegerToString(TrailBarsH1) + " H1" : "non") +
           " / cassures " + (BreakoutZones ? "oui" : "non") +
           " / feu vert " + (ConfirmEntries ? "oui" : "non") +
           " / feu vert anticipé " + (ArmEnabled ? IntegerToString(ArmValidMin) + " min" : "non") +
