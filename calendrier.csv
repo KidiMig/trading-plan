@@ -1,32 +1,36 @@
-#maj;2026-12-21
+#maj;2026-12-28
 #format;date;heure_cayenne;heure_utc;pays;evenement;impact(3=fort,2=moyen,1=faible,0=repere);marches;prevu;precedent;note
-2026-12-21;12:00;2026-12-21T15:00Z;EU;Confiance des consommateurs zone euro (déc., provisoire);1;EURUSD#;−17;−16,9;
-2026-12-22;04:00;2026-12-22T07:00Z;UK;PIB britannique du 3e trimestre (définitif);1;GBPUSD#;+0,7 % t/t · 1,9 % a/a;+0,5 % t/t (T2) · 1,4 % a/a;Chiffre définitif, peu d'effet sauf révision
-2026-12-22;12:00;2026-12-22T15:00Z;US;Confiance des consommateurs Conference Board (déc.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;101,6;103,3;Seule annonce américaine notable du jour, avec l'indice de la Fed de Richmond
-2026-12-22;18:30;2026-12-22T21:30Z;US;Stocks de pétrole API;1;OILCash#,BRENTCash#;;−1,4 M barils;Heure à confirmer, semaine de Noël
-2026-12-23;10:30;2026-12-23T13:30Z;US;Inflation PCE (nov.), PIB du 3e trimestre (3e estimation) et biens durables;3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;PCE 0,0 % m/m · 3,7 % a/a · sous-jacent +0,2 % m/m · 3,3 % a/a · PIB +4,3 %;PCE +0,3 % m/m · 3,8 % a/a · sous-jacent +0,3 % m/m · 3,3 % a/a · PIB +4,3 %;L'annonce de la semaine : inflation préférée de la Fed, le marché parie sur une hausse des taux le 27 janv. Peu de liquidité, mouvements brusques possibles
-2026-12-23;10:30;2026-12-23T13:30Z;US;Inscriptions au chômage;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;190 k;181 k;Avancées au mercredi car l'administration ferme le 24, jour à confirmer (certains calendriers gardent jeudi 10h30)
-2026-12-23;12:00;2026-12-23T15:00Z;US;Ventes de logements neufs (nov.);1;US500Cash#,US100Cash#;660 k;701 k;
-2026-12-23;12:30;2026-12-23T15:30Z;US;Stocks de pétrole EIA;2;OILCash#,BRENTCash#;;−2,1 M barils;Horaire normal, pas de décalage annoncé pour Noël
-2026-12-23;14:00;2026-12-23T17:00Z;US;Stocks de gaz EIA;2;NGASCash#;;−55 Gpi³;Avancé au mercredi 14h00 à cause de Noël, pas de publication jeudi
-2026-12-23;22:05;2026-12-24T01:05Z;JP;Discours du gouverneur de la BoJ, Ueda;2;USDJPY#;;;Première prise de parole après la hausse à 1,50 %, toute indication sur la prochaine hausse fait bouger le yen
-2026-12-24;15:00;2026-12-24T18:00Z;US;Veille de Noël : clôture anticipée des marchés;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#,NGASCash#;;;Bourse US et or, pétrole, gaz ferment vers 15h00-15h45. XM ferme tôt aussi (15h00 à confirmer) : une position gardée reste ouverte jusqu'au lundi 28
-2026-12-24;20:30;2026-12-24T23:30Z;JP;Inflation de Tokyo CPI (déc.);1;USDJPY#;sous-jacent 3,2 %;sous-jacent 2,9 %;Publiée marchés presque fermés, effet possible à la réouverture
-2026-12-25;00:00;2026-12-25T03:00Z;US;Noël : marchés fermés;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#,NGASCash#;;;Tout est fermé, réouverture dimanche soir 27 déc. ou lundi 28 déc.
-2026-12-25;16:00;2026-12-25T19:00Z;EA;Fermeture du vendredi : l'EA ferme tout;0;;;;Marchés fermés toute la journée : la fermeture ne peut se faire que jeudi 24 avant la clôture anticipée
 2026-12-28;00:00;2026-12-28T03:00Z;UK;Boxing Day (reporté) : Londres fermée;1;GBPUSD#,GOLD#,SILVER#,BRENTCash#;;;Marchés américains ouverts, liquidité faible le matin
+2026-12-28;10:30;2026-12-28T13:30Z;US;Balance commerciale des biens, avancée (nov.);1;US500Cash#,US100Cash#,EURUSD#,USDJPY#;−146 Md$;−149,5 Md$;Avec les stocks de gros, effet faible
+2026-12-28;12:30;2026-12-28T15:30Z;US;Indice manufacturier de la Fed de Dallas (déc.);1;US500Cash#,US100Cash#,OILCash#;;;
+2026-12-29;11:00;2026-12-29T14:00Z;US;Prix des logements Case-Shiller (oct.);1;US500Cash#,US100Cash#;+2,4 % a/a;+2,6 % a/a;Avec l'indice FHFA, effet faible
 2026-12-29;18:30;2026-12-29T21:30Z;US;Stocks de pétrole API;1;OILCash#,BRENTCash#;;;Heure à confirmer, semaine de fêtes
-2026-12-30;11:45;2026-12-30T14:45Z;US;PMI de Chicago (déc.);1;US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;;
-2026-12-30;12:30;2026-12-30T15:30Z;US;Stocks de pétrole EIA;2;OILCash#,BRENTCash#;;;
-2026-12-30;16:00;2026-12-30T19:00Z;US;Fed : compte rendu de la réunion des 8-9 décembre;3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;hausse à 4,00-4,25 %, vote 12-0;On y cherche les indices d'une nouvelle hausse le 27 janv., volume faible
-2026-12-30;22:30;2026-12-31T01:30Z;CN;PMI officiels chinois (déc.);1;OILCash#,BRENTCash#;;;Date et heure à confirmer
-2026-12-31;10:30;2026-12-31T13:30Z;US;Inscriptions au chômage;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;;
-2026-12-31;12:30;2026-12-31T15:30Z;US;Stocks de gaz EIA;2;NGASCash#;;;Horaire normal, pas de décalage annoncé
-2026-12-31;15:00;2026-12-31T18:00Z;EA;Réveillon : clôture anticipée chez XM;0;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#,NGASCash#;;;15h00 à confirmer dans les horaires XM. Une position gardée reste ouverte jusqu'au lundi 4 janv.
+2026-12-30;11:45;2026-12-30T14:45Z;US;PMI de Chicago (déc.);1;US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;56,0;57,4;
+2026-12-30;12:30;2026-12-30T15:30Z;US;Stocks de pétrole EIA;2;OILCash#,BRENTCash#;;;Horaire normal
+2026-12-30;16:00;2026-12-30T19:00Z;US;Fed : compte rendu de la réunion des 8-9 décembre;3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;hausse à 4,00-4,25 %, vote 12-0;L'annonce de la semaine : on y cherche les indices d'une nouvelle hausse le 27 janv. Volume faible, mouvements brusques possibles
+2026-12-30;22:30;2026-12-31T01:30Z;CN;PMI officiels chinois (déc.);1;OILCash#,BRENTCash#;manuf. 49,4;manuf. 49,4 · services 49,7;Sous 50 = contraction, peut peser sur le pétrole
+2026-12-31;10:30;2026-12-31T13:30Z;US;Inscriptions au chômage;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;187 k;181 k;Jour normal malgré le férié de vendredi
+2026-12-31;12:30;2026-12-31T15:30Z;US;Stocks de gaz EIA;2;NGASCash#;;;Horaire normal (10h30 New York), aucun décalage annoncé par l'EIA
+2026-12-31;15:00;2026-12-31T18:00Z;EA;Réveillon : clôture anticipée chez XM;0;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#,NGASCash#;;;15h00 à confirmer dans les horaires XM. Bourse US ouverte toute la journée, obligations US ferment à 16h00, Londres à 9h30. Une position gardée reste ouverte jusqu'au lundi 4 janv.
 2027-01-01;00:00;2027-01-01T03:00Z;US;Jour de l'an : marchés fermés;2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#,NGASCash#;;;Réouverture dimanche soir 3 janv. ou lundi 4 janv.
 2027-01-01;16:00;2027-01-01T19:00Z;EA;Fermeture du vendredi : l'EA ferme tout;0;;;;Marchés fermés toute la journée : la fermeture ne peut se faire que jeudi 31 avant la clôture anticipée
-2027-01-04;12:00;2027-01-04T15:00Z;US;ISM manufacturier (déc.), date à confirmer (4 ou 5 janv.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;55,4;plus tard
-2027-01-05;12:00;2027-01-05T15:00Z;US;Offres d'emploi JOLTS (nov.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;;7,7 M;plus tard
-2027-01-08;10:30;2027-01-08T13:30Z;US;Rapport sur l'emploi (déc.) : NFP, chômage, salaires;3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;−6 k · 4,0 % · +0,2 %;plus tard
+2027-01-04;06:00;2027-01-04T09:00Z;EU;PMI manufacturier zone euro (déc., définitif);1;EURUSD#;52,1;52,1;
+2027-01-04;12:00;2027-01-04T15:00Z;US;Dépenses de construction (nov.);1;US500Cash#,US100Cash#;+0,5 %;+1,7 %;Retour de la liquidité normale après les fêtes
+2027-01-05;10:00;2027-01-05T13:00Z;DE;Inflation allemande (déc., provisoire);2;EURUSD#;2,9 % a/a (harmonisée);2,7 % a/a;Donne le ton avant l'inflation de la zone euro mercredi
+2027-01-05;12:00;2027-01-05T15:00Z;US;ISM manufacturier (déc.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;55,0;55,4;Jour à confirmer (certains calendriers : lundi 4). Au-dessus de 50 = expansion
+2027-01-05;12:00;2027-01-05T15:00Z;US;Offres d'emploi JOLTS (nov.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;7,75 M;7,74 M;Même heure que l'ISM
+2027-01-05;18:30;2027-01-05T21:30Z;US;Stocks de pétrole API;1;OILCash#,BRENTCash#;;;
+2027-01-06;07:00;2027-01-06T10:00Z;EU;Inflation zone euro (déc., provisoire);2;EURUSD#,GOLD#;3,7 % · sous-jacent 2,4 %;3,7 % · sous-jacent 2,4 %;Une surprise à la hausse soutient l'euro
+2027-01-06;10:15;2027-01-06T13:15Z;US;Emploi privé ADP (déc.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;+40 k;+76 k;Avant-goût du rapport sur l'emploi de vendredi
+2027-01-06;12:30;2027-01-06T15:30Z;US;Stocks de pétrole EIA;2;OILCash#,BRENTCash#;;;
+2027-01-07;10:30;2027-01-07T13:30Z;US;Inscriptions au chômage et balance commerciale (nov.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;commerce −118,4 Md$;commerce −120,3 Md$;
+2027-01-07;12:00;2027-01-07T15:00Z;US;ISM des services (déc.);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;55,3;55,8;Jour à confirmer (6 ou 7 janv.), avec les commandes à l'industrie
+2027-01-07;12:30;2027-01-07T15:30Z;US;Stocks de gaz EIA;2;NGASCash#;;;
+2027-01-08;07:00;2027-01-08T10:00Z;EU;Ventes au détail zone euro (nov.);1;EURUSD#;+0,2 % m/m;+0,4 % m/m;
+2027-01-08;10:30;2027-01-08T13:30Z;US;Rapport sur l'emploi (déc.) : NFP, chômage, salaires;3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;+70 k · 4,1 % · +3,1 % a/a;−6 k · 4,0 % · +3,0 % a/a;L'annonce forte de la semaine prochaine : un chiffre solide renforce les paris de hausse des taux le 27 janv.
+2027-01-08;12:00;2027-01-08T15:00Z;US;Confiance du consommateur Michigan (janv., provisoire);2;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#;55,8;55,7;Regarder aussi les anticipations d'inflation
+2027-01-08;16:00;2027-01-08T19:00Z;EA;Fermeture du vendredi : l'EA ferme tout;0;;;;
 2027-01-13;10:30;2027-01-13T13:30Z;US;Inflation CPI (déc.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;3,7 % a/a · sous-jacent 2,9 %;plus tard
 2027-01-15;10:30;2027-01-15T13:30Z;US;Ventes au détail (déc.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;plus tard
+2027-01-27;16:00;2027-01-27T19:00Z;US;Fed : décision sur les taux, conférence 16h30;3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;4,00-4,25 %;plus tard
+2027-01-28;10:30;2027-01-28T13:30Z;US;PIB du 4e trimestre (1re estimation) et inflation PCE (déc.);3;GOLD#,SILVER#,US500Cash#,US100Cash#,EURUSD#,GBPUSD#,USDJPY#,OILCash#,BRENTCash#;;;plus tard
