@@ -1,10 +1,10 @@
-#generated_utc;2026.12.29 01:50
+#generated_utc;2026.12.29 02:05
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-28;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;NGASCash#;SELL;rebond;3.215;3.232;3.345;2.955;3.095;objectif atteint sans signal;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;NGASCash#;SELL;cassure;3.060;3.088;3.200;2.830;2.955;CASSURE : prix trop loin sous 3.060;CASSURE : SIGNAL M5 à 10:05, prix 3.085, SL 3.200, ratio 2.22;mèche 0 / sens M5 1 / spread 13 / ratio 0 / horaires 0
 ZONE;USDJPY#;BUY;rebond;162.260;162.400;161.980;163.200;162.880;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GOLD#;SELL;rebond;3612.00;3622.00;3666.00;3506.00;3572.00;signal M1 hors des horaires d'entrée, zone gardée;dans la zone, attente d'une clôture M5 sous 3603.92;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 5
+ZONE;GOLD#;SELL;rebond;3612.00;3622.00;3666.00;3506.00;3572.00;signal M1 hors des horaires d'entrée, zone gardée;signal M5 hors des horaires d'entrée, zone gardée;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 20
 ZONE;EURUSD#;SELL;rebond;1.07000;1.07110;1.07330;1.06350;1.06650;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;BUY;rebond;7355.00;7367.00;7275.00;7550.00;7430.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;US500Cash#;BUY;cassure;7440.00;7460.00;7374.00;7645.00;7590.00;CASSURE : attente d'une clôture M1 au-dessus de 7440.00;CASSURE : attente d'une clôture M5 au-dessus de 7440.00;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
