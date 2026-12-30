@@ -1,4 +1,4 @@
-#generated_utc;2026.12.30 08:17
+#generated_utc;2026.12.30 08:32
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-29;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;NGASCash#;SELL;rebond;2.985;3.015;3.125;2.710;2.820;signal M1 hors des horaires d'entrée, zone gardée;SIGNAL M5 à 14:00, prix 2.965, SL 3.109, ratio 1.77;mèche 0 / sens M5 112 / spread 110 / ratio 0 / horaires 364
@@ -77,9 +77,9 @@ SIG;2026-12-22;US100Cash#;BUY;rebond;M5;2026.12.22 11:05;27529.60;27040.00;28450
 SIG;2026-12-22;GBPUSD#;SELL;rebond;M5;2026.12.22 11:30;1.27918;1.28350;1.27200;1.27450;1.66;0.00011;objectif 1 puis retour à l'entrée;0.00;1.43;0.30;2026.12.24 11:36
 SIG;2026-12-24;GBPUSD#;SELL;rebond;M5;2026.12.24 12:45;1.28024;1.28400;1.27200;1.27450;2.19;0.00015;clôturé au cours;0.18;1.35;0.13;2026.12.29 12:46
 SIG;2026-12-28;NGASCash#;SELL;cassure;M5;2026.12.28 10:05;3.085;3.200;2.830;2.955;2.22;0.011;ouvert (objectif 1 atteint);;1.77;0.41;
-SIG;2026-12-29;OILCash#;SELL;cassure;M1;2026.12.29 13:27;79.89;81.74;76.10;79.10;2.05;0.03;ouvert (objectif 1 atteint);;0.80;0.23;
+SIG;2026-12-29;OILCash#;SELL;cassure;M1;2026.12.29 13:27;79.89;81.74;76.10;79.10;2.05;0.03;ouvert (objectif 1 atteint);;0.84;0.23;
 SIG;2026-12-29;NGASCash#;SELL;rebond;M5;2026.12.29 14:00;2.965;3.109;2.710;2.820;1.77;0.011;ouvert;;0.58;0.27;
-SIG;2026-12-29;OILCash#;SELL;cassure;M5;2026.12.29 14:05;79.93;81.78;76.10;79.10;2.07;0.03;ouvert (objectif 1 atteint);;0.82;0.08;
+SIG;2026-12-29;OILCash#;SELL;cassure;M5;2026.12.29 14:05;79.93;81.78;76.10;79.10;2.07;0.03;ouvert (objectif 1 atteint);;0.86;0.08;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;30;9;14;6;1;1.60
 RESUME;M5;35;10;15;7;3;4.79
