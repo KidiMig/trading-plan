@@ -1,4 +1,4 @@
-#generated_utc;2026.12.31 08:49
+#generated_utc;2026.12.31 09:04
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-30;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;GOLD#;SELL;rebond;3566.00;3578.00;3612.00;3430.00;3505.00;annulée : l'autre zone de ce marché a eu son signal M1;annulée : l'autre zone de ce marché a eu son signal M5;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -80,7 +80,7 @@ SIG;2026-12-30;GBPUSD#;SELL;cassure;M5;2026.12.30 10:10;1.26980;1.27400;1.26100;
 SIG;2026-12-30;SILVER#;SELL;cassure;M5;2026.12.30 10:30;40.624;41.800;38.250;39.400;2.02;0.050;stop;-1.00;0.39;1.04;2026.12.31 00:25
 SIG;2026-12-30;BRENTCash#;SELL;cassure;M1;2026.12.30 11:37;87.44;89.02;84.10;85.90;2.11;0.03;stop;-1.00;0.54;1.04;2026.12.30 22:12
 SIG;2026-12-30;BRENTCash#;SELL;cassure;M5;2026.12.30 11:40;87.41;89.02;84.10;85.90;2.06;0.03;stop;-1.00;0.51;1.04;2026.12.30 22:12
-SIG;2026-12-30;US500Cash#;BUY;rebond;M1;2026.12.30 12:51;7371.14;7278.15;7590.00;7430.00;2.35;0.65;ouvert;;0.02;0.80;
+SIG;2026-12-30;US500Cash#;BUY;rebond;M1;2026.12.30 12:51;7371.14;7278.15;7590.00;7430.00;2.35;0.65;ouvert;;0.02;0.82;
 SIG;2026-12-30;US100Cash#;BUY;rebond;M1;2026.12.30 13:35;27642.48;27280.00;28540.00;28100.00;2.48;1.95;ouvert;;0.01;0.74;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;30;8;16;4;2;-2.31
