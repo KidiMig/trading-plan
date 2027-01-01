@@ -1,11 +1,19 @@
-#generated_utc;2027.01.01 12:00
-EA;version=M1-1.00;mode=observation (aucun trade);plan=2026-12-31;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
+#generated_utc;2027.01.01 12:12
+EA;version=M1-1.00;mode=observation (aucun trade);plan=2027-01-01;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
-ZONE;EURUSD#;SELL;rebond;1.06050;1.06180;1.06450;1.05250;1.05600;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GBPUSD#;SELL;rebond;1.27250;1.27380;1.27650;1.26450;1.26650;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;GOLD#;SELL;rebond;3572.00;3584.00;3630.00;3430.00;3512.00;SIGNAL M1 à 11:31, prix 3578.34, SL 3630.00, ratio 2.87;SIGNAL M5 à 13:00, prix 3571.57, SL 3628.20, ratio 2.50;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
-ZONE;SILVER#;SELL;rebond;42.850;43.050;43.920;40.200;41.450;signal M1 écarté : la bougie M5 en cours va contre le trade, zone gardée;SIGNAL M5 à 12:20, prix 42.696, SL 43.920, ratio 2.04;mèche 0 / sens M5 61 / spread 118 / ratio 0 / horaires 0
-ZONE;USDJPY#;BUY;rebond;162.050;162.220;161.720;163.220;162.880;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;EURUSD#;SELL;rebond;1.05820;1.05970;1.06180;1.05100;1.05450;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;EURUSD#;SELL;cassure;1.05330;1.05400;1.05740;1.04660;1.05000;CASSURE : en attente du niveau;CASSURE : en attente du niveau;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;US500Cash#;SELL;rebond;7277.00;7295.00;7342.00;7150.00;7220.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;US500Cash#;SELL;cassure;7200.00;7217.00;7282.00;7065.00;7155.00;CASSURE : en attente du niveau;CASSURE : en attente du niveau;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;US100Cash#;SELL;rebond;27290.00;27360.00;27650.00;26560.00;27040.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;US100Cash#;SELL;cassure;26950.00;27024.00;27380.00;26230.00;26600.00;CASSURE : en attente du niveau;CASSURE : en attente du niveau;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;GBPUSD#;SELL;rebond;1.27070;1.27200;1.27450;1.26300;1.26650;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;GBPUSD#;SELL;cassure;1.26520;1.26600;1.27060;1.25650;1.26100;CASSURE : en attente du niveau;CASSURE : en attente du niveau;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;NGASCash#;SELL;rebond;2.885;2.910;2.990;2.690;2.775;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;USDJPY#;BUY;rebond;162.450;162.580;162.140;163.480;163.200;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;USDJPY#;BUY;cassure;162.910;163.000;162.480;163.880;163.200;CASSURE : en attente du niveau;CASSURE : en attente du niveau;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;GOLD#;SELL;rebond;3594.00;3608.00;3640.00;3502.00;3530.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
+ZONE;SILVER#;SELL;rebond;42.900;43.200;43.950;40.300;41.600;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
 SIG;2026-12-11;GOLD#;SELL;cassure;M1;2026.12.11 10:01;3711.08;3770.00;3580.00;3648.00;2.22;0.24;clôturé au cours;-0.27;0.47;0.39;2026.12.11 16:00
 SIG;2026-12-11;SILVER#;SELL;cassure;M1;2026.12.11 10:01;43.616;45.100;40.750;42.500;1.93;0.050;clôturé au cours;-0.11;0.60;0.30;2026.12.11 16:00
