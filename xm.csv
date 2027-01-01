@@ -1,15 +1,23 @@
 #ver;1
-#generated_utc;2027-01-01 12:01
+#generated_utc;2027-01-01 12:16
 #server_utc_offset_h;2
 #times;BAR D1 = date serveur XM, BAR H1/M15/M5, POS et DEAL = heure UTC
 ACCOUNT;27743317;XM.COM-MT5;EUR;1057.11;1057.11;1057.11;DEMO
-EA;plan=2026-12-31;entrees=autorisees;erreur=;risque=20.00;maxpos=4;mode=confirmation M5;suivi=H1;ordres_claude=oui;dernier_ordre=position GOLD# fermée (demande de Miguel - fermeture avant le long week-end);reveil=dernier réveil le 2026.12.31 13:12;coup=disponible ce mois;prioritaires=0;feu_vert=oui;cassure=oui;verrou=1.00R/0.70R (sinon 280/200) - NGASCash# : gain de 211 atteint (seuil 209), SL à 2.840, gain garanti +146;version=1.60;reglages=risque 20.0% / positions 4 / pertes max par jour 2 / ratio min 1.50 / gain min 50 / filtre du jour non / stop min 0.70 ATR / preuve max 0.25 ATR / pause annonces 0 min / entrées 3h-16h / vendredi 16h / verrou 1.00R/0.70R (sinon 280/200) / suivi 0.50R 2 H1 / cassures oui / feu vert oui / feu vert anticipé 30 min / indices US après 09:30 New York / coup 30% (cassure COUP incluse) / tolérance de zone 0.12 ATR / places prioritaires selon le gain possible oui / pause non / compte réel autorisé non
+EA;plan=2027-01-01;entrees=autorisees;erreur=;risque=20.00;maxpos=4;mode=confirmation M5;suivi=H1;ordres_claude=oui;dernier_ordre=position GOLD# fermée (demande de Miguel - fermeture avant le long week-end);reveil=dernier réveil le 2026.12.31 13:12;coup=disponible ce mois;prioritaires=0;feu_vert=oui;cassure=oui;verrou=1.00R/0.70R (sinon 280/200) - NGASCash# : gain de 211 atteint (seuil 209), SL à 2.840, gain garanti +146;version=1.60;reglages=risque 20.0% / positions 4 / pertes max par jour 2 / ratio min 1.50 / gain min 50 / filtre du jour non / stop min 0.70 ATR / preuve max 0.25 ATR / pause annonces 0 min / entrées 3h-16h / vendredi 16h / verrou 1.00R/0.70R (sinon 280/200) / suivi 0.50R 2 H1 / cassures oui / feu vert oui / feu vert anticipé 30 min / indices US après 09:30 New York / coup 30% (cassure COUP incluse) / tolérance de zone 0.12 ATR / places prioritaires selon le gain possible oui / pause non / compte réel autorisé non
 #ZONE;symbole;sens;zone_bas;zone_haut;sl_jour;tp;tp1;touchee;etat
-ZONE;EURUSD#;SELL;1.06050;1.06180;1.06450;1.05250;1.05600;0;en attente de la zone
-ZONE;GBPUSD#;SELL;1.27250;1.27380;1.27650;1.26450;1.26650;1;signal ignoré : ratio 0.55 trop faible, attente d'un meilleur point
-ZONE;GOLD#;SELL;3572.00;3584.00;3630.00;3430.00;3512.00;1;ENTRÉE vente 0.010 lot à 3567.47, SL 3623.98, TP 3430.00 (ratio 2.43) — volume réduit de 0.036 à 0.010 lot (marge du compte)
-ZONE;SILVER#;SELL;42.850;43.050;43.920;40.200;41.450;1;ENTRÉE vente 0.033 lot à 42.693, SL 43.920, TP 40.200 (ratio 2.03)
-ZONE;USDJPY#;BUY;162.050;162.220;161.720;163.220;162.880;0;en attente de la zone
+ZONE;EURUSD#;SELL;1.05820;1.05970;1.06180;1.05100;1.05450;0;en attente de la zone
+ZONE;EURUSD#;SELL;1.05330;1.05400;1.05740;1.04660;1.05000;0;CASSURE : en attente de la cassure du niveau 1.05400
+ZONE;US500Cash#;SELL;7277.00;7295.00;7342.00;7150.00;7220.00;0;en attente de la zone
+ZONE;US500Cash#;SELL;7200.00;7217.00;7282.00;7065.00;7155.00;0;CASSURE : en attente de la cassure du niveau 7217.00
+ZONE;US100Cash#;SELL;27290.00;27360.00;27650.00;26560.00;27040.00;0;en attente de la zone
+ZONE;US100Cash#;SELL;26950.00;27024.00;27380.00;26230.00;26600.00;0;CASSURE : en attente de la cassure du niveau 27024.00
+ZONE;GBPUSD#;SELL;1.27070;1.27200;1.27450;1.26300;1.26650;0;en attente de la zone
+ZONE;GBPUSD#;SELL;1.26520;1.26600;1.27060;1.25650;1.26100;0;CASSURE : en attente de la cassure du niveau 1.26600
+ZONE;NGASCash#;SELL;2.885;2.910;2.990;2.690;2.775;0;en attente de la zone
+ZONE;USDJPY#;BUY;162.450;162.580;162.140;163.480;163.200;0;en attente de la zone
+ZONE;USDJPY#;BUY;162.910;163.000;162.480;163.880;163.200;0;CASSURE : en attente de la cassure du niveau 162.910
+ZONE;GOLD#;SELL;3594.00;3608.00;3640.00;3502.00;3530.00;0;en attente de la zone
+ZONE;SILVER#;SELL;42.900;43.200;43.950;40.300;41.600;0;en attente de la zone
 #POS;ticket;symbole;type;volume;ouverture_utc;prix_ouverture;sl;tp;prix_actuel;profit;swap;magic;commentaire
 #DEAL;ticket;heure_utc;symbole;type;entree;volume;prix;profit;swap;commission;magic;position;commentaire
 DEAL;512308744;2026-12-28 13:06;NGASCash#;SELL;IN;1.66;3.088;0.00;0.00;0.00;20261012;519643221;AI:2.955
