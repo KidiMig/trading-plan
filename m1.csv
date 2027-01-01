@@ -1,4 +1,4 @@
-#generated_utc;2027.01.01 16:20
+#generated_utc;2027.01.01 16:35
 EA;version=M1-1.00;mode=observation (aucun trade);plan=2027-01-01;erreur=;compte=27743317;reglages=ratio min 1.50 / stop min 0.70 ATR / preuve max 0.25 ATR / preuve M1 5 bougies / mèche 50% / sens M5 oui / spread max 20% / entrées 3h-16h / vendredi 16h / cassures oui
 #ZONE;symbole;sens;type;zone_bas;zone_haut;sl_jour;tp;tp1;etat_M1;etat_M5;M1_ecartes
 ZONE;EURUSD#;SELL;rebond;1.05820;1.05970;1.06180;1.05100;1.05450;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
@@ -15,7 +15,6 @@ ZONE;USDJPY#;BUY;cassure;162.910;163.000;162.480;163.880;163.200;CASSURE : en at
 ZONE;GOLD#;SELL;rebond;3594.00;3608.00;3640.00;3502.00;3530.00;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 ZONE;SILVER#;SELL;rebond;42.900;43.200;43.950;40.300;41.600;en attente de la zone;en attente de la zone;mèche 0 / sens M5 0 / spread 0 / ratio 0 / horaires 0
 #SIG;date;symbole;sens;type;tf;heure_cayenne;prix;sl;tp;tp1;ratio;spread;etat;resultat_R;gain_max_R;recul_max_R;fin_cayenne
-SIG;2026-12-11;USDJPY#;BUY;cassure;M5;2026.12.11 13:35;161.333;160.850;162.400;161.700;2.21;0.011;clôturé au cours;0.13;0.17;0.12;2026.12.11 16:00
 SIG;2026-12-11;US500Cash#;SELL;rebond;M1;2026.12.11 13:41;7108.52;7195.00;6975.00;7000.00;1.54;0.65;clôturé au cours;0.05;0.19;0.07;2026.12.11 16:00
 SIG;2026-12-14;GOLD#;SELL;rebond;M1;2026.12.14 11:01;3706.82;3770.00;3612.00;3650.00;1.50;0.30;objectif 1 puis retour à l'entrée;0.00;1.47;0.32;2026.12.17 14:47
 SIG;2026-12-14;US100Cash#;SELL;rebond;M1;2026.12.14 11:58;26583.65;27035.00;25640.00;26250.00;2.09;1.95;objectif;2.09;2.16;0.21;2026.12.15 21:08
@@ -74,4 +73,4 @@ SIG;2026-12-31;SILVER#;SELL;rebond;M5;2026.12.31 12:20;42.696;43.920;40.200;41.4
 SIG;2026-12-31;GOLD#;SELL;rebond;M5;2026.12.31 13:00;3571.57;3628.20;3430.00;3512.00;2.50;0.27;ouvert;;0.11;0.19;
 #RESUME;tf;signaux;gagnants;perdants;a_zero;ouverts;total_R
 RESUME;M1;23;5;14;3;1;-9.46
-RESUME;M5;34;11;15;4;4;4.56
+RESUME;M5;33;10;15;4;4;4.42
